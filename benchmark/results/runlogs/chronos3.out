@@ -1,0 +1,27 @@
+﻿python.exe : W1125 15:04:12.017000 30316 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+At line:1 char:788
++ ...  -Tail 1 }; & $py -I benchmark\code\run_chronos.py *> benchmark\resul ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1125 15:04:12....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  32%|###2      | 55/170 [00:00<00:00, 538.59it/s]
+Loading weights:  68%|######8   | 116/170 [00:00<00:00, 570.29it/s]
+Loading weights: 100%|##########| 170/170 [00:00<00:00, 603.78it/s]
+kelmarsh 144 {'n_test': 49399, 'sec': 32.2}
+kelmarsh 512 {'n_test': 49399, 'sec': 81.5}
+kelmarsh cov {'n_test': 49399, 'sec': 537.1}
+sdwpf 144 {'n_test': 20919, 'sec': 13.3}
+sdwpf 512 {'n_test': 20919, 'sec': 33.7}
+sdwpf cov {'n_test': 20919, 'sec': 258.8}
+ndbc44025 144 {'n_test': 52016, 'sec': 33.4}
+ndbc44025 512 {'n_test': 52016, 'sec': 84.4}
+ndbc44025 cov {'n_test': 52016, 'sec': 142.9}
+nrelm2 144 {'n_test': 52416, 'sec': 33.6}
+nrelm2 512 {'n_test': 52416, 'sec': 85.4}
+nrelm2 cov {'n_test': 52416, 'sec': 143.9}

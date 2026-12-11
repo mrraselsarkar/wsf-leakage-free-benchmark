@@ -1,0 +1,9 @@
+dataset,horizon,best_hist_model,best_rmse,blend_rmse,skill_blend_pct,lo_pct_b5,hi_pct_b5,lo_pct_b3,hi_pct_b3,lo_pct_b10,hi_pct_b10,dm_p_vs_blend_unadj,dm_days,hi_pct_max_block,model_largest_upper_bound,largest_upper_bound_pct_b5,its_skill_blend_pct,max_point_skill_blend_pct_over_12,max_point_skill_model
+kelmarsh,6 h,VMD-LSTM-causal-raw,2.057,2.109,2.522,1.330,3.741,1.402,3.636,1.300,3.757,0.000,342,3.757,VMD-LSTM-causal-raw,3.741,2.522,2.522,VMD-LSTM-causal-raw
+kelmarsh,24 h,LightGBM-res,2.768,2.769,0.035,-0.724,0.830,-0.718,0.874,-0.638,0.755,0.978,342,0.874,DLinear,1.585,-0.275,0.035,LightGBM-res
+sdwpf,6 h,ARIMA,2.643,2.751,3.884,0.806,7.123,0.708,7.343,1.108,6.920,0.040,146,7.343,ARIMA,7.123,3.884,3.884,ARIMA
+sdwpf,24 h,CNN-LSTM,3.316,3.324,0.245,-2.917,2.897,-2.751,3.022,-3.240,2.861,0.885,146,3.022,CNN-LSTM,2.897,0.245,0.245,CNN-LSTM
+ndbc44025,6 h,LSTM-res,2.427,2.455,1.110,0.521,1.771,0.562,1.696,0.461,1.742,0.001,363,1.771,LSTM-res,1.771,1.110,1.110,LSTM-res
+ndbc44025,24 h,LSTM-res,3.293,3.300,0.188,-0.017,0.396,-0.009,0.385,-0.045,0.417,0.100,363,0.417,LSTM-res,0.396,0.188,0.188,LSTM-res
+nrelm2,6 h,VMD-LSTM-causal,3.456,3.539,2.344,1.309,3.378,1.387,3.269,1.285,3.428,0.000,364,3.428,VMD-LSTM-causal,3.378,2.344,2.344,VMD-LSTM-causal
+nrelm2,24 h,VMD-LSTM-causal-raw,3.817,3.850,0.859,-0.622,2.387,-0.559,2.263,-0.879,2.614,0.254,364,2.614,VMD-LSTM-causal,2.420,0.839,0.859,VMD-LSTM-causal-raw

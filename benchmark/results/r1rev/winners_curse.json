@@ -1,0 +1,81 @@
+{
+ "table8_best_is_added_variant": 8,
+ "val_best_is_table8_best": 1,
+ "mean_gap_test_best_minus_val_best_pers": 7.492800303757525,
+ "max_gap_pers": 39.958698693124475,
+ "mean_gap_blend": 8.753891102280873,
+ "max_gap_blend": 50.98880067374997,
+ "val_over_persistence_ratio_of_LSTM_by_horizon": {
+  "kelmarsh": [
+   0.982,
+   0.894,
+   0.809,
+   0.626
+  ],
+  "sdwpf": [
+   0.833,
+   0.937,
+   0.758,
+   0.864
+  ],
+  "ndbc44025": [
+   1.008,
+   0.987,
+   0.936,
+   0.745
+  ],
+  "nrelm2": [
+   0.974,
+   0.869,
+   0.704,
+   0.522
+  ]
+ },
+ "models_without_validation_error": [
+  "ARIMA",
+  "LightGBM",
+  "LightGBM-res",
+  "LightGBM-spatial",
+  "Chronos-2 (ctx 512)",
+  "Chronos-2+cov",
+  "IFS-MOS",
+  "AIFS-MOS",
+  "AIFS-MOS+blend",
+  "LightGBM+IFS",
+  "LightGBM+AIFS"
+ ],
+ "prediction_file_mtime_kelmarsh": {
+  "Persistence": "2026-11-25 14:21",
+  "Climatology": "2026-11-25 14:21",
+  "Blend": "2026-11-25 14:21",
+  "ARIMA": "2026-11-25 14:21",
+  "LightGBM": "2026-11-25 14:21",
+  "LightGBM-Q": "2026-11-25 14:21",
+  "LightGBM-res": "2026-11-25 14:22",
+  "LightGBM-spatial": "2026-11-25 14:22",
+  "LightGBM-dir": "2026-11-25 14:22",
+  "LightGBM-neigh": "2026-11-25 14:22",
+  "LSTM": "2026-11-25 14:24",
+  "CNN-LSTM": "2026-11-25 14:26",
+  "DLinear": "2026-11-25 14:26",
+  "PatchTST-mean": "2026-11-25 14:29",
+  "PatchTST-last": "2026-11-25 14:32",
+  "VMD-LSTM-leaky": "2026-11-25 14:36",
+  "VMD-LSTM-leaky-direct": "2026-11-25 14:38",
+  "VMD-LSTM-causal": "2026-11-25 14:41",
+  "VMD-LSTM-causal-raw": "2026-11-25 14:43",
+  "LSTM-res": "2026-11-25 14:44",
+  "DLinear-res": "2026-11-25 14:44",
+  "LSTM-spatial": "2026-11-25 14:46",
+  "Chronos-2 (ctx 144)": "2026-11-25 15:04",
+  "Chronos-2 (ctx 512)": "2026-11-25 15:06",
+  "PatchTST": "2026-11-25 15:29",
+  "Chronos-2+cov": "2026-12-11 21:02"
+ },
+ "n_val_origins": {
+  "kelmarsh": 8258,
+  "sdwpf": 2898,
+  "ndbc44025": 8628,
+  "nrelm2": 8640
+ }
+}

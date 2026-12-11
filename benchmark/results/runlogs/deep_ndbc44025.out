@@ -1,0 +1,55 @@
+﻿ndbc44025 LSTM 0 {'val_wmse': 0.10474, 'epochs': 39, 'params': 17412, 'sec': 12.1, 'val_mse_h': [0.03594, 0.18151, 0.98398, 2.0474]}
+ndbc44025 LSTM 1 {'val_wmse': 0.10488, 'epochs': 33, 'params': 17412, 'sec': 13.1, 'val_mse_h': [0.03608, 0.18058, 0.98594, 2.05476]}
+ndbc44025 LSTM 2 {'val_wmse': 0.10541, 'epochs': 23, 'params': 17412, 'sec': 13.0, 'val_mse_h': [0.03623, 0.18313, 0.9923, 2.04843]}
+ndbc44025 LSTM 3 {'val_wmse': 0.105, 'epochs': 33, 'params': 17412, 'sec': 18.5, 'val_mse_h': [0.03596, 0.18052, 0.99648, 2.05263]}
+ndbc44025 LSTM 4 {'val_wmse': 0.10444, 'epochs': 33, 'params': 17412, 'sec': 18.4, 'val_mse_h': [0.03575, 0.1804, 0.98692, 2.04232]}
+ndbc44025 CNN-LSTM 0 {'val_wmse': 0.10534, 'epochs': 35, 'params': 25476, 'sec': 21.7, 'val_mse_h': [0.03648, 0.18088, 0.99117, 2.05138]}
+ndbc44025 CNN-LSTM 1 {'val_wmse': 0.10681, 'epochs': 22, 'params': 25476, 'sec': 13.7, 'val_mse_h': [0.03763, 0.18365, 0.99309, 2.05973]}
+ndbc44025 CNN-LSTM 2 {'val_wmse': 0.10661, 'epochs': 24, 'params': 25476, 'sec': 14.8, 'val_mse_h': [0.03662, 0.18293, 1.015, 2.07427]}
+ndbc44025 CNN-LSTM 3 {'val_wmse': 0.10554, 'epochs': 23, 'params': 25476, 'sec': 14.3, 'val_mse_h': [0.03701, 0.18391, 0.96911, 2.0441]}
+ndbc44025 CNN-LSTM 4 {'val_wmse': 0.10621, 'epochs': 24, 'params': 25476, 'sec': 14.8, 'val_mse_h': [0.03732, 0.1815, 0.99242, 2.05617]}
+ndbc44025 DLinear 0 {'val_wmse': 0.10561, 'epochs': 24, 'params': 1160, 'sec': 3.1, 'val_mse_h': [0.03598, 0.18529, 1.01307, 2.02088]}
+ndbc44025 DLinear 1 {'val_wmse': 0.10581, 'epochs': 20, 'params': 1160, 'sec': 2.5, 'val_mse_h': [0.03617, 0.18559, 1.00428, 2.03684]}
+ndbc44025 DLinear 2 {'val_wmse': 0.10496, 'epochs': 27, 'params': 1160, 'sec': 3.5, 'val_mse_h': [0.03606, 0.18373, 1.00393, 1.99807]}
+ndbc44025 DLinear 3 {'val_wmse': 0.10569, 'epochs': 24, 'params': 1160, 'sec': 3.0, 'val_mse_h': [0.03583, 0.19377, 0.99719, 1.98205]}
+ndbc44025 DLinear 4 {'val_wmse': 0.10471, 'epochs': 19, 'params': 1160, 'sec': 2.5, 'val_mse_h': [0.03593, 0.18587, 0.99624, 1.98084]}
+python.exe : C:\My 
+PC\Reviews\A_Review_of_WSFTime_Horizons_and_Methodologies__updat_11_june\benchmark\code\run_deep.py:83: UserWarning: 
+enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+At line:1 char:486
++ ... c44025')) { & $py -I benchmark\code\run_deep.py $d *> "benchmark\resu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<project>..._first was True:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.enc = nn.TransformerEncoder(layer, layers)
+ndbc44025 PatchTST-mean 0 {'val_wmse': 0.11081, 'epochs': 45, 'params': 106948, 'sec': 33.3, 'val_mse_h': [0.03736, 0.18472, 1.01958, 2.31707]}
+ndbc44025 PatchTST-mean 1 {'val_wmse': 0.11089, 'epochs': 49, 'params': 106948, 'sec': 36.3, 'val_mse_h': [0.03707, 0.18681, 1.01943, 2.32151]}
+ndbc44025 PatchTST-mean 2 {'val_wmse': 0.11136, 'epochs': 36, 'params': 106948, 'sec': 26.7, 'val_mse_h': [0.03784, 0.18527, 1.02013, 2.32191]}
+ndbc44025 PatchTST-mean 3 {'val_wmse': 0.11067, 'epochs': 50, 'params': 106948, 'sec': 34.4, 'val_mse_h': [0.03727, 0.18553, 1.01081, 2.32057]}
+ndbc44025 PatchTST-mean 4 {'val_wmse': 0.11144, 'epochs': 37, 'params': 106948, 'sec': 23.3, 'val_mse_h': [0.03796, 0.18619, 1.01227, 2.3262]}
+ndbc44025 PatchTST-last 0 {'val_wmse': 0.10979, 'epochs': 36, 'params': 106948, 'sec': 22.2, 'val_mse_h': [0.03652, 0.18572, 1.01394, 2.29372]}
+ndbc44025 PatchTST-last 1 {'val_wmse': 0.1094, 'epochs': 37, 'params': 106948, 'sec': 23.3, 'val_mse_h': [0.0364, 0.18528, 1.00501, 2.29317]}
+ndbc44025 PatchTST-last 2 {'val_wmse': 0.10926, 'epochs': 43, 'params': 106948, 'sec': 26.6, 'val_mse_h': [0.03641, 0.1849, 1.0042, 2.28689]}
+ndbc44025 PatchTST-last 3 {'val_wmse': 0.10931, 'epochs': 31, 'params': 106948, 'sec': 19.5, 'val_mse_h': [0.0364, 0.18462, 1.00503, 2.29256]}
+ndbc44025 PatchTST-last 4 {'val_wmse': 0.1099, 'epochs': 20, 'params': 106948, 'sec': 12.7, 'val_mse_h': [0.0367, 0.18351, 1.01792, 2.30458]}
+ndbc44025 VMD-LSTM-leaky 0 {'val_wmse': 0.00558, 'epochs': 60, 'params': 19476, 'sec': 26.9}
+ndbc44025 VMD-LSTM-leaky 1 {'val_wmse': 0.00686, 'epochs': 47, 'params': 19476, 'sec': 21.1}
+ndbc44025 VMD-LSTM-leaky 2 {'val_wmse': 0.0047, 'epochs': 60, 'params': 19476, 'sec': 27.5}
+ndbc44025 VMD-LSTM-leaky 3 {'val_wmse': 0.00582, 'epochs': 60, 'params': 19476, 'sec': 26.8}
+ndbc44025 VMD-LSTM-leaky 4 {'val_wmse': 0.00512, 'epochs': 60, 'params': 19476, 'sec': 27.0}
+ndbc44025 VMD-LSTM-leaky-direct 0 {'val_wmse': 0.04725, 'epochs': 37, 'params': 18436, 'sec': 16.6, 'val_mse_h': [0.02047, 0.03562, 0.3125, 1.34768]}
+ndbc44025 VMD-LSTM-leaky-direct 1 {'val_wmse': 0.05103, 'epochs': 34, 'params': 18436, 'sec': 15.2, 'val_mse_h': [0.02179, 0.04113, 0.37551, 1.37997]}
+ndbc44025 VMD-LSTM-leaky-direct 2 {'val_wmse': 0.03698, 'epochs': 60, 'params': 18436, 'sec': 27.4, 'val_mse_h': [0.01319, 0.02668, 0.20838, 1.30815]}
+ndbc44025 VMD-LSTM-leaky-direct 3 {'val_wmse': 0.04558, 'epochs': 33, 'params': 18436, 'sec': 14.8, 'val_mse_h': [0.01885, 0.04021, 0.26675, 1.36234]}
+ndbc44025 VMD-LSTM-leaky-direct 4 {'val_wmse': 0.03864, 'epochs': 60, 'params': 18436, 'sec': 25.6, 'val_mse_h': [0.01419, 0.02724, 0.23435, 1.3176]}
+ndbc44025 VMD-LSTM-causal 0 {'val_wmse': 0.11381, 'epochs': 47, 'params': 18436, 'sec': 22.5, 'val_mse_h': [0.04519, 0.18972, 0.99098, 2.05744]}
+ndbc44025 VMD-LSTM-causal 1 {'val_wmse': 0.11499, 'epochs': 39, 'params': 18436, 'sec': 17.4, 'val_mse_h': [0.04685, 0.18955, 0.98783, 2.04938]}
+ndbc44025 VMD-LSTM-causal 2 {'val_wmse': 0.11429, 'epochs': 45, 'params': 18436, 'sec': 19.7, 'val_mse_h': [0.04637, 0.18976, 0.9775, 2.044]}
+ndbc44025 VMD-LSTM-causal 3 {'val_wmse': 0.1155, 'epochs': 54, 'params': 18436, 'sec': 23.8, 'val_mse_h': [0.04727, 0.19138, 0.98137, 2.05542]}
+ndbc44025 VMD-LSTM-causal 4 {'val_wmse': 0.11547, 'epochs': 39, 'params': 18436, 'sec': 18.9, 'val_mse_h': [0.04731, 0.19146, 0.97482, 2.062]}
+ndbc44025 VMD-LSTM-causal-raw 0 {'val_wmse': 0.10673, 'epochs': 39, 'params': 18692, 'sec': 19.1, 'val_mse_h': [0.03759, 0.18447, 0.99192, 2.05035]}
+ndbc44025 VMD-LSTM-causal-raw 1 {'val_wmse': 0.10558, 'epochs': 51, 'params': 18692, 'sec': 22.3, 'val_mse_h': [0.03652, 0.18221, 0.99057, 2.05546]}
+ndbc44025 VMD-LSTM-causal-raw 2 {'val_wmse': 0.10641, 'epochs': 45, 'params': 18692, 'sec': 19.6, 'val_mse_h': [0.03707, 0.1846, 0.99281, 2.05574]}
+ndbc44025 VMD-LSTM-causal-raw 3 {'val_wmse': 0.10571, 'epochs': 38, 'params': 18692, 'sec': 16.5, 'val_mse_h': [0.0378, 0.1821, 0.96757, 2.02878]}
+ndbc44025 VMD-LSTM-causal-raw 4 {'val_wmse': 0.10564, 'epochs': 49, 'params': 18692, 'sec': 21.5, 'val_mse_h': [0.03698, 0.18399, 0.97323, 2.04533]}

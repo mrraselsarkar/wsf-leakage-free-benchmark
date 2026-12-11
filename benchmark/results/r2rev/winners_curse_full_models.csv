@@ -1,0 +1,293 @@
+dataset,horizon,model,val_mse_std,val_flag,test_rmse,skill_pers,skill_blend
+kelmarsh,10 min,Persistence,0.0558,clean,0.7256,0.0000,-0.0464
+kelmarsh,10 min,Climatology,0.8548,flattered (fitted on training plus validation),2.9478,-306.5689,-306.7577
+kelmarsh,10 min,Blend,0.0552,flattered (fitted on training plus validation),0.7253,0.0464,0.0000
+kelmarsh,10 min,ARIMA,0.0543,clean (parameters and order from the training period only),0.6991,3.6712,3.6264
+kelmarsh,10 min,LightGBM,0.0561,optimistic (early stopping on the validation period),0.7153,1.4013,1.3555
+kelmarsh,10 min,LightGBM-res,0.0539,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),0.7042,2.9784,2.9334
+kelmarsh,10 min,LightGBM-spatial,0.0508,optimistic (early stopping on the validation period),0.6731,7.2564,7.2134
+kelmarsh,10 min,LSTM,0.0548,optimistic (best epoch per horizon chosen on validation),0.7006,3.4527,3.4078
+kelmarsh,10 min,LSTM-res,0.0540,optimistic (best epoch per horizon chosen on validation),0.7088,2.3212,2.2758
+kelmarsh,10 min,LSTM-spatial,0.0513,optimistic (best epoch per horizon chosen on validation),0.6756,6.8937,6.8504
+kelmarsh,10 min,CNN-LSTM,0.0547,optimistic (best epoch per horizon chosen on validation),0.7008,3.4269,3.3820
+kelmarsh,10 min,DLinear,0.0547,optimistic (best epoch per horizon chosen on validation),0.7015,3.3503,3.3054
+kelmarsh,10 min,DLinear-res,0.0548,optimistic (best epoch per horizon chosen on validation),0.7078,2.4784,2.4331
+kelmarsh,10 min,PatchTST,0.0548,optimistic (variant and epoch chosen on validation),0.7036,3.0566,3.0116
+kelmarsh,10 min,VMD-LSTM-causal,0.0636,optimistic (best epoch per horizon chosen on validation),0.7411,-2.1447,-2.1921
+kelmarsh,10 min,VMD-LSTM-causal-raw,0.0548,optimistic (best epoch per horizon chosen on validation),0.7035,3.0410,2.9960
+kelmarsh,10 min,Chronos-2 (ctx 512),0.0554,clean (zero-shot),0.7056,2.8106,2.7654
+kelmarsh,10 min,Chronos-2+cov,0.0537,clean (zero-shot),0.6924,4.6269,4.5826
+kelmarsh,1 h,Persistence,0.2169,clean,1.2674,0.0000,-1.2137
+kelmarsh,1 h,Climatology,0.8558,flattered (fitted on training plus validation),2.9472,-132.8230,-135.6488
+kelmarsh,1 h,Blend,0.1983,flattered (fitted on training plus validation),1.2519,1.1991,0.0000
+kelmarsh,1 h,ARIMA,0.1934,clean (parameters and order from the training period only),1.1906,6.0869,4.9471
+kelmarsh,1 h,LightGBM,0.2043,optimistic (early stopping on the validation period),1.2198,3.7371,2.5687
+kelmarsh,1 h,LightGBM-res,0.1894,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),1.2102,4.5202,3.3613
+kelmarsh,1 h,LightGBM-spatial,0.1950,optimistic (early stopping on the validation period),1.1756,7.2162,6.0901
+kelmarsh,1 h,LSTM,0.1939,optimistic (best epoch per horizon chosen on validation),1.1914,6.0198,4.8792
+kelmarsh,1 h,LSTM-res,0.1871,optimistic (best epoch per horizon chosen on validation),1.2054,4.9159,3.7618
+kelmarsh,1 h,LSTM-spatial,0.1868,optimistic (best epoch per horizon chosen on validation),1.1639,8.1468,7.0320
+kelmarsh,1 h,CNN-LSTM,0.1941,optimistic (best epoch per horizon chosen on validation),1.1920,5.9747,4.8335
+kelmarsh,1 h,DLinear,0.1935,optimistic (best epoch per horizon chosen on validation),1.1928,5.9356,4.7939
+kelmarsh,1 h,DLinear-res,0.1870,optimistic (best epoch per horizon chosen on validation),1.2078,4.7212,3.5648
+kelmarsh,1 h,PatchTST,0.1987,optimistic (variant and epoch chosen on validation),1.2012,5.2974,4.1480
+kelmarsh,1 h,VMD-LSTM-causal,0.1981,optimistic (best epoch per horizon chosen on validation),1.2032,5.0859,3.9340
+kelmarsh,1 h,VMD-LSTM-causal-raw,0.1946,optimistic (best epoch per horizon chosen on validation),1.1955,5.6869,4.5422
+kelmarsh,1 h,Chronos-2 (ctx 512),0.2032,clean (zero-shot),1.2235,3.4879,2.3165
+kelmarsh,1 h,Chronos-2+cov,0.1957,clean (zero-shot),1.1896,6.1468,5.0077
+kelmarsh,6 h,Persistence,0.7040,clean,2.2417,0.0000,-6.0651
+kelmarsh,6 h,Climatology,0.8656,flattered (fitted on training plus validation),2.9428,-31.7650,-39.7567
+kelmarsh,6 h,Blend,0.5507,flattered (fitted on training plus validation),2.1090,5.7183,0.0000
+kelmarsh,6 h,ARIMA,0.5756,clean (parameters and order from the training period only),2.0755,7.2904,1.6674
+kelmarsh,6 h,LightGBM,0.6108,optimistic (early stopping on the validation period),2.1311,4.7522,-1.0247
+kelmarsh,6 h,LightGBM-res,0.5503,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),2.1083,5.7505,0.0342
+kelmarsh,6 h,LightGBM-spatial,0.6007,optimistic (early stopping on the validation period),2.0678,7.6192,2.0162
+kelmarsh,6 h,LSTM,0.5695,optimistic (best epoch per horizon chosen on validation),2.0656,7.7156,2.1185
+kelmarsh,6 h,LSTM-res,0.5422,optimistic (best epoch per horizon chosen on validation),2.0900,6.5610,0.8938
+kelmarsh,6 h,LSTM-spatial,0.5456,optimistic (best epoch per horizon chosen on validation),1.9954,10.8236,5.4150
+kelmarsh,6 h,CNN-LSTM,0.5681,optimistic (best epoch per horizon chosen on validation),2.0644,7.7607,2.1663
+kelmarsh,6 h,DLinear,0.5795,optimistic (best epoch per horizon chosen on validation),2.0615,8.0183,2.4396
+kelmarsh,6 h,DLinear-res,0.5460,optimistic (best epoch per horizon chosen on validation),2.0872,6.7377,1.0812
+kelmarsh,6 h,PatchTST,0.6339,optimistic (variant and epoch chosen on validation),2.1383,4.7499,-1.0271
+kelmarsh,6 h,VMD-LSTM-causal,0.5733,optimistic (best epoch per horizon chosen on validation),2.0638,7.7795,2.1862
+kelmarsh,6 h,VMD-LSTM-causal-raw,0.5713,optimistic (best epoch per horizon chosen on validation),2.0575,8.0958,2.5217
+kelmarsh,6 h,Chronos-2 (ctx 512),0.6862,clean (zero-shot),2.2674,-1.2360,-7.3761
+kelmarsh,6 h,Chronos-2+cov,0.6270,clean (zero-shot),2.1315,4.8301,-0.9420
+kelmarsh,24 h,Persistence,1.5294,clean,3.2986,0.0000,-19.3883
+kelmarsh,24 h,Climatology,0.8680,flattered (fitted on training plus validation),2.9530,10.7511,-6.5528
+kelmarsh,24 h,Blend,0.8691,flattered (fitted on training plus validation),2.7692,16.2397,0.0000
+kelmarsh,24 h,ARIMA,0.9524,clean (parameters and order from the training period only),2.8496,13.8001,-2.9125
+kelmarsh,24 h,LightGBM,0.9380,optimistic (early stopping on the validation period),2.8484,13.8224,-2.8859
+kelmarsh,24 h,LightGBM-res,0.8519,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),2.7685,16.2693,0.0354
+kelmarsh,24 h,LightGBM-spatial,0.9346,optimistic (early stopping on the validation period),2.7919,15.5669,-0.8032
+kelmarsh,24 h,LSTM,0.9571,optimistic (best epoch per horizon chosen on validation),2.7764,15.9525,-0.3428
+kelmarsh,24 h,LSTM-res,0.8712,optimistic (best epoch per horizon chosen on validation),2.7729,16.1268,-0.1348
+kelmarsh,24 h,LSTM-spatial,0.9331,optimistic (best epoch per horizon chosen on validation),2.7111,17.9107,1.9949
+kelmarsh,24 h,CNN-LSTM,0.9560,optimistic (best epoch per horizon chosen on validation),2.7806,15.8272,-0.4925
+kelmarsh,24 h,DLinear,0.9430,optimistic (best epoch per horizon chosen on validation),2.7781,16.0090,-0.2754
+kelmarsh,24 h,DLinear-res,0.8686,optimistic (best epoch per horizon chosen on validation),2.7711,16.2545,0.0177
+kelmarsh,24 h,PatchTST,1.1470,optimistic (variant and epoch chosen on validation),3.0446,7.8494,-10.0170
+kelmarsh,24 h,VMD-LSTM-causal,0.9539,optimistic (best epoch per horizon chosen on validation),2.7779,15.8869,-0.4211
+kelmarsh,24 h,VMD-LSTM-causal-raw,0.9526,optimistic (best epoch per horizon chosen on validation),2.7771,15.9295,-0.3704
+kelmarsh,24 h,Chronos-2 (ctx 512),1.2938,clean (zero-shot),3.3211,-0.5670,-20.0653
+kelmarsh,24 h,Chronos-2+cov,1.2035,clean (zero-shot),3.0089,8.8279,-8.8488
+sdwpf,10 min,Persistence,0.0264,clean,0.3429,0.0000,3.5389
+sdwpf,10 min,Climatology,0.9634,flattered (fitted on training plus validation),3.4655,-908.9176,-873.2133
+sdwpf,10 min,Blend,0.0265,flattered (fitted on training plus validation),0.3555,-3.6687,0.0000
+sdwpf,10 min,ARIMA,0.0223,clean (parameters and order from the training period only),0.2968,13.4419,16.5050
+sdwpf,10 min,LightGBM,0.0225,optimistic (early stopping on the validation period),0.3123,8.9261,12.1491
+sdwpf,10 min,LightGBM-res,0.0225,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),0.3048,11.1205,14.2659
+sdwpf,10 min,LightGBM-spatial,0.0175,optimistic (early stopping on the validation period),0.2815,17.9016,20.8069
+sdwpf,10 min,LSTM,0.0220,optimistic (best epoch per horizon chosen on validation),0.2999,12.5308,15.6263
+sdwpf,10 min,LSTM-res,0.0222,optimistic (best epoch per horizon chosen on validation),0.3124,8.9032,12.1270
+sdwpf,10 min,LSTM-spatial,0.0187,optimistic (best epoch per horizon chosen on validation),0.2827,17.5541,20.4717
+sdwpf,10 min,CNN-LSTM,0.0217,optimistic (best epoch per horizon chosen on validation),0.2939,14.2785,17.3121
+sdwpf,10 min,DLinear,0.0229,optimistic (best epoch per horizon chosen on validation),0.3049,11.0623,14.2097
+sdwpf,10 min,DLinear-res,0.0234,optimistic (best epoch per horizon chosen on validation),0.3208,6.4732,9.7830
+sdwpf,10 min,PatchTST,0.0239,optimistic (variant and epoch chosen on validation),0.3133,8.6259,11.8595
+sdwpf,10 min,VMD-LSTM-causal,0.0415,optimistic (best epoch per horizon chosen on validation),0.4303,-25.4868,-21.0460
+sdwpf,10 min,VMD-LSTM-causal-raw,0.0223,optimistic (best epoch per horizon chosen on validation),0.3003,12.4364,15.5351
+sdwpf,10 min,Chronos-2 (ctx 512),0.0248,clean (zero-shot),0.3128,8.7816,12.0097
+sdwpf,10 min,Chronos-2+cov,0.0253,clean (zero-shot),0.3108,9.3755,12.5826
+sdwpf,1 h,Persistence,0.2456,clean,1.1809,0.0000,0.6192
+sdwpf,1 h,Climatology,0.9797,flattered (fitted on training plus validation),3.4596,-192.3716,-190.5612
+sdwpf,1 h,Blend,0.2289,flattered (fitted on training plus validation),1.1887,-0.6231,0.0000
+sdwpf,1 h,ARIMA,0.2303,clean (parameters and order from the training period only),1.1438,3.1641,3.7638
+sdwpf,1 h,LightGBM,0.2240,optimistic (early stopping on the validation period),1.1456,3.0203,3.6208
+sdwpf,1 h,LightGBM-res,0.2192,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),1.1424,3.2918,3.8906
+sdwpf,1 h,LightGBM-spatial,0.2138,optimistic (early stopping on the validation period),1.1072,6.2689,6.8493
+sdwpf,1 h,LSTM,0.2300,optimistic (best epoch per horizon chosen on validation),1.1517,2.5172,3.1209
+sdwpf,1 h,LSTM-res,0.2267,optimistic (best epoch per horizon chosen on validation),1.1652,1.3817,1.9923
+sdwpf,1 h,LSTM-spatial,0.2181,optimistic (best epoch per horizon chosen on validation),1.1421,3.3313,3.9299
+sdwpf,1 h,CNN-LSTM,0.2280,optimistic (best epoch per horizon chosen on validation),1.1386,3.6238,4.2205
+sdwpf,1 h,DLinear,0.2337,optimistic (best epoch per horizon chosen on validation),1.1483,2.7798,3.3818
+sdwpf,1 h,DLinear-res,0.2296,optimistic (best epoch per horizon chosen on validation),1.1725,0.7487,1.3633
+sdwpf,1 h,PatchTST,0.2392,optimistic (variant and epoch chosen on validation),1.1544,2.2571,2.8623
+sdwpf,1 h,VMD-LSTM-causal,0.2433,optimistic (best epoch per horizon chosen on validation),1.1886,-0.6107,0.0123
+sdwpf,1 h,VMD-LSTM-causal-raw,0.2266,optimistic (best epoch per horizon chosen on validation),1.1432,3.2337,3.8329
+sdwpf,1 h,Chronos-2 (ctx 512),0.2343,clean (zero-shot),1.1415,3.3379,3.9364
+sdwpf,1 h,Chronos-2+cov,0.2325,clean (zero-shot),1.1336,4.0151,4.6094
+sdwpf,6 h,Persistence,1.1990,clean,2.9446,0.0000,-7.1764
+sdwpf,6 h,Climatology,1.1029,flattered (fitted on training plus validation),3.4402,-16.5737,-24.9395
+sdwpf,6 h,Blend,0.8950,flattered (fitted on training plus validation),2.7509,6.6959,0.0000
+sdwpf,6 h,ARIMA,0.9309,clean (parameters and order from the training period only),2.6427,10.3194,3.8835
+sdwpf,6 h,LightGBM,0.8054,optimistic (early stopping on the validation period),2.7837,5.5623,-1.2149
+sdwpf,6 h,LightGBM-res,0.8611,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),2.7519,6.6383,-0.0617
+sdwpf,6 h,LightGBM-spatial,0.7215,optimistic (early stopping on the validation period),2.6104,11.4475,5.0927
+sdwpf,6 h,LSTM,0.9087,optimistic (best epoch per horizon chosen on validation),2.7160,7.9078,1.2989
+sdwpf,6 h,LSTM-res,0.8802,optimistic (best epoch per horizon chosen on validation),2.7508,6.7169,0.0225
+sdwpf,6 h,LSTM-spatial,0.8048,optimistic (best epoch per horizon chosen on validation),2.6354,10.6322,4.2188
+sdwpf,6 h,CNN-LSTM,0.9020,optimistic (best epoch per horizon chosen on validation),2.7039,8.3239,1.7448
+sdwpf,6 h,DLinear,0.8877,optimistic (best epoch per horizon chosen on validation),2.6971,8.5012,1.9349
+sdwpf,6 h,DLinear-res,0.8757,optimistic (best epoch per horizon chosen on validation),2.7179,7.7942,1.1771
+sdwpf,6 h,PatchTST,0.9449,optimistic (variant and epoch chosen on validation),2.8670,2.6665,-4.3185
+sdwpf,6 h,VMD-LSTM-causal,0.9040,optimistic (best epoch per horizon chosen on validation),2.7109,8.0809,1.4844
+sdwpf,6 h,VMD-LSTM-causal-raw,0.8716,optimistic (best epoch per horizon chosen on validation),2.7038,8.3255,1.7466
+sdwpf,6 h,Chronos-2 (ctx 512),0.9576,clean (zero-shot),2.7520,6.5493,-0.1571
+sdwpf,6 h,Chronos-2+cov,0.9348,clean (zero-shot),2.7151,7.8035,1.1871
+sdwpf,24 h,Persistence,1.6866,clean,4.1675,0.0000,-25.4712
+sdwpf,24 h,Climatology,1.5598,flattered (fitted on training plus validation),3.4366,17.6251,-3.3568
+sdwpf,24 h,Blend,1.4415,flattered (fitted on training plus validation),3.3236,20.3005,0.0000
+sdwpf,24 h,ARIMA,1.5166,clean (parameters and order from the training period only),3.3166,20.4877,0.2349
+sdwpf,24 h,LightGBM,1.5685,optimistic (early stopping on the validation period),3.4010,18.4518,-2.3196
+sdwpf,24 h,LightGBM-res,1.4543,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),3.3219,20.3384,0.0476
+sdwpf,24 h,LightGBM-spatial,1.5913,optimistic (early stopping on the validation period),3.3819,18.9054,-1.7504
+sdwpf,24 h,LSTM,1.4568,optimistic (best epoch per horizon chosen on validation),3.3287,20.1872,-0.1421
+sdwpf,24 h,LSTM-res,1.4290,optimistic (best epoch per horizon chosen on validation),3.4096,18.2344,-2.5923
+sdwpf,24 h,LSTM-spatial,1.4576,optimistic (best epoch per horizon chosen on validation),3.3175,20.4635,0.2045
+sdwpf,24 h,CNN-LSTM,1.4588,optimistic (best epoch per horizon chosen on validation),3.3160,20.4960,0.2453
+sdwpf,24 h,DLinear,1.4380,optimistic (best epoch per horizon chosen on validation),3.3194,20.3833,0.1039
+sdwpf,24 h,DLinear-res,1.4329,optimistic (best epoch per horizon chosen on validation),3.3438,19.8051,-0.6216
+sdwpf,24 h,PatchTST,1.4812,optimistic (variant and epoch chosen on validation),3.8131,8.4969,-14.8101
+sdwpf,24 h,VMD-LSTM-causal,1.4639,optimistic (best epoch per horizon chosen on validation),3.3214,20.3639,0.0796
+sdwpf,24 h,VMD-LSTM-causal-raw,1.4569,optimistic (best epoch per horizon chosen on validation),3.3363,20.0078,-0.3673
+sdwpf,24 h,Chronos-2 (ctx 512),1.7027,clean (zero-shot),3.7659,9.6318,-13.3861
+sdwpf,24 h,Chronos-2+cov,1.6243,clean (zero-shot),3.7190,10.7546,-11.9773
+ndbc44025,10 min,Persistence,0.0357,clean,0.4660,0.0000,0.6703
+ndbc44025,10 min,Climatology,1.6176,flattered (fitted on training plus validation),3.3908,-627.6808,-622.8034
+ndbc44025,10 min,Blend,0.0359,flattered (fitted on training plus validation),0.4691,-0.6748,0.0000
+ndbc44025,10 min,ARIMA,0.0364,clean (parameters and order from the training period only),0.4672,-0.2565,0.4155
+ndbc44025,10 min,LightGBM,0.0488,optimistic (early stopping on the validation period),0.5835,-25.2136,-24.3744
+ndbc44025,10 min,LightGBM-res,0.0358,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),0.4674,-0.3122,0.3602
+ndbc44025,10 min,LSTM,0.0360,optimistic (best epoch per horizon chosen on validation),0.4649,0.2346,0.9033
+ndbc44025,10 min,LSTM-res,0.0359,optimistic (best epoch per horizon chosen on validation),0.4690,-0.6347,0.0398
+ndbc44025,10 min,CNN-LSTM,0.0368,optimistic (best epoch per horizon chosen on validation),0.4724,-1.3882,-0.7086
+ndbc44025,10 min,DLinear,0.0359,optimistic (best epoch per horizon chosen on validation),0.4685,-0.5309,0.1430
+ndbc44025,10 min,DLinear-res,0.0368,optimistic (best epoch per horizon chosen on validation),0.4723,-1.3469,-0.6676
+ndbc44025,10 min,PatchTST,0.0364,optimistic (variant and epoch chosen on validation),0.4691,-0.6673,0.0074
+ndbc44025,10 min,VMD-LSTM-causal,0.0465,optimistic (best epoch per horizon chosen on validation),0.5563,-19.4026,-18.6023
+ndbc44025,10 min,VMD-LSTM-causal-raw,0.0369,optimistic (best epoch per horizon chosen on validation),0.4733,-1.5758,-0.8949
+ndbc44025,10 min,Chronos-2 (ctx 512),0.0366,clean (zero-shot),0.4720,-1.2843,-0.6054
+ndbc44025,10 min,Chronos-2+cov,0.0360,clean (zero-shot),0.4715,-1.1734,-0.4953
+ndbc44025,1 h,Persistence,0.1825,clean,1.1002,0.0000,-0.5926
+ndbc44025,1 h,Climatology,1.6176,flattered (fitted on training plus validation),3.3917,-208.2924,-210.1193
+ndbc44025,1 h,Blend,0.1743,flattered (fitted on training plus validation),1.0938,0.5891,0.0000
+ndbc44025,1 h,ARIMA,0.1845,clean (parameters and order from the training period only),1.1007,-0.0452,-0.6381
+ndbc44025,1 h,LightGBM,0.2405,optimistic (early stopping on the validation period),1.2842,-16.7287,-17.4204
+ndbc44025,1 h,LightGBM-res,0.1737,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),1.0917,0.7748,0.1868
+ndbc44025,1 h,LSTM,0.1803,optimistic (best epoch per horizon chosen on validation),1.0902,0.9062,0.3190
+ndbc44025,1 h,LSTM-res,0.1737,optimistic (best epoch per horizon chosen on validation),1.0900,0.9266,0.3396
+ndbc44025,1 h,CNN-LSTM,0.1822,optimistic (best epoch per horizon chosen on validation),1.0981,0.1923,-0.3991
+ndbc44025,1 h,DLinear,0.1832,optimistic (best epoch per horizon chosen on validation),1.0964,0.3518,-0.2387
+ndbc44025,1 h,DLinear-res,0.1767,optimistic (best epoch per horizon chosen on validation),1.0997,0.0522,-0.5400
+ndbc44025,1 h,PatchTST,0.1843,optimistic (variant and epoch chosen on validation),1.1011,-0.0798,-0.6729
+ndbc44025,1 h,VMD-LSTM-causal,0.1893,optimistic (best epoch per horizon chosen on validation),1.1205,-1.8449,-2.4484
+ndbc44025,1 h,VMD-LSTM-causal-raw,0.1828,optimistic (best epoch per horizon chosen on validation),1.0948,0.4898,-0.0999
+ndbc44025,1 h,Chronos-2 (ctx 512),0.1863,clean (zero-shot),1.1030,-0.2512,-0.8453
+ndbc44025,1 h,Chronos-2+cov,0.1566,clean (zero-shot),1.0070,8.4764,7.9341
+ndbc44025,6 h,Persistence,1.0529,clean,2.6443,0.0000,-7.7400
+ndbc44025,6 h,Climatology,1.6172,flattered (fitted on training plus validation),3.3922,-28.2690,-38.1971
+ndbc44025,6 h,Blend,0.8706,flattered (fitted on training plus validation),2.4546,7.1840,0.0000
+ndbc44025,6 h,ARIMA,1.0251,clean (parameters and order from the training period only),2.5581,3.2644,-4.2230
+ndbc44025,6 h,LightGBM,1.0964,optimistic (early stopping on the validation period),2.6726,-1.0647,-8.8871
+ndbc44025,6 h,LightGBM-res,0.8496,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),2.4589,7.0218,-0.1747
+ndbc44025,6 h,LSTM,0.9856,optimistic (best epoch per horizon chosen on validation),2.5091,5.1210,-2.2227
+ndbc44025,6 h,LSTM-res,0.8613,optimistic (best epoch per horizon chosen on validation),2.4273,8.2146,1.1103
+ndbc44025,6 h,CNN-LSTM,0.9820,optimistic (best epoch per horizon chosen on validation),2.5079,5.1655,-2.1747
+ndbc44025,6 h,DLinear,0.9878,optimistic (best epoch per horizon chosen on validation),2.5239,4.5585,-2.8287
+ndbc44025,6 h,DLinear-res,0.8914,optimistic (best epoch per horizon chosen on validation),2.4654,6.7752,-0.4404
+ndbc44025,6 h,PatchTST,1.0042,optimistic (variant and epoch chosen on validation),2.5679,2.8902,-4.6262
+ndbc44025,6 h,VMD-LSTM-causal,0.9737,optimistic (best epoch per horizon chosen on validation),2.4865,5.9707,-1.3072
+ndbc44025,6 h,VMD-LSTM-causal-raw,0.9738,optimistic (best epoch per horizon chosen on validation),2.4852,6.0232,-1.2507
+ndbc44025,6 h,Chronos-2 (ctx 512),1.0781,clean (zero-shot),2.6151,1.1019,-6.5529
+ndbc44025,6 h,Chronos-2+cov,0.4045,clean (zero-shot),1.6247,38.5588,33.8033
+ndbc44025,6 h,IFS-MOS,0.4246,clean (least squares on training origins; climatology fallback where NWP is missing),1.6288,38.4040,33.6364
+ndbc44025,6 h,AIFS-MOS,0.3400,clean (least squares on training origins; climatology fallback where NWP is missing),1.4878,43.7382,39.3835
+ndbc44025,6 h,AIFS-MOS+blend,0.3163,slightly optimistic (blend coefficient fitted on training plus validation),1.4460,45.3223,41.0902
+ndbc44025,6 h,LightGBM+IFS,0.4248,optimistic (early stopping on the validation period),1.6588,37.2713,32.4161
+ndbc44025,6 h,LightGBM+AIFS,0.4171,optimistic (early stopping on the validation period),1.6770,36.5824,31.6739
+ndbc44025,24 h,Persistence,2.7327,clean,4.2102,0.0000,-27.6038
+ndbc44025,24 h,Climatology,1.6309,flattered (fitted on training plus validation),3.3853,19.5990,-2.5947
+ndbc44025,24 h,Blend,1.5917,flattered (fitted on training plus validation),3.2996,21.6324,0.0000
+ndbc44025,24 h,ARIMA,2.2090,clean (parameters and order from the training period only),3.6498,13.3146,-10.6139
+ndbc44025,24 h,LightGBM,2.2763,optimistic (early stopping on the validation period),3.8301,9.0293,-16.0820
+ndbc44025,24 h,LightGBM-res,1.5888,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),3.3128,21.3197,-0.3990
+ndbc44025,24 h,LSTM,2.0348,optimistic (best epoch per horizon chosen on validation),3.5404,15.9134,-7.2976
+ndbc44025,24 h,LSTM-res,1.5933,optimistic (best epoch per horizon chosen on validation),3.2934,21.7800,0.1884
+ndbc44025,24 h,CNN-LSTM,2.0440,optimistic (best epoch per horizon chosen on validation),3.5438,15.8300,-7.4040
+ndbc44025,24 h,DLinear,1.9896,optimistic (best epoch per horizon chosen on validation),3.5039,16.7767,-6.1960
+ndbc44025,24 h,DLinear-res,1.5890,optimistic (best epoch per horizon chosen on validation),3.3227,21.0841,-0.6997
+ndbc44025,24 h,PatchTST,2.2887,optimistic (variant and epoch chosen on validation),3.7801,10.2159,-14.5678
+ndbc44025,24 h,VMD-LSTM-causal,2.0346,optimistic (best epoch per horizon chosen on validation),3.5350,16.0412,-7.1345
+ndbc44025,24 h,VMD-LSTM-causal-raw,2.0320,optimistic (best epoch per horizon chosen on validation),3.5361,16.0152,-7.1677
+ndbc44025,24 h,Chronos-2 (ctx 512),2.4101,clean (zero-shot),4.0443,3.9387,-22.5778
+ndbc44025,24 h,Chronos-2+cov,0.5361,clean (zero-shot),1.8896,55.1265,42.7398
+ndbc44025,24 h,IFS-MOS,0.5125,clean (least squares on training origins; climatology fallback where NWP is missing),1.8753,55.4590,43.1640
+ndbc44025,24 h,AIFS-MOS,0.3912,clean (least squares on training origins; climatology fallback where NWP is missing),1.6588,60.6130,49.7407
+ndbc44025,24 h,AIFS-MOS+blend,0.3912,slightly optimistic (blend coefficient fitted on training plus validation),1.6407,61.0428,50.2891
+ndbc44025,24 h,LightGBM+IFS,0.7414,optimistic (early stopping on the validation period),2.2427,46.7317,32.0276
+ndbc44025,24 h,LightGBM+AIFS,0.4912,optimistic (early stopping on the validation period),1.9074,54.7045,42.2013
+nrelm2,10 min,Persistence,0.1122,clean,1.2104,0.0000,-0.3276
+nrelm2,10 min,Climatology,1.3633,flattered (fitted on training plus validation),3.8944,-221.7541,-222.8081
+nrelm2,10 min,Blend,0.1108,flattered (fitted on training plus validation),1.2064,0.3265,0.0000
+nrelm2,10 min,ARIMA,0.1086,clean (parameters and order from the training period only),1.1872,1.9142,1.5929
+nrelm2,10 min,LightGBM,0.1114,optimistic (early stopping on the validation period),1.1961,1.1784,0.8547
+nrelm2,10 min,LightGBM-res,0.1086,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),1.1929,1.4460,1.1231
+nrelm2,10 min,LSTM,0.1093,optimistic (best epoch per horizon chosen on validation),1.1893,1.7384,1.4165
+nrelm2,10 min,LSTM-res,0.1095,optimistic (best epoch per horizon chosen on validation),1.1986,0.9721,0.6477
+nrelm2,10 min,CNN-LSTM,0.1088,optimistic (best epoch per horizon chosen on validation),1.1876,1.8833,1.5618
+nrelm2,10 min,DLinear,0.1095,optimistic (best epoch per horizon chosen on validation),1.1939,1.3591,1.0360
+nrelm2,10 min,DLinear-res,0.1101,optimistic (best epoch per horizon chosen on validation),1.2048,0.4550,0.1289
+nrelm2,10 min,PatchTST,0.1106,optimistic (variant and epoch chosen on validation),1.1949,1.2749,0.9515
+nrelm2,10 min,VMD-LSTM-causal,0.1328,optimistic (best epoch per horizon chosen on validation),1.2910,-6.6604,-7.0098
+nrelm2,10 min,VMD-LSTM-causal-raw,0.1095,optimistic (best epoch per horizon chosen on validation),1.1947,1.2967,0.9734
+nrelm2,10 min,Chronos-2 (ctx 512),0.1136,clean (zero-shot),1.2153,-0.4094,-0.7383
+nrelm2,10 min,Chronos-2+cov,0.1131,clean (zero-shot),1.2114,-0.0867,-0.4146
+nrelm2,1 h,Persistence,0.6088,clean,2.7105,0.0000,-5.7060
+nrelm2,1 h,Climatology,1.3633,flattered (fitted on training plus validation),3.8946,-43.6851,-51.8838
+nrelm2,1 h,Blend,0.5299,flattered (fitted on training plus validation),2.5642,5.3980,0.0000
+nrelm2,1 h,ARIMA,0.5305,clean (parameters and order from the training period only),2.4933,8.0135,2.7647
+nrelm2,1 h,LightGBM,0.5490,optimistic (early stopping on the validation period),2.5035,7.6389,2.3687
+nrelm2,1 h,LightGBM-res,0.5163,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),2.5190,7.0670,1.7642
+nrelm2,1 h,LSTM,0.5288,optimistic (best epoch per horizon chosen on validation),2.5022,7.6846,2.4170
+nrelm2,1 h,LSTM-res,0.5137,optimistic (best epoch per horizon chosen on validation),2.5170,7.1380,1.8392
+nrelm2,1 h,CNN-LSTM,0.5272,optimistic (best epoch per horizon chosen on validation),2.4852,8.3113,3.0795
+nrelm2,1 h,DLinear,0.5326,optimistic (best epoch per horizon chosen on validation),2.5004,7.7525,2.4889
+nrelm2,1 h,DLinear-res,0.5177,optimistic (best epoch per horizon chosen on validation),2.5320,6.5845,1.2542
+nrelm2,1 h,PatchTST,0.5433,optimistic (variant and epoch chosen on validation),2.5177,7.1148,1.8147
+nrelm2,1 h,VMD-LSTM-causal,0.5292,optimistic (best epoch per horizon chosen on validation),2.5004,7.7526,2.4889
+nrelm2,1 h,VMD-LSTM-causal-raw,0.5219,optimistic (best epoch per horizon chosen on validation),2.4825,8.4105,3.1844
+nrelm2,1 h,Chronos-2 (ctx 512),0.5718,clean (zero-shot),2.5650,5.3680,-0.0318
+nrelm2,1 h,Chronos-2+cov,0.5575,clean (zero-shot),2.5390,6.3266,0.9815
+nrelm2,6 h,Persistence,1.6137,clean,4.1785,0.0000,-18.0864
+nrelm2,6 h,Climatology,1.3615,flattered (fitted on training plus validation),3.8948,6.7902,-10.0681
+nrelm2,6 h,Blend,1.1173,flattered (fitted on training plus validation),3.5385,15.3162,0.0000
+nrelm2,6 h,ARIMA,1.1272,clean (parameters and order from the training period only),3.4693,16.9731,1.9566
+nrelm2,6 h,LightGBM,1.1886,optimistic (early stopping on the validation period),3.5050,16.1189,0.9478
+nrelm2,6 h,LightGBM-res,1.1110,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),3.5165,15.8424,0.6213
+nrelm2,6 h,LSTM,1.1362,optimistic (best epoch per horizon chosen on validation),3.4926,16.4152,1.2977
+nrelm2,6 h,LSTM-res,1.0915,optimistic (best epoch per horizon chosen on validation),3.4819,16.6712,1.6000
+nrelm2,6 h,CNN-LSTM,1.1272,optimistic (best epoch per horizon chosen on validation),3.4700,16.9552,1.9354
+nrelm2,6 h,DLinear,1.1385,optimistic (best epoch per horizon chosen on validation),3.4827,16.6513,1.5766
+nrelm2,6 h,DLinear-res,1.0864,optimistic (best epoch per horizon chosen on validation),3.5055,16.1061,0.9327
+nrelm2,6 h,PatchTST,1.2730,optimistic (variant and epoch chosen on validation),3.5856,14.1891,-1.3310
+nrelm2,6 h,VMD-LSTM-causal,1.0956,optimistic (best epoch per horizon chosen on validation),3.4556,17.3012,2.3439
+nrelm2,6 h,VMD-LSTM-causal-raw,1.0939,optimistic (best epoch per horizon chosen on validation),3.4579,17.2458,2.2785
+nrelm2,6 h,Chronos-2 (ctx 512),1.3912,clean (zero-shot),3.6508,12.6289,-3.1733
+nrelm2,6 h,Chronos-2+cov,1.2438,clean (zero-shot),3.5218,15.7164,0.4725
+nrelm2,6 h,IFS-MOS,1.2775,clean (least squares on training origins; climatology fallback where NWP is missing),3.5693,14.5798,-0.8696
+nrelm2,6 h,AIFS-MOS,1.1828,clean (least squares on training origins; climatology fallback where NWP is missing),3.4076,18.4484,3.6986
+nrelm2,6 h,AIFS-MOS+blend,1.0041,slightly optimistic (blend coefficient fitted on training plus validation),3.2733,21.6619,7.4934
+nrelm2,6 h,LightGBM+IFS,1.0199,optimistic (early stopping on the validation period),3.2988,21.0518,6.7730
+nrelm2,6 h,LightGBM+AIFS,1.0291,optimistic (early stopping on the validation period),3.2326,22.6366,8.6443
+nrelm2,24 h,Persistence,2.7869,clean,5.0096,0.0000,-30.1257
+nrelm2,24 h,Climatology,1.3664,flattered (fitted on training plus validation),3.8953,22.2420,-1.1831
+nrelm2,24 h,Blend,1.3841,flattered (fitted on training plus validation),3.8498,23.1512,0.0000
+nrelm2,24 h,ARIMA,1.4436,clean (parameters and order from the training period only),3.8214,23.7168,0.7360
+nrelm2,24 h,LightGBM,1.4289,optimistic (early stopping on the validation period),3.8749,22.6502,-0.6519
+nrelm2,24 h,LightGBM-res,1.3863,optimistic (early stopping on validation; blend and climatology features fitted on training plus validation),3.8507,23.1324,-0.0245
+nrelm2,24 h,LSTM,1.4535,optimistic (best epoch per horizon chosen on validation),3.8249,23.6479,0.6463
+nrelm2,24 h,LSTM-res,1.3830,optimistic (best epoch per horizon chosen on validation),3.8441,23.2648,0.1478
+nrelm2,24 h,CNN-LSTM,1.4511,optimistic (best epoch per horizon chosen on validation),3.8187,23.7711,0.8067
+nrelm2,24 h,DLinear,1.4532,optimistic (best epoch per horizon chosen on validation),3.8266,23.6127,0.6006
+nrelm2,24 h,DLinear-res,1.3961,optimistic (best epoch per horizon chosen on validation),3.8505,23.1377,-0.0176
+nrelm2,24 h,PatchTST,1.7874,optimistic (variant and epoch chosen on validation),4.1042,18.0715,-6.6100
+nrelm2,24 h,VMD-LSTM-causal,1.4521,optimistic (best epoch per horizon chosen on validation),3.8175,23.7962,0.8394
+nrelm2,24 h,VMD-LSTM-causal-raw,1.4510,optimistic (best epoch per horizon chosen on validation),3.8167,23.8112,0.8588
+nrelm2,24 h,Chronos-2 (ctx 512),1.9804,clean (zero-shot),4.3525,13.1163,-13.0580
+nrelm2,24 h,Chronos-2+cov,1.6020,clean (zero-shot),3.8551,23.0448,-0.1385
+nrelm2,24 h,IFS-MOS,1.3157,clean (least squares on training origins; climatology fallback where NWP is missing),3.6232,27.6749,5.8865
+nrelm2,24 h,AIFS-MOS,1.2090,clean (least squares on training origins; climatology fallback where NWP is missing),3.4458,31.2151,10.4932
+nrelm2,24 h,AIFS-MOS+blend,1.1895,slightly optimistic (blend coefficient fitted on training plus validation),3.4651,30.8306,9.9929
+nrelm2,24 h,LightGBM+IFS,1.2207,optimistic (early stopping on the validation period),3.5646,28.8448,7.4088
+nrelm2,24 h,LightGBM+AIFS,1.2134,optimistic (early stopping on the validation period),3.4418,31.2951,10.5973

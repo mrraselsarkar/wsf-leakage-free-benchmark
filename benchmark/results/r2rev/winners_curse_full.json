@@ -1,0 +1,82 @@
+{
+ "pool": "all models of the 23 that have a validation forecast accepted by the fidelity check",
+ "n_cells": 16,
+ "n_pool_min": 16,
+ "n_pool_max": 21,
+ "full_pool": {
+  "selection_matches_test_best": 8,
+  "selection_changes": 8,
+  "mean_gap_pers": 0.7237483528812099,
+  "max_gap_pers": 4.2626088802368,
+  "max_gap_pers_cell": "kelmarsh 6 h",
+  "mean_gap_blend": 0.8200969429749093,
+  "max_gap_blend": 4.52113992193933,
+  "max_gap_blend_cell": "kelmarsh 6 h",
+  "median_gap_pers": 0.11730656883685499,
+  "val_best_is_reference_cells": 1,
+  "val_best_test_skill_over_blend_negative_cells": 1,
+  "changed_cells": [
+   "kelmarsh 6 h: val LSTM-res -> test LSTM-spatial (gap 4.3 pers, 4.5 blend)",
+   "kelmarsh 24 h: val LightGBM-res -> test LSTM-spatial (gap 1.6 pers, 2.0 blend)",
+   "sdwpf 24 h: val LSTM-res -> test CNN-LSTM (gap 2.3 pers, 2.8 blend)",
+   "ndbc44025 10 min: val Persistence -> test LSTM (gap 0.2 pers, 0.2 blend)",
+   "nrelm2 10 min: val LightGBM-res -> test ARIMA (gap 0.5 pers, 0.5 blend)",
+   "nrelm2 1 h: val LSTM-res -> test VMD-LSTM-causal-raw (gap 1.3 pers, 1.3 blend)",
+   "nrelm2 6 h: val AIFS-MOS+blend -> test LightGBM+AIFS (gap 1.0 pers, 1.2 blend)",
+   "nrelm2 24 h: val AIFS-MOS+blend -> test LightGBM+AIFS (gap 0.5 pers, 0.6 blend)"
+  ]
+ },
+ "restricted_pool_round1_recomputed": {
+  "mean_gap_pers_test_best_in_pool": 1.1839700309719314,
+  "max_gap_pers_test_best_in_pool": 7.159580169789329,
+  "mean_gap_pers_table8_vs_val_best": 7.492800303757525,
+  "max_gap_pers_table8_vs_val_best": 39.958698693124475,
+  "note": "round-1 values in the manuscript: 1.2 mean and 7.2 maximum (test-best in the 12-model pool minus validation-best)"
+ },
+ "fidelity_accepted": {
+  "kelmarsh|ARIMA": true,
+  "kelmarsh|Chronos-2 (ctx 512)": true,
+  "kelmarsh|Chronos-2+cov": true,
+  "kelmarsh|LightGBM": true,
+  "kelmarsh|LightGBM-res": true,
+  "kelmarsh|LightGBM-spatial": true,
+  "ndbc44025|AIFS-MOS": true,
+  "ndbc44025|AIFS-MOS+blend": true,
+  "ndbc44025|ARIMA": true,
+  "ndbc44025|Chronos-2 (ctx 512)": true,
+  "ndbc44025|Chronos-2+cov": true,
+  "ndbc44025|IFS-MOS": true,
+  "ndbc44025|IFS-MOS+blend": true,
+  "ndbc44025|LightGBM": true,
+  "ndbc44025|LightGBM+AIFS": true,
+  "ndbc44025|LightGBM+IFS": true,
+  "ndbc44025|LightGBM-res": true,
+  "nrelm2|AIFS-MOS": true,
+  "nrelm2|AIFS-MOS+blend": true,
+  "nrelm2|ARIMA": true,
+  "nrelm2|Chronos-2 (ctx 512)": true,
+  "nrelm2|Chronos-2+cov": true,
+  "nrelm2|IFS-MOS": true,
+  "nrelm2|IFS-MOS+blend": true,
+  "nrelm2|LightGBM": true,
+  "nrelm2|LightGBM+AIFS": true,
+  "nrelm2|LightGBM+IFS": true,
+  "nrelm2|LightGBM-res": true,
+  "sdwpf|ARIMA": true,
+  "sdwpf|Chronos-2 (ctx 512)": true,
+  "sdwpf|Chronos-2+cov": true,
+  "sdwpf|LightGBM": true,
+  "sdwpf|LightGBM-res": true,
+  "sdwpf|LightGBM-spatial": true
+ },
+ "accept_tolerance": {
+  "default": 0.0001,
+  "ARIMA": 0.01
+ },
+ "n_val_origins": {
+  "kelmarsh": 8258,
+  "sdwpf": 2898,
+  "ndbc44025": 8628,
+  "nrelm2": 8640
+ }
+}

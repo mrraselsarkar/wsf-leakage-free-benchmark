@@ -1,0 +1,23 @@
+﻿python.exe : W1125 12:49:24.946000 13852 Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] 
+NOTE: Redirects are currently not supported in Windows or MacOs.
+At line:1 char:864
++ ... skipped" }; & $py -I benchmark\code\run_chronos.py *> "benchmark\resu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (W1125 12:49:24....ndows or MacOs.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  35%|###4      | 59/170 [00:00<00:00, 539.35it/s]
+Loading weights:  72%|#######2  | 123/170 [00:00<00:00, 595.62it/s]
+Loading weights: 100%|##########| 170/170 [00:00<00:00, 604.97it/s]
+kelmarsh Chronos-2 (ctx 144) {'n_test': 49399, 'n_val': 0, 'sec': 31.1}
+kelmarsh Chronos-2 (ctx 512) {'n_test': 49399, 'n_val': 8258, 'sec': 79.4}
+sdwpf Chronos-2 (ctx 144) {'n_test': 20919, 'n_val': 0, 'sec': 13.1}
+sdwpf Chronos-2 (ctx 512) {'n_test': 20919, 'n_val': 2898, 'sec': 32.8}
+ndbc44025 Chronos-2 (ctx 144) {'n_test': 52016, 'n_val': 0, 'sec': 32.4}
+ndbc44025 Chronos-2 (ctx 512) {'n_test': 52016, 'n_val': 8628, 'sec': 84.4}
+nrelm2 Chronos-2 (ctx 144) {'n_test': 52416, 'n_val': 0, 'sec': 32.9}
+nrelm2 Chronos-2 (ctx 512) {'n_test': 52416, 'n_val': 8640, 'sec': 84.3}

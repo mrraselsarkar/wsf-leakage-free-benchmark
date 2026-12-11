@@ -1,0 +1,226 @@
+{
+ "qian2019decomposition": {
+  "doi": "10.1016/j.apenergy.2018.10.080",
+  "title": "A review and discussion of decomposition-based hybrid models for wind energy forecasting applications",
+  "container": "Applied Energy",
+  "type": "journal-article",
+  "year": 2019,
+  "language": "en"
+ },
+ "hanifi2020critical": {
+  "doi": "10.3390/en13153764",
+  "title": "A Critical Review of Wind Power Forecasting Methods—Past, Present and Future",
+  "container": "Energies",
+  "type": "journal-article",
+  "year": 2020,
+  "language": "en"
+ },
+ "tawn2022vst": {
+  "doi": "10.1016/j.rser.2021.111758",
+  "title": "A review of very short-term wind and solar power forecasting",
+  "container": "Renewable and Sustainable Energy Reviews",
+  "type": "journal-article",
+  "year": 2022,
+  "language": "en"
+ },
+ "tuncar2024review": {
+  "doi": "10.1016/j.egyr.2024.06.006",
+  "title": "A review of short-term wind power generation forecasting methods in recent technological trends",
+  "container": "Energy Reports",
+  "type": "journal-article",
+  "year": 2024,
+  "language": "en"
+ },
+ "manzano2025windreview": {
+  "doi": "10.3390/wind5040029",
+  "title": "A Systematic Review of Wind Energy Forecasting Models Based on Deep Neural Networks",
+  "container": "Wind",
+  "type": "journal-article",
+  "year": 2025,
+  "language": "en"
+ },
+ "ferdaus2026foundation": {
+  "doi": "10.1016/j.rser.2025.116452",
+  "title": "Foundation models for clean energy forecasting: A comprehensive review",
+  "container": "Renewable and Sustainable Energy Reviews",
+  "type": "journal-article",
+  "year": 2026,
+  "language": "en"
+ },
+ "sweeney2020future": {
+  "doi": "10.1002/wene.365",
+  "title": "The future of forecasting for renewable energy",
+  "container": "WIREs Energy and Environment",
+  "type": "journal-article",
+  "year": 2019,
+  "language": "en"
+ },
+ "hong2020energyforecasting": {
+  "doi": "10.1109/oajpe.2020.3029979",
+  "title": "Energy Forecasting: A Review and Outlook",
+  "container": "IEEE Open Access Journal of Power and Energy",
+  "type": "journal-article",
+  "year": 2020,
+  "language": null
+ },
+ "effenberger2022collection": {
+  "doi": "10.1002/we.2766",
+  "title": "A collection and categorization of open‐source wind and wind power datasets",
+  "container": "Wind Energy",
+  "type": "journal-article",
+  "year": 2022,
+  "language": "en"
+ },
+ "gallego2015ramp": {
+  "doi": "10.1016/j.rser.2015.07.154",
+  "title": "A review on the recent history of wind power ramp forecasting",
+  "container": "Renewable and Sustainable Energy Reviews",
+  "type": "journal-article",
+  "year": 2015,
+  "language": "en"
+ },
+ "shaw2019wfip2": {
+  "doi": "10.1175/bams-d-18-0036.1",
+  "title": "The Second Wind Forecast Improvement Project (WFIP2): General Overview",
+  "container": "Bulletin of the American Meteorological Society",
+  "type": "journal-article",
+  "year": 2019,
+  "language": null
+ },
+ "olson2019wfip2": {
+  "doi": "10.1175/bams-d-18-0040.1",
+  "title": "Improving Wind Energy Forecasting through Numerical Weather Prediction Model Development",
+  "container": "Bulletin of the American Meteorological Society",
+  "type": "journal-article",
+  "year": 2019,
+  "language": null
+ },
+ "foley2012current": {
+  "doi": "10.1016/j.renene.2011.05.033",
+  "title": "Current methods and advances in forecasting of wind power generation",
+  "container": "Renewable Energy",
+  "type": "journal-article",
+  "year": 2012,
+  "language": "en"
+ },
+ "troccoli2012long": {
+  "doi": "10.1175/2011jcli4198.1",
+  "title": "Long-Term Wind Speed Trends over Australia",
+  "container": "Journal of Climate",
+  "type": "journal-article",
+  "year": 2012,
+  "language": "en"
+ },
+ "valldecabres2018very": {
+  "doi": "10.5194/wes-3-313-2018",
+  "title": "Very short-term forecast of near-coastal flow using scanning lidars",
+  "container": "Wind Energy Science",
+  "type": "journal-article",
+  "year": 2018,
+  "language": "en"
+ },
+ "theuer2020minutescale": {
+  "doi": "10.5194/wes-5-1449-2020",
+  "title": "Minute-scale power forecast of offshore wind turbines  using long-range single-Doppler lidar measurements",
+  "container": "Wind Energy Science",
+  "type": "journal-article",
+  "year": 2020,
+  "language": "en"
+ },
+ "dowell2016veryshortterm": {
+  "doi": "10.1109/tsg.2015.2424078",
+  "title": "Very-Short-Term Probabilistic Wind Power Forecasts by Sparse Vector Autoregression",
+  "container": "IEEE Transactions on Smart Grid",
+  "type": "journal-article",
+  "year": 2015,
+  "language": null
+ },
+ "pinson2012veryshortterm": {
+  "doi": "10.1111/j.1467-9876.2011.01026.x",
+  "title": "Very-Short-Term Probabilistic Forecasting of Wind Power With Generalized Logit–Normal Distributions",
+  "container": "Journal of the Royal Statistical Society Series C: Applied Statistics",
+  "type": "journal-article",
+  "year": 2012,
+  "language": "en"
+ },
+ "ziel2016forecasting": {
+  "doi": "10.1016/j.apenergy.2016.05.111",
+  "title": "Forecasting wind power – Modeling periodic and non-linear effects under conditional heteroscedasticity",
+  "container": "Applied Energy",
+  "type": "journal-article",
+  "year": 2016,
+  "language": "en"
+ },
+ "zhao2018correlationconstrained": {
+  "doi": "10.1109/tpwrs.2018.2794450",
+  "title": "Correlation-Constrained and Sparsity-Controlled Vector Autoregressive Model for Spatio-Temporal Wind Power Forecasting",
+  "container": "IEEE Transactions on Power Systems",
+  "type": "journal-article",
+  "year": 2018,
+  "language": null
+ },
+ "azizezzat2019spatiotemporal": {
+  "doi": "10.1214/19-aoas1243",
+  "title": "Spatio-temporal short-term wind forecast: A calibrated regime-switching method",
+  "container": "The Annals of Applied Statistics",
+  "type": "journal-article",
+  "year": 2019,
+  "language": null
+ },
+ "browell2018improved": {
+  "doi": "10.1002/we.2207",
+  "title": "Improved very short‐term spatio‐temporal wind forecasting using atmospheric regimes",
+  "container": "Wind Energy",
+  "type": "journal-article",
+  "year": 2018,
+  "language": "en"
+ },
+ "hering2010powering": {
+  "doi": "10.1198/jasa.2009.ap08117",
+  "title": "Powering Up With Space-Time Wind Forecasting",
+  "container": "Journal of the American Statistical Association",
+  "type": "journal-article",
+  "year": 2010,
+  "language": "en"
+ },
+ "chen2014wind": {
+  "doi": "10.1109/tpwrs.2013.2282366",
+  "title": "Wind Power Forecasts Using Gaussian Processes and Numerical Weather Prediction",
+  "container": "IEEE Transactions on Power Systems",
+  "type": "journal-article",
+  "year": 2014,
+  "language": null
+ },
+ "pinson2013wind": {
+  "doi": "10.1214/13-sts445",
+  "title": "Wind Energy: Forecasting Challenges for Its Operational Management",
+  "container": "Statistical Science",
+  "type": "journal-article",
+  "year": 2013,
+  "language": null
+ },
+ "vannitsem2021postprocessing": {
+  "doi": "10.1175/bams-d-19-0308.1",
+  "title": "Statistical Postprocessing for Weather Forecasts: Review, Challenges, and Avenues in a Big Data World",
+  "container": "Bulletin of the American Meteorological Society",
+  "type": "journal-article",
+  "year": 2021,
+  "language": null
+ },
+ "schulz2022gusts": {
+  "doi": "10.1175/mwr-d-21-0150.1",
+  "title": "Machine Learning Methods for Postprocessing Ensemble Forecasts of Wind Gusts: A Systematic Comparison",
+  "container": "Monthly Weather Review",
+  "type": "journal-article",
+  "year": 2022,
+  "language": null
+ },
+ "gilbert2021access": {
+  "doi": "10.1016/j.ijforecast.2020.03.007",
+  "title": "Probabilistic access forecasting for improved offshore operations",
+  "container": "International Journal of Forecasting",
+  "type": "journal-article",
+  "year": 2021,
+  "language": "en"
+ }
+}

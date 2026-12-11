@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+benchmark/data/raw/
+benchmark/data/processed/
+benchmark/results/preds/
+figures/*
+!figures/.gitkeep
+tables/*
+!tables/.gitkeep

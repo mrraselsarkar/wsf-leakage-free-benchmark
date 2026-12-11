@@ -1,0 +1,226 @@
+{
+ "n_screened": 3876,
+ "title_only": {
+  "screened": 1089,
+  "included": 995,
+  "rate_pct": 91.4,
+  "rate_ci95_wilson_pct": [
+   89.6,
+   92.9
+  ]
+ },
+ "with_abstract": {
+  "screened": 2787,
+  "included": 2467,
+  "rate_pct": 88.5,
+  "rate_ci95_wilson_pct": [
+   87.3,
+   89.6
+  ]
+ },
+ "included_total": 3462,
+ "included_by_kind": {
+  "primary": 3411,
+  "review": 51
+ },
+ "primary_total": 3411,
+ "primary_without_abstract": 982,
+ "primary_with_abstract": 2429,
+ "lead_time_share": {
+  "k": 512,
+  "n": 2429,
+  "pct": 21.1,
+  "ci95_wilson_pct": [
+   19.5,
+   22.7
+  ]
+ },
+ "persistence_share": {
+  "k": 94,
+  "n": 2429,
+  "pct": 3.9,
+  "ci95_wilson_pct": [
+   3.2,
+   4.7
+  ]
+ },
+ "check_against_abstract_coverage_json": {
+  "time_ci": [
+   19.5,
+   22.7
+  ],
+  "persistence_ci": [
+   3.2,
+   4.7
+  ],
+  "match": true,
+  "method": "Wilson score interval (r1rev_abstract_coverage.py: wilson())"
+ },
+ "share_denominator_note": "Shares are of primary studies WITH an abstract (n = 2429); the 982 primary studies without abstract are outside the denominator.",
+ "screening_check": {
+  "pairs_saved": false,
+  "note": "paired decisions of the 300 records and 273 horizon statements are not in the repository; intervals are analytic from the reported counts (pe backed out of po and kappa), approximate",
+  "decisions": {
+   "n": 300,
+   "agreements": 297,
+   "po": 0.99,
+   "kappa_reported": 0.936,
+   "pe_implied": 0.8437,
+   "kappa_ci95_normal": [
+    0.864,
+    1.0
+   ],
+   "se": 0.0368,
+   "kappa_ci95_wilson_po": [
+    0.814,
+    0.981
+   ]
+  },
+  "horizon_statements": {
+   "n": 273,
+   "agreements": 269,
+   "po": 0.9853,
+   "kappa_reported": 0.978,
+   "pe_implied": 0.334,
+   "kappa_ci95_normal": [
+    0.957,
+    0.999
+   ],
+   "se": 0.0109,
+   "kappa_ci95_wilson_po": [
+    0.944,
+    0.991
+   ]
+  }
+ },
+ "appraisal_n14": {
+  "per_property": {
+   "horizon": {
+    "agreements": 14,
+    "n": 14,
+    "agreement": 1.0,
+    "agreement_ci95_wilson": [
+     0.785,
+     1.0
+    ],
+    "kappa": 1.0,
+    "kappa_boot_ci95": [
+     1.0,
+     1.0
+    ],
+    "boot_degenerate_share": 0.0,
+    "categories": [
+     "no",
+     "yes"
+    ]
+   },
+   "persistence_baseline": {
+    "agreements": 14,
+    "n": 14,
+    "agreement": 1.0,
+    "agreement_ci95_wilson": [
+     0.785,
+     1.0
+    ],
+    "kappa": 1.0,
+    "kappa_boot_ci95": [
+     1.0,
+     1.0
+    ],
+    "boot_degenerate_share": 0.352,
+    "categories": [
+     "no",
+     "yes"
+    ]
+   },
+   "error_units": {
+    "agreements": 14,
+    "n": 14,
+    "agreement": 1.0,
+    "agreement_ci95_wilson": [
+     0.785,
+     1.0
+    ],
+    "kappa": 1.0,
+    "kappa_boot_ci95": [
+     1.0,
+     1.0
+    ],
+    "boot_degenerate_share": 0.036,
+    "categories": [
+     "m/s",
+     "unclear"
+    ]
+   },
+   "stat_test": {
+    "agreements": 14,
+    "n": 14,
+    "agreement": 1.0,
+    "agreement_ci95_wilson": [
+     0.785,
+     1.0
+    ],
+    "kappa": 1.0,
+    "kappa_boot_ci95": [
+     1.0,
+     1.0
+    ],
+    "boot_degenerate_share": 0.036,
+    "categories": [
+     "no",
+     "yes"
+    ]
+   },
+   "decomposition": {
+    "agreements": 13,
+    "n": 14,
+    "agreement": 0.929,
+    "agreement_ci95_wilson": [
+     0.685,
+     0.987
+    ],
+    "kappa": 0.797,
+    "kappa_boot_ci95": [
+     0.462,
+     1.0
+    ],
+    "boot_degenerate_share": 0.034,
+    "categories": [
+     "none",
+     "unclear",
+     "whole"
+    ]
+   },
+   "code_or_data_available": {
+    "agreements": 12,
+    "n": 14,
+    "agreement": 0.857,
+    "agreement_ci95_wilson": [
+     0.601,
+     0.96
+    ],
+    "kappa": 0.788,
+    "kappa_boot_ci95": [
+     0.481,
+     1.0
+    ],
+    "boot_degenerate_share": 0.0,
+    "categories": [
+     "both",
+     "data",
+     "none"
+    ]
+   }
+  },
+  "overall": {
+   "agreements": 81,
+   "n": 84,
+   "agreement": 0.964,
+   "agreement_ci95_wilson_ignoring_clustering": [
+    0.9,
+    0.988
+   ]
+  },
+  "verdict": "Per-property intervals at n = 14 are very wide (Wilson for 14/14 is about [0.78, 1.00]; the kappa bootstrap is unstable when one category dominates); report agreement counts, not kappa intervals, and state that kappa at n = 14 is descriptive. The overall 81/84 interval treats the six properties as independent and ignores clustering within papers."
+ }
+}

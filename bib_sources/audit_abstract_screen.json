@@ -1,0 +1,924 @@
+{
+ "open_access_sample": {
+  "summary": {
+   "decomposition": 13,
+   "metaheuristic": 13,
+   "persistence": 1,
+   "has_abstract": 40,
+   "n": 50
+  },
+  "records": [
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.127678",
+    "title": "A transformer-based deep neural network with wavelet transform for forecasting wind speed and wind energy",
+    "cited_by": 263,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1371/journal.pone.0278491",
+    "title": "Feature selection in wind speed forecasting systems based on meta-heuristic optimization",
+    "cited_by": 155,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.engappai.2023.107340",
+    "title": "A hybrid model based on discrete wavelet transform (DWT) and bidirectional recurrent neural networks for wind speed prediction",
+    "cited_by": 124,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3390/en16052457",
+    "title": "Artificial Intelligence in Wind Speed Forecasting: A Review",
+    "cited_by": 115,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.128947",
+    "title": "Wind power ultra-short-term prediction method based on NWP wind speed correction and double clustering division of transitional weather process",
+    "cited_by": 111,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.cscee.2023.100351",
+    "title": "Improving the prediction of wind speed and power production of SCADA system with ensemble method and 10-fold cross-validation",
+    "cited_by": 110,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1038/s41467-025-58456-4",
+    "title": "A machine learning model for hub-height short-term wind speed prediction",
+    "cited_by": 102,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1038/s41598-023-28136-8",
+    "title": "Novel methods for coupled prediction of extreme wind speeds and wave heights",
+    "cited_by": 95,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.egyr.2023.11.035",
+    "title": "Evaluating ERA5 reanalysis predictions of low wind speed events around the UK",
+    "cited_by": 90,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1038/s41598-025-89398-y",
+    "title": "Enhancing wind power forecasting accuracy through LSTM with adaptive wind speed calibration (C-LSTM)",
+    "cited_by": 81,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.rineng.2023.101274",
+    "title": "A hybrid Extreme Learning Machine model with Lévy flight Chaotic Whale Optimization Algorithm for Wind Speed Forecasting",
+    "cited_by": 78,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2024.122624",
+    "title": "Short-term wind speed forecasting using an optimized three-phase convolutional neural network fused with bidirectional long short-term memory network model",
+    "cited_by": 74,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.ijft.2025.101217",
+    "title": "Comparative analysis of machine learning models for wind speed forecasting: Support vector machines, fine tree, and linear regression approaches",
+    "cited_by": 73,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.ins.2023.03.031",
+    "title": "Evolving long short-term memory neural network for wind speed forecasting",
+    "cited_by": 72,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.buildenv.2023.110446",
+    "title": "Weather image-based short-term dense wind speed forecast with a ConvLSTM-LSTM deep learning model",
+    "cited_by": 71,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.7717/peerj-cs.2393",
+    "title": "A robust chaos-inspired artificial intelligence model for dealing with nonlinear dynamics in wind speed forecasting",
+    "cited_by": 68,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.engappai.2024.109702",
+    "title": "Informer learning framework based on secondary decomposition for multi-step forecast of ultra-short term wind speed",
+    "cited_by": 63,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.engappai.2024.108201",
+    "title": "Short term wind speed forecasting using artificial and wavelet neural networks with and without wavelet filtered data based on feature selections technique",
+    "cited_by": 63,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2023.05.006",
+    "title": "A unified multi-step wind speed forecasting framework based on numerical weather prediction grids and wind farm monitoring data",
+    "cited_by": 59,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3390/en16237785",
+    "title": "Exploring Time Series Models for Wind Speed Forecasting: A Comparative Analysis",
+    "cited_by": 55,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.knosys.2023.110472",
+    "title": "Mutation based improved dragonfly optimization algorithm for a neuro-fuzzy system in short term wind speed forecasting",
+    "cited_by": 49,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.32604/csse.2023.034465",
+    "title": "Wind Speed Prediction Using Chicken Swarm Optimization with Deep Learning Model",
+    "cited_by": 49,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.130931",
+    "title": "A GCN-based adaptive generative adversarial network model for short-term wind speed scenario prediction",
+    "cited_by": 42,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3389/fenrg.2023.1172176",
+    "title": "Wind speed forecasting using optimized bidirectional LSTM based on dipper throated and genetic optimization algorithms",
+    "cited_by": 42,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.5194/gmd-16-251-2023",
+    "title": "Adapting a deep convolutional RNN model with imbalanced regression loss for improved spatio-temporal forecasting of extreme wind speed events in the short to medium range",
+    "cited_by": 42,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1186/s40807-024-00098-z",
+    "title": "Wind speed prediction for site selection and reliable operation of wind power plants in coastal regions using machine learning algorithm variants",
+    "cited_by": 41,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.18280/ijepm.080105",
+    "title": "Prediction of Wind Speed and Power with LightGBM and Grid Search: Case Study Based on Scada System in Turkey",
+    "cited_by": 39,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1109/access.2023.3308053",
+    "title": "A Robust Hybrid Classical and Quantum Model for Short-Term Wind Speed Forecasting",
+    "cited_by": 39,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.ijepes.2025.110700",
+    "title": "Wind speed forecasting approach using conformal prediction and feature importance selection",
+    "cited_by": 38,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.5194/wes-9-821-2024",
+    "title": "Machine learning methods to improve spatial predictions of coastal wind speed profiles and low-level jets using single-level ERA5 data",
+    "cited_by": 38,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2025.127070",
+    "title": "Systematic evaluation of transformer-based time series forecasting models for post-processing WRF-simulated wind speed and predicting short-term power output",
+    "cited_by": 37,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1371/journal.pone.0289161",
+    "title": "Short-term wind speed forecasting based on a hybrid model of ICEEMDAN, MFE, LSTM and informer",
+    "cited_by": 37,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3390/electronics14122329",
+    "title": "Machine Learning Innovations in Renewable Energy Systems with Integrated NRBO-TXAD for Enhanced Wind Speed Forecasting Accuracy",
+    "cited_by": 36,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.14710/ijred.2023.48672",
+    "title": "Wind Speed Prediction Based on Statistical and Deep Learning Models",
+    "cited_by": 36,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.126628",
+    "title": "Physics informed machine learning for wind speed prediction",
+    "cited_by": 36,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2022.126590",
+    "title": "The data-based adaptive graph learning network for analysis and prediction of offshore wind speed",
+    "cited_by": 36,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1177/01445987241248201",
+    "title": "Performance analysis of ARIMA Model for wind speed forecasting in Jerusalem, Palestine",
+    "cited_by": 35,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.susoc.2024.06.004",
+    "title": "Improving power output wind turbine in micro-grids assisted virtual wind speed prediction",
+    "cited_by": 34,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.egyr.2023.05.034",
+    "title": "Multi-step wind speed prediction based on LSSVM combined with ESMD and fractional-order beetle swarm optimization",
+    "cited_by": 34,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3390/en18174594",
+    "title": "LSTM-Based Prediction of Solar Irradiance and Wind Speed for Renewable Energy Systems",
+    "cited_by": 33,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3390/en16031374",
+    "title": "Utilizing the Random Forest Method for Short-Term Wind Speed Forecasting in the Coastal Area of Central Taiwan",
+    "cited_by": 33,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": true
+   },
+   {
+    "doi": "https://doi.org/10.1029/2024jd041822",
+    "title": "Enhancing Short‐Term Wind Speed Prediction Capability of Numerical Weather Prediction Through Machine Learning Methods",
+    "cited_by": 32,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.dajour.2024.100527",
+    "title": "A comprehensive evaluation of machine learning and deep learning algorithms for wind speed and power prediction",
+    "cited_by": 32,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.icte.2023.11.009",
+    "title": "Enhancing wind speed forecasting accuracy using a GWO-nested CEEMDAN-CNN-BiLSTM model",
+    "cited_by": 32,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1007/s00521-025-11433-w",
+    "title": "Explainable deep learning techniques for wind speed forecasting in coastal areas: Integrating model configuration, regularization, early stopping, and SHAP analysis",
+    "cited_by": 31,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.31127/tuje.1431629",
+    "title": "Wind speed prediction using LSTM and ARIMA time series analysis models: A case study of Gelibolu",
+    "cited_by": 30,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.jweia.2025.106035",
+    "title": "Short-term extreme wind speed forecasting using dual-output LSTM-based regression and classification model",
+    "cited_by": 29,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.compeleceng.2024.109820",
+    "title": "A Novel Hybrid Ensemble Wind Speed Forecasting Model Employing Wavelet Transform and Deep Learning",
+    "cited_by": 29,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.5194/gmd-16-6247-2023",
+    "title": "A robust error correction method for numerical weather prediction wind speed based on Bayesian optimization, variational mode decomposition, principal component analysis, and random forest: VMD-PCA-RF (version 1.0.0)",
+    "cited_by": 29,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.3389/fenrg.2024.1277464",
+    "title": "Wavelet decomposition and neural networks: a potent combination for short term wind speed and power forecasting",
+    "cited_by": 28,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   }
+  ]
+ },
+ "top_journal_sample": {
+  "summary": {
+   "decomposition": 27,
+   "metaheuristic": 4,
+   "persistence": 0,
+   "has_abstract": 2,
+   "n": 50
+  },
+  "records": [
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.127865",
+    "title": "Multi-head attention-based probabilistic CNN-BiLSTM for day-ahead wind speed forecasting",
+    "cited_by": 206,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2022.12.123",
+    "title": "Near real-time wind speed forecast model with bidirectional LSTM networks",
+    "cited_by": 184,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.129604",
+    "title": "A dual-optimization wind speed forecasting model based on deep learning and improved dung beetle optimization algorithm",
+    "cited_by": 169,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.130493",
+    "title": "Enhancing wind speed forecasting through synergy of machine learning, singular spectral analysis, and variational mode decomposition",
+    "cited_by": 158,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.131448",
+    "title": "Arctic short-term wind speed forecasting based on CNN-LSTM model with CEEMDAN",
+    "cited_by": 154,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2022.120601",
+    "title": "A convolutional Transformer-based truncated Gaussian density network with data denoising for wind speed forecasting",
+    "cited_by": 126,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.127526",
+    "title": "Wind speed prediction by a swarm intelligence based deep learning model via signal decomposition and parameter optimization using improved chimp optimization algorithm",
+    "cited_by": 119,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2023.122155",
+    "title": "Applicability analysis of transformer to wind speed forecasting by a novel deep learning framework with multiple atmospheric variables",
+    "cited_by": 114,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2024.124034",
+    "title": "STELLM: Spatio-temporal enhanced pre-trained large language model for wind speed forecasting",
+    "cited_by": 104,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2022.12.120",
+    "title": "A novel ensemble system for short-term wind speed forecasting based on Two-stage Attention-Based Recurrent Neural Network",
+    "cited_by": 101,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.127799",
+    "title": "An imputation and decomposition algorithms based integrated approach with bidirectional LSTM neural network for wind speed prediction",
+    "cited_by": 97,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.132228",
+    "title": "Multivariate short-term wind speed prediction based on PSO-VMD-SE-ICEEMDAN two-stage decomposition and Att-S2S",
+    "cited_by": 90,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2024.124057",
+    "title": "An attention-based multi-input LSTM with sliding window-based two-stage decomposition for wind speed forecasting",
+    "cited_by": 88,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.130225",
+    "title": "The univariate model for long-term wind speed forecasting based on wavelet soft threshold denoising and improved Autoformer",
+    "cited_by": 86,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.129728",
+    "title": "Two-stage decomposition and temporal fusion transformers for interpretable wind speed forecasting",
+    "cited_by": 77,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2024.122624",
+    "title": "Short-term wind speed forecasting using an optimized three-phase convolutional neural network fused with bidirectional long short-term memory network model",
+    "cited_by": 74,
+    "has_abstract": true,
+    "decomposition": false,
+    "metaheuristic": true,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2023.122248",
+    "title": "A wind speed forecasting method based on EMD-MGM with switching QR loss function and novel subsequence superposition",
+    "cited_by": 68,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.enconman.2023.117868",
+    "title": "A new perspective of wind speed forecasting: Multi-objective and model selection-based ensemble interval-valued wind speed forecasting system",
+    "cited_by": 65,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2023.121587",
+    "title": "A compound framework incorporating improved outlier detection and correction, VMD, weight-based stacked generalization with enhanced DESMA for multi-step short-term wind speed forecasting",
+    "cited_by": 64,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.enconman.2024.118343",
+    "title": "A novel ensemble system for short-term wind speed forecasting based on hybrid decomposition approach and artificial intelligence models optimized by self-attention mechanism",
+    "cited_by": 62,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.130404",
+    "title": "GAOformer: An adaptive spatiotemporal feature fusion transformer utilizing GAT and optimizable graph matrixes for offshore wind speed prediction",
+    "cited_by": 62,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.131016",
+    "title": "Improving short-term offshore wind speed forecast accuracy using a VMD-PE-FCGRU hybrid model",
+    "cited_by": 61,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.130875",
+    "title": "Point and interval wind speed forecasting of multivariate time series based on dual-layer LSTM",
+    "cited_by": 61,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.133826",
+    "title": "A state-of-the-art analysis on decomposition method for short-term wind speed forecasting using LSTM and a novel hybrid deep learning model",
+    "cited_by": 59,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.130782",
+    "title": "Interpretable wind speed forecasting with meteorological feature exploring and two-stage decomposition",
+    "cited_by": 59,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2023.05.006",
+    "title": "A unified multi-step wind speed forecasting framework based on numerical weather prediction grids and wind farm monitoring data",
+    "cited_by": 59,
+    "has_abstract": true,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.131173",
+    "title": "Enhancing short-term wind speed prediction based on an outlier-robust ensemble deep random vector functional link network with AOA-optimized VMD",
+    "cited_by": 57,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2023.122553",
+    "title": "An innovative interpretable combined learning model for wind speed forecasting",
+    "cited_by": 57,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.131787",
+    "title": "A novel dynamic ensemble of numerical weather prediction for multi-step wind speed forecasting with deep reinforcement learning and error sequence modeling",
+    "cited_by": 53,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.enconman.2023.117896",
+    "title": "Mixformer: Mixture transformer with hierarchical context for spatio-temporal wind speed forecasting",
+    "cited_by": 53,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.129618",
+    "title": "Short-term wind speed forecasting based on adaptive secondary decomposition and robust temporal convolutional network",
+    "cited_by": 53,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2024.122191",
+    "title": "A hybrid model based on CapSA-VMD-ResNet-GRU-attention mechanism for ultra-short-term and short-term wind speed prediction",
+    "cited_by": 52,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2023.119101",
+    "title": "Rolling decomposition method in fusion with echo state network for wind speed forecasting",
+    "cited_by": 51,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.127852",
+    "title": "Spatiotemporal analysis of bidimensional wind speed forecasting: Development and thorough assessment of LSTM and ensemble graph neural networks on the Dutch database",
+    "cited_by": 51,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.rser.2024.114623",
+    "title": "Wind speed prediction in China with fully-convolutional deep neural network",
+    "cited_by": 48,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.enconman.2025.119819",
+    "title": "Enhancement of wind speed forecasting using optimized decomposition technique, entropy-based reconstruction, and evolutionary PatchTST",
+    "cited_by": 47,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.129824",
+    "title": "A hybrid methodology using VMD and disentangled features for wind speed forecasting",
+    "cited_by": 47,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2025.136660",
+    "title": "CEEMDAN-SE-HDBSCAN-VMD-TCN-BiGRU: A two-stage decomposition-based parallel model for multi-altitude ultra-short-term wind speed forecasting",
+    "cited_by": 45,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2025.136302",
+    "title": "A physics-informed temporal convolutional network-temporal fusion transformer hybrid model for probabilistic wind speed predictions with quantile regression",
+    "cited_by": 44,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.enconman.2023.117891",
+    "title": "A novel hybrid algorithm based on Empirical Fourier decomposition and deep learning for wind speed forecasting",
+    "cited_by": 44,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.127926",
+    "title": "A novel wind speed forecasting combined model using variational mode decomposition, sparse auto-encoder and optimized fuzzy cognitive mapping network",
+    "cited_by": 44,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.rser.2024.114781",
+    "title": "Dynamic non-constraint ensemble model for probabilistic wind power and wind speed forecasting",
+    "cited_by": 43,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.129408",
+    "title": "A novel hybrid deep learning model for multi-step wind speed forecasting considering pairwise dependencies among multiple atmospheric variables",
+    "cited_by": 43,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.126778",
+    "title": "A wind speed forecasting model based on multi-objective algorithm and interpretability learning",
+    "cited_by": 41,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.renene.2025.122515",
+    "title": "Deterministic and probabilistic wind speed forecasting using decomposition methods: Accuracy and uncertainty",
+    "cited_by": 39,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2024.133277",
+    "title": "DMPR: A novel wind speed forecasting model based on optimized decomposition, multi-objective feature selection, and patch-based RNN",
+    "cited_by": 39,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.apenergy.2024.124124",
+    "title": "Short-term wind speed forecast based on dynamic spatio-temporal directed graph attention network",
+    "cited_by": 39,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.129080",
+    "title": "A robust De-Noising Autoencoder imputation and VMD algorithm based deep learning technique for short-term wind speed prediction ensuring cyber resilience",
+    "cited_by": 39,
+    "has_abstract": false,
+    "decomposition": true,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.enconman.2023.117385",
+    "title": "Rotor equivalent wind speed prediction based on mechanism analysis and residual correction using Lidar measurements",
+    "cited_by": 39,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   },
+   {
+    "doi": "https://doi.org/10.1016/j.energy.2023.128418",
+    "title": "Spatio-temporal correlation for simultaneous ultra-short-term wind speed prediction at multiple locations",
+    "cited_by": 39,
+    "has_abstract": false,
+    "decomposition": false,
+    "metaheuristic": false,
+    "persistence": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,1055 @@
+{
+ "overall": {
+  "primary": 3411,
+  "with_abstract": 2429,
+  "coverage_pct": 71.2,
+  "time_stated": 512,
+  "time_pct": 21.1,
+  "time_ci": [
+   19.5,
+   22.7
+  ],
+  "persistence_new": 94,
+  "persistence_new_pct": 3.9,
+  "persistence_ci": [
+   3.2,
+   4.7
+  ],
+  "persistence_old": 95,
+  "abstract_openalex": 2194,
+  "abstract_other": 235
+ },
+ "abstract_source_counts_primary": {
+  "none": 982,
+  "openalex": 2194,
+  "semantic_scholar": 221,
+  "crossref": 14
+ },
+ "by_library": {
+  "Elsevier": {
+   "primary": 864,
+   "with_abstract": 317,
+   "coverage_pct": 36.7,
+   "time_stated": 71,
+   "time_pct": 22.4,
+   "time_ci": [
+    18.2,
+    27.3
+   ],
+   "persistence_new": 15,
+   "persistence_new_pct": 4.7,
+   "persistence_ci": [
+    2.9,
+    7.7
+   ],
+   "persistence_old": 15,
+   "abstract_openalex": 112,
+   "abstract_other": 205
+  },
+  "Other publishers": {
+   "primary": 698,
+   "with_abstract": 622,
+   "coverage_pct": 89.1,
+   "time_stated": 126,
+   "time_pct": 20.3,
+   "time_ci": [
+    17.3,
+    23.6
+   ],
+   "persistence_new": 19,
+   "persistence_new_pct": 3.1,
+   "persistence_ci": [
+    2.0,
+    4.7
+   ],
+   "persistence_old": 19,
+   "abstract_openalex": 617,
+   "abstract_other": 5
+  },
+  "IEEE": {
+   "primary": 656,
+   "with_abstract": 655,
+   "coverage_pct": 99.8,
+   "time_stated": 122,
+   "time_pct": 18.6,
+   "time_ci": [
+    15.8,
+    21.8
+   ],
+   "persistence_new": 22,
+   "persistence_new_pct": 3.4,
+   "persistence_ci": [
+    2.2,
+    5.0
+   ],
+   "persistence_old": 23,
+   "abstract_openalex": 653,
+   "abstract_other": 2
+  },
+  "Springer Nature": {
+   "primary": 347,
+   "with_abstract": 83,
+   "coverage_pct": 23.9,
+   "time_stated": 19,
+   "time_pct": 22.9,
+   "time_ci": [
+    15.2,
+    33.0
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 1.2,
+   "persistence_ci": [
+    0.2,
+    6.5
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 75,
+   "abstract_other": 8
+  },
+  "MDPI": {
+   "primary": 241,
+   "with_abstract": 241,
+   "coverage_pct": 100.0,
+   "time_stated": 62,
+   "time_pct": 25.7,
+   "time_ci": [
+    20.6,
+    31.6
+   ],
+   "persistence_new": 19,
+   "persistence_new_pct": 7.9,
+   "persistence_ci": [
+    5.1,
+    12.0
+   ],
+   "persistence_old": 19,
+   "abstract_openalex": 241,
+   "abstract_other": 0
+  },
+  "Repositories and preprint servers": {
+   "primary": 161,
+   "with_abstract": 90,
+   "coverage_pct": 55.9,
+   "time_stated": 23,
+   "time_pct": 25.6,
+   "time_ci": [
+    17.7,
+    35.4
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 3.3,
+   "persistence_ci": [
+    1.1,
+    9.3
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 75,
+   "abstract_other": 15
+  },
+  "Wiley": {
+   "primary": 124,
+   "with_abstract": 124,
+   "coverage_pct": 100.0,
+   "time_stated": 31,
+   "time_pct": 25.0,
+   "time_ci": [
+    18.2,
+    33.3
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 4.0,
+   "persistence_ci": [
+    1.7,
+    9.1
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 124,
+   "abstract_other": 0
+  },
+  "Taylor & Francis": {
+   "primary": 75,
+   "with_abstract": 75,
+   "coverage_pct": 100.0,
+   "time_stated": 13,
+   "time_pct": 17.3,
+   "time_ci": [
+    10.4,
+    27.4
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 2.7,
+   "persistence_ci": [
+    0.7,
+    9.2
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 75,
+   "abstract_other": 0
+  },
+  "SAGE": {
+   "primary": 68,
+   "with_abstract": 68,
+   "coverage_pct": 100.0,
+   "time_stated": 16,
+   "time_pct": 23.5,
+   "time_ci": [
+    15.0,
+    34.9
+   ],
+   "persistence_new": 4,
+   "persistence_new_pct": 5.9,
+   "persistence_ci": [
+    2.3,
+    14.2
+   ],
+   "persistence_old": 4,
+   "abstract_openalex": 68,
+   "abstract_other": 0
+  },
+  "Source not recorded": {
+   "primary": 59,
+   "with_abstract": 37,
+   "coverage_pct": 62.7,
+   "time_stated": 7,
+   "time_pct": 18.9,
+   "time_ci": [
+    9.5,
+    34.2
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 2.7,
+   "persistence_ci": [
+    0.5,
+    13.8
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 37,
+   "abstract_other": 0
+  },
+  "IOP Publishing": {
+   "primary": 42,
+   "with_abstract": 42,
+   "coverage_pct": 100.0,
+   "time_stated": 8,
+   "time_pct": 19.0,
+   "time_ci": [
+    10.0,
+    33.3
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 2.4,
+   "persistence_ci": [
+    0.4,
+    12.3
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 42,
+   "abstract_other": 0
+  },
+  "AIP Publishing": {
+   "primary": 38,
+   "with_abstract": 38,
+   "coverage_pct": 100.0,
+   "time_stated": 9,
+   "time_pct": 23.7,
+   "time_ci": [
+    13.0,
+    39.2
+   ],
+   "persistence_new": 0,
+   "persistence_new_pct": 0.0,
+   "persistence_ci": [
+    0.0,
+    9.2
+   ],
+   "persistence_old": 0,
+   "abstract_openalex": 38,
+   "abstract_other": 0
+  },
+  "IET": {
+   "primary": 35,
+   "with_abstract": 34,
+   "coverage_pct": 97.1,
+   "time_stated": 5,
+   "time_pct": 14.7,
+   "time_ci": [
+    6.4,
+    30.1
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 5.9,
+   "persistence_ci": [
+    1.6,
+    19.1
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 34,
+   "abstract_other": 0
+  },
+  "ACM": {
+   "primary": 3,
+   "with_abstract": 3,
+   "coverage_pct": 100.0,
+   "time_stated": 0,
+   "time_pct": 0.0,
+   "time_ci": [
+    0.0,
+    56.2
+   ],
+   "persistence_new": 0,
+   "persistence_new_pct": 0.0,
+   "persistence_ci": [
+    0.0,
+    56.2
+   ],
+   "persistence_old": 0,
+   "abstract_openalex": 3,
+   "abstract_other": 0
+  }
+ },
+ "by_year": {
+  "2010": {
+   "primary": 44,
+   "with_abstract": 29,
+   "coverage_pct": 65.9,
+   "time_stated": 8,
+   "time_pct": 27.6,
+   "time_ci": [
+    14.7,
+    45.7
+   ],
+   "persistence_new": 4,
+   "persistence_new_pct": 13.8,
+   "persistence_ci": [
+    5.5,
+    30.6
+   ],
+   "persistence_old": 4,
+   "abstract_openalex": 29,
+   "abstract_other": 0
+  },
+  "2011": {
+   "primary": 68,
+   "with_abstract": 56,
+   "coverage_pct": 82.4,
+   "time_stated": 15,
+   "time_pct": 26.8,
+   "time_ci": [
+    17.0,
+    39.6
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 3.6,
+   "persistence_ci": [
+    1.0,
+    12.1
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 53,
+   "abstract_other": 3
+  },
+  "2012": {
+   "primary": 72,
+   "with_abstract": 55,
+   "coverage_pct": 76.4,
+   "time_stated": 19,
+   "time_pct": 34.5,
+   "time_ci": [
+    23.4,
+    47.7
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 5.5,
+   "persistence_ci": [
+    1.9,
+    14.9
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 54,
+   "abstract_other": 1
+  },
+  "2013": {
+   "primary": 93,
+   "with_abstract": 67,
+   "coverage_pct": 72.0,
+   "time_stated": 10,
+   "time_pct": 14.9,
+   "time_ci": [
+    8.3,
+    25.3
+   ],
+   "persistence_new": 8,
+   "persistence_new_pct": 11.9,
+   "persistence_ci": [
+    6.2,
+    21.8
+   ],
+   "persistence_old": 8,
+   "abstract_openalex": 64,
+   "abstract_other": 3
+  },
+  "2014": {
+   "primary": 94,
+   "with_abstract": 72,
+   "coverage_pct": 76.6,
+   "time_stated": 22,
+   "time_pct": 30.6,
+   "time_ci": [
+    21.1,
+    42.0
+   ],
+   "persistence_new": 4,
+   "persistence_new_pct": 5.6,
+   "persistence_ci": [
+    2.2,
+    13.4
+   ],
+   "persistence_old": 4,
+   "abstract_openalex": 65,
+   "abstract_other": 7
+  },
+  "2015": {
+   "primary": 131,
+   "with_abstract": 86,
+   "coverage_pct": 65.6,
+   "time_stated": 19,
+   "time_pct": 22.1,
+   "time_ci": [
+    14.6,
+    31.9
+   ],
+   "persistence_new": 0,
+   "persistence_new_pct": 0.0,
+   "persistence_ci": [
+    0.0,
+    4.3
+   ],
+   "persistence_old": 0,
+   "abstract_openalex": 85,
+   "abstract_other": 1
+  },
+  "2016": {
+   "primary": 150,
+   "with_abstract": 94,
+   "coverage_pct": 62.7,
+   "time_stated": 16,
+   "time_pct": 17.0,
+   "time_ci": [
+    10.8,
+    25.9
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 5.3,
+   "persistence_ci": [
+    2.3,
+    11.9
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 92,
+   "abstract_other": 2
+  },
+  "2017": {
+   "primary": 143,
+   "with_abstract": 92,
+   "coverage_pct": 64.3,
+   "time_stated": 22,
+   "time_pct": 23.9,
+   "time_ci": [
+    16.4,
+    33.6
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 5.4,
+   "persistence_ci": [
+    2.3,
+    12.1
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 88,
+   "abstract_other": 4
+  },
+  "2018": {
+   "primary": 197,
+   "with_abstract": 159,
+   "coverage_pct": 80.7,
+   "time_stated": 39,
+   "time_pct": 24.5,
+   "time_ci": [
+    18.5,
+    31.8
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 3.1,
+   "persistence_ci": [
+    1.4,
+    7.1
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 126,
+   "abstract_other": 33
+  },
+  "2019": {
+   "primary": 188,
+   "with_abstract": 168,
+   "coverage_pct": 89.4,
+   "time_stated": 24,
+   "time_pct": 14.3,
+   "time_ci": [
+    9.8,
+    20.4
+   ],
+   "persistence_new": 7,
+   "persistence_new_pct": 4.2,
+   "persistence_ci": [
+    2.0,
+    8.3
+   ],
+   "persistence_old": 7,
+   "abstract_openalex": 112,
+   "abstract_other": 56
+  },
+  "2020": {
+   "primary": 253,
+   "with_abstract": 233,
+   "coverage_pct": 92.1,
+   "time_stated": 38,
+   "time_pct": 16.3,
+   "time_ci": [
+    12.1,
+    21.6
+   ],
+   "persistence_new": 11,
+   "persistence_new_pct": 4.7,
+   "persistence_ci": [
+    2.7,
+    8.3
+   ],
+   "persistence_old": 12,
+   "abstract_openalex": 168,
+   "abstract_other": 65
+  },
+  "2021": {
+   "primary": 280,
+   "with_abstract": 199,
+   "coverage_pct": 71.1,
+   "time_stated": 37,
+   "time_pct": 18.6,
+   "time_ci": [
+    13.8,
+    24.6
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 2.5,
+   "persistence_ci": [
+    1.1,
+    5.7
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 173,
+   "abstract_other": 26
+  },
+  "2022": {
+   "primary": 309,
+   "with_abstract": 193,
+   "coverage_pct": 62.5,
+   "time_stated": 37,
+   "time_pct": 19.2,
+   "time_ci": [
+    14.2,
+    25.3
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 0.5,
+   "persistence_ci": [
+    0.1,
+    2.9
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 188,
+   "abstract_other": 5
+  },
+  "2023": {
+   "primary": 317,
+   "with_abstract": 213,
+   "coverage_pct": 67.2,
+   "time_stated": 34,
+   "time_pct": 16.0,
+   "time_ci": [
+    11.7,
+    21.5
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 1.4,
+   "persistence_ci": [
+    0.5,
+    4.1
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 207,
+   "abstract_other": 6
+  },
+  "2024": {
+   "primary": 364,
+   "with_abstract": 239,
+   "coverage_pct": 65.7,
+   "time_stated": 35,
+   "time_pct": 14.6,
+   "time_ci": [
+    10.7,
+    19.7
+   ],
+   "persistence_new": 4,
+   "persistence_new_pct": 1.7,
+   "persistence_ci": [
+    0.7,
+    4.2
+   ],
+   "persistence_old": 4,
+   "abstract_openalex": 234,
+   "abstract_other": 5
+  },
+  "2025": {
+   "primary": 392,
+   "with_abstract": 255,
+   "coverage_pct": 65.1,
+   "time_stated": 64,
+   "time_pct": 25.1,
+   "time_ci": [
+    20.2,
+    30.8
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 2.0,
+   "persistence_ci": [
+    0.8,
+    4.5
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 251,
+   "abstract_other": 4
+  },
+  "2026": {
+   "primary": 316,
+   "with_abstract": 219,
+   "coverage_pct": 69.3,
+   "time_stated": 73,
+   "time_pct": 33.3,
+   "time_ci": [
+    27.4,
+    39.8
+   ],
+   "persistence_new": 22,
+   "persistence_new_pct": 10.0,
+   "persistence_ci": [
+    6.7,
+    14.7
+   ],
+   "persistence_old": 22,
+   "abstract_openalex": 205,
+   "abstract_other": 14
+  }
+ },
+ "libraries_ge90": [
+  "IEEE",
+  "MDPI",
+  "Wiley",
+  "Taylor & Francis",
+  "SAGE",
+  "IOP Publishing",
+  "AIP Publishing",
+  "IET",
+  "ACM"
+ ],
+ "restricted_ge90": {
+  "primary": 1282,
+  "with_abstract": 1280,
+  "coverage_pct": 99.8,
+  "time_stated": 266,
+  "time_pct": 20.8,
+  "time_ci": [
+   18.6,
+   23.1
+  ],
+  "persistence_new": 55,
+  "persistence_new_pct": 4.3,
+  "persistence_ci": [
+   3.3,
+   5.6
+  ],
+  "persistence_old": 56,
+  "abstract_openalex": 1278,
+  "abstract_other": 2
+ },
+ "excluded_lt90": {
+  "primary": 2129,
+  "with_abstract": 1149,
+  "coverage_pct": 54.0,
+  "time_stated": 246,
+  "time_pct": 21.4,
+  "time_ci": [
+   19.1,
+   23.9
+  ],
+  "persistence_new": 39,
+  "persistence_new_pct": 3.4,
+  "persistence_ci": [
+   2.5,
+   4.6
+  ],
+  "persistence_old": 39,
+  "abstract_openalex": 916,
+  "abstract_other": 233
+ },
+ "persistence_changed": [
+  [
+   "https://openalex.org/W3039756358",
+   "Multisource Wind Speed Fusion Method for Short-Term Wind Power Prediction",
+   2020,
+   "openalex",
+   true,
+   false
+  ]
+ ],
+ "by_year_restricted_ge90": {
+  "2010": {
+   "primary": 19,
+   "with_abstract": 19,
+   "coverage_pct": 100.0,
+   "time_stated": 5,
+   "time_pct": 26.3,
+   "time_ci": [
+    11.8,
+    48.8
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 15.8,
+   "persistence_ci": [
+    5.5,
+    37.6
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 19,
+   "abstract_other": 0
+  },
+  "2011": {
+   "primary": 38,
+   "with_abstract": 38,
+   "coverage_pct": 100.0,
+   "time_stated": 12,
+   "time_pct": 31.6,
+   "time_ci": [
+    19.1,
+    47.5
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 5.3,
+   "persistence_ci": [
+    1.5,
+    17.3
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 38,
+   "abstract_other": 0
+  },
+  "2012": {
+   "primary": 23,
+   "with_abstract": 23,
+   "coverage_pct": 100.0,
+   "time_stated": 5,
+   "time_pct": 21.7,
+   "time_ci": [
+    9.7,
+    41.9
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 4.3,
+   "persistence_ci": [
+    0.8,
+    21.0
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 23,
+   "abstract_other": 0
+  },
+  "2013": {
+   "primary": 26,
+   "with_abstract": 26,
+   "coverage_pct": 100.0,
+   "time_stated": 5,
+   "time_pct": 19.2,
+   "time_ci": [
+    8.5,
+    37.9
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 19.2,
+   "persistence_ci": [
+    8.5,
+    37.9
+   ],
+   "persistence_old": 5,
+   "abstract_openalex": 26,
+   "abstract_other": 0
+  },
+  "2014": {
+   "primary": 37,
+   "with_abstract": 37,
+   "coverage_pct": 100.0,
+   "time_stated": 8,
+   "time_pct": 21.6,
+   "time_ci": [
+    11.4,
+    37.2
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 5.4,
+   "persistence_ci": [
+    1.5,
+    17.7
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 37,
+   "abstract_other": 0
+  },
+  "2015": {
+   "primary": 47,
+   "with_abstract": 47,
+   "coverage_pct": 100.0,
+   "time_stated": 14,
+   "time_pct": 29.8,
+   "time_ci": [
+    18.7,
+    44.0
+   ],
+   "persistence_new": 0,
+   "persistence_new_pct": 0.0,
+   "persistence_ci": [
+    0.0,
+    7.6
+   ],
+   "persistence_old": 0,
+   "abstract_openalex": 47,
+   "abstract_other": 0
+  },
+  "2016": {
+   "primary": 53,
+   "with_abstract": 53,
+   "coverage_pct": 100.0,
+   "time_stated": 10,
+   "time_pct": 18.9,
+   "time_ci": [
+    10.6,
+    31.4
+   ],
+   "persistence_new": 4,
+   "persistence_new_pct": 7.5,
+   "persistence_ci": [
+    3.0,
+    17.9
+   ],
+   "persistence_old": 4,
+   "abstract_openalex": 53,
+   "abstract_other": 0
+  },
+  "2017": {
+   "primary": 52,
+   "with_abstract": 52,
+   "coverage_pct": 100.0,
+   "time_stated": 11,
+   "time_pct": 21.2,
+   "time_ci": [
+    12.2,
+    34.0
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 3.8,
+   "persistence_ci": [
+    1.1,
+    13.0
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 52,
+   "abstract_other": 0
+  },
+  "2018": {
+   "primary": 79,
+   "with_abstract": 78,
+   "coverage_pct": 98.7,
+   "time_stated": 21,
+   "time_pct": 26.9,
+   "time_ci": [
+    18.3,
+    37.7
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 3.8,
+   "persistence_ci": [
+    1.3,
+    10.7
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 78,
+   "abstract_other": 0
+  },
+  "2019": {
+   "primary": 80,
+   "with_abstract": 79,
+   "coverage_pct": 98.8,
+   "time_stated": 14,
+   "time_pct": 17.7,
+   "time_ci": [
+    10.9,
+    27.6
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 3.8,
+   "persistence_ci": [
+    1.3,
+    10.6
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 79,
+   "abstract_other": 0
+  },
+  "2020": {
+   "primary": 120,
+   "with_abstract": 120,
+   "coverage_pct": 100.0,
+   "time_stated": 17,
+   "time_pct": 14.2,
+   "time_ci": [
+    9.0,
+    21.5
+   ],
+   "persistence_new": 5,
+   "persistence_new_pct": 4.2,
+   "persistence_ci": [
+    1.8,
+    9.4
+   ],
+   "persistence_old": 6,
+   "abstract_openalex": 120,
+   "abstract_other": 0
+  },
+  "2021": {
+   "primary": 122,
+   "with_abstract": 122,
+   "coverage_pct": 100.0,
+   "time_stated": 21,
+   "time_pct": 17.2,
+   "time_ci": [
+    11.5,
+    24.9
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 1.6,
+   "persistence_ci": [
+    0.5,
+    5.8
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 122,
+   "abstract_other": 0
+  },
+  "2022": {
+   "primary": 106,
+   "with_abstract": 106,
+   "coverage_pct": 100.0,
+   "time_stated": 18,
+   "time_pct": 17.0,
+   "time_ci": [
+    11.0,
+    25.3
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 0.9,
+   "persistence_ci": [
+    0.2,
+    5.2
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 106,
+   "abstract_other": 0
+  },
+  "2023": {
+   "primary": 115,
+   "with_abstract": 115,
+   "coverage_pct": 100.0,
+   "time_stated": 18,
+   "time_pct": 15.7,
+   "time_ci": [
+    10.1,
+    23.4
+   ],
+   "persistence_new": 2,
+   "persistence_new_pct": 1.7,
+   "persistence_ci": [
+    0.5,
+    6.1
+   ],
+   "persistence_old": 2,
+   "abstract_openalex": 115,
+   "abstract_other": 0
+  },
+  "2024": {
+   "primary": 116,
+   "with_abstract": 116,
+   "coverage_pct": 100.0,
+   "time_stated": 14,
+   "time_pct": 12.1,
+   "time_ci": [
+    7.3,
+    19.2
+   ],
+   "persistence_new": 1,
+   "persistence_new_pct": 0.9,
+   "persistence_ci": [
+    0.2,
+    4.7
+   ],
+   "persistence_old": 1,
+   "abstract_openalex": 116,
+   "abstract_other": 0
+  },
+  "2025": {
+   "primary": 143,
+   "with_abstract": 143,
+   "coverage_pct": 100.0,
+   "time_stated": 35,
+   "time_pct": 24.5,
+   "time_ci": [
+    18.2,
+    32.1
+   ],
+   "persistence_new": 3,
+   "persistence_new_pct": 2.1,
+   "persistence_ci": [
+    0.7,
+    6.0
+   ],
+   "persistence_old": 3,
+   "abstract_openalex": 142,
+   "abstract_other": 1
+  },
+  "2026": {
+   "primary": 106,
+   "with_abstract": 106,
+   "coverage_pct": 100.0,
+   "time_stated": 38,
+   "time_pct": 35.8,
+   "time_ci": [
+    27.4,
+    45.3
+   ],
+   "persistence_new": 16,
+   "persistence_new_pct": 15.1,
+   "persistence_ci": [
+    9.5,
+    23.1
+   ],
+   "persistence_old": 16,
+   "abstract_openalex": 105,
+   "abstract_other": 1
+  }
+ }
+}

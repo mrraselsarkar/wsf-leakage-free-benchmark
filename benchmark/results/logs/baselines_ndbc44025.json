@@ -1,0 +1,121 @@
+{
+ "n_train": 27575,
+ "n_val": 8628,
+ "n_test": 52016,
+ "train_start": "2024-04-17 19:30:00",
+ "val_start": "2024-11-01 00:00:00",
+ "test_start": "2025-01-01 00:00:00",
+ "test_end": "2025-12-30 23:50:00",
+ "sec": {
+  "reference": 0.1,
+  "ARIMA": 7.7,
+  "LightGBM": 1.4,
+  "LightGBM-Q": 36.1,
+  "NWP models": 1.9,
+  "LightGBM-res": 1.4
+ },
+ "blend_rho": [
+  0.9878,
+  0.9288,
+  0.618,
+  0.1873
+ ],
+ "arima_order": [
+  1,
+  0,
+  1
+ ],
+ "arima_params": {
+  "ar.L1": 0.9857,
+  "ma.L1": 0.0978,
+  "sigma2": 0.0236
+ },
+ "lgb_best_iter": {
+  "1": 124,
+  "6": 116,
+  "36": 109,
+  "144": 65
+ },
+ "nwp_train_origins_h36": 27575,
+ "nwp_train_start_h36": "2024-04-17 19:30:00",
+ "IFS_MOS_coef_h36": [
+  0.5956,
+  0.8018,
+  -0.0917,
+  -0.1367
+ ],
+ "IFS_missing_test_h36": 0,
+ "AIFS_MOS_coef_h36": [
+  0.751,
+  0.8666,
+  -0.0049,
+  -0.0214
+ ],
+ "AIFS_missing_test_h36": 0,
+ "nwp_train_origins_h144": 27575,
+ "nwp_train_start_h144": "2024-04-17 19:30:00",
+ "IFS_MOS_coef_h144": [
+  0.8322,
+  0.7643,
+  -0.0011,
+  -0.2401
+ ],
+ "IFS_missing_test_h144": 0,
+ "AIFS_MOS_coef_h144": [
+  0.9431,
+  0.8402,
+  0.033,
+  -0.0149
+ ],
+ "AIFS_missing_test_h144": 143,
+ "lgb_ifs_best_iter": {
+  "36": 86,
+  "144": 117
+ },
+ "lgb_res_best_iter": {
+  "1": 11,
+  "6": 9,
+  "36": 8,
+  "144": 3
+ },
+ "IFS_MOS_missing_test_h36": 0,
+ "IFS_MOS+blend_coef_h36": [
+  -0.3726,
+  0.6825,
+  -0.1016,
+  -0.1382,
+  0.3077
+ ],
+ "IFS_MOS+blend_missing_test_h36": 0,
+ "AIFS_MOS_missing_test_h36": 0,
+ "AIFS_MOS+blend_coef_h36": [
+  0.1688,
+  0.7882,
+  -0.0181,
+  -0.0322,
+  0.1834
+ ],
+ "AIFS_MOS+blend_missing_test_h36": 0,
+ "IFS_MOS_missing_test_h144": 0,
+ "IFS_MOS+blend_coef_h144": [
+  -1.3654,
+  0.7314,
+  -0.0776,
+  -0.2873,
+  0.4341
+ ],
+ "IFS_MOS+blend_missing_test_h144": 0,
+ "AIFS_MOS_missing_test_h144": 143,
+ "AIFS_MOS+blend_coef_h144": [
+  -0.7629,
+  0.8121,
+  -0.0274,
+  -0.0589,
+  0.3364
+ ],
+ "AIFS_MOS+blend_missing_test_h144": 143,
+ "lgb_aifs_best_iter": {
+  "36": 121,
+  "144": 135
+ }
+}

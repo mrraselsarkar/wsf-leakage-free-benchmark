@@ -1,0 +1,1716 @@
+{
+ "query_url": "https://api.openalex.org/works?filter=type:article,publication_year:2023-2025,primary_location.source.id:S109565702|S815301|S2497375143|S105637730|S201762130|S79495670|S4210189655|S39841227|S68497187,title.search:%22wind+speed+forecasting%22+OR+%22wind+speed+prediction%22+OR+%22wind+speed+forecast%22&sort=cited_by_count:desc&per-page=100&page=1",
+ "query_date": "2026-11-25",
+ "user_agent": "generic-research-client/1.0",
+ "source_ids": {
+  "Applied Energy": {
+   "openalex_source_id": "S109565702",
+   "openalex_url": "https://openalex.org/S109565702",
+   "display_name": "Applied Energy",
+   "issn_l": "0306-2619",
+   "lookup_url": "https://api.openalex.org/sources/issn:0306-2619"
+  },
+  "Renewable Energy": {
+   "openalex_source_id": "S815301",
+   "openalex_url": "https://openalex.org/S815301",
+   "display_name": "Renewable Energy",
+   "issn_l": "0960-1481",
+   "lookup_url": "https://api.openalex.org/sources/issn:0960-1481"
+  },
+  "Energy": {
+   "openalex_source_id": "S2497375143",
+   "openalex_url": "https://openalex.org/S2497375143",
+   "display_name": "Energy",
+   "issn_l": "0360-5442",
+   "lookup_url": "https://api.openalex.org/sources/issn:0360-5442"
+  },
+  "Energy Conversion and Management": {
+   "openalex_source_id": "S105637730",
+   "openalex_url": "https://openalex.org/S105637730",
+   "display_name": "Energy Conversion and Management",
+   "issn_l": "0196-8904",
+   "lookup_url": "https://api.openalex.org/sources/issn:0196-8904"
+  },
+  "IEEE Transactions on Sustainable Energy": {
+   "openalex_source_id": "S201762130",
+   "openalex_url": "https://openalex.org/S201762130",
+   "display_name": "IEEE Transactions on Sustainable Energy",
+   "issn_l": "1949-3029",
+   "lookup_url": "https://api.openalex.org/sources/issn:1949-3029"
+  },
+  "Wind Energy": {
+   "openalex_source_id": "S79495670",
+   "openalex_url": "https://openalex.org/S79495670",
+   "display_name": "Wind Energy",
+   "issn_l": "1095-4244",
+   "lookup_url": "https://api.openalex.org/sources/issn:1095-4244"
+  },
+  "Wind Energy Science": {
+   "openalex_source_id": "S4210189655",
+   "openalex_url": "https://openalex.org/S4210189655",
+   "display_name": "Wind energy science",
+   "issn_l": "2366-7443",
+   "lookup_url": "https://api.openalex.org/sources/issn:2366-7443"
+  },
+  "International Journal of Forecasting": {
+   "openalex_source_id": "S39841227",
+   "openalex_url": "https://openalex.org/S39841227",
+   "display_name": "International Journal of Forecasting",
+   "issn_l": "0169-2070",
+   "lookup_url": "https://api.openalex.org/sources/issn:0169-2070"
+  },
+  "Renewable and Sustainable Energy Reviews": {
+   "openalex_source_id": "S68497187",
+   "openalex_url": "https://openalex.org/S68497187",
+   "display_name": "Renewable and Sustainable Energy Reviews",
+   "issn_l": "1364-0321",
+   "lookup_url": "https://api.openalex.org/sources/issn:1364-0321"
+  }
+ },
+ "openalex_total_matches": 110,
+ "openalex_consistency_check": {
+  "separate_phrase_query_counts": {
+   "wind speed forecasting": 76,
+   "wind speed prediction": 34,
+   "wind speed forecast": 76
+  },
+  "union_of_separate_phrase_queries": 110
+ },
+ "sampling_rule": "OpenAlex /works query (User-Agent 'generic-research-client/1.0', no mailto, no e-mail address): type:article; publication_year:2023-2025; title.search:\"wind speed forecasting\" OR \"wind speed prediction\" OR \"wind speed forecast\"; primary_location.source.id restricted to the nine journals in source_ids (each resolved by ISSN via /sources/issn:<ISSN>); sort=cited_by_count:desc; per-page=100 (pages 1 and 2 retrieved). Ties in cited_by_count keep the order returned by the API. Walk down the ranking and keep the first 10 papers that (a) are original studies proposing or comparing point forecasting models for wind speed (skip reviews, pure wind-power studies and wind-resource/climate studies without forecasting; Renewable and Sustainable Energy Reviews original studies only), and (b) have a full text that can be opened. Operational definition of (b): a free full text retrievable by this audit's automated client without login, subscription entitlement, CAPTCHA or bot challenge. Sources checked per paper: OpenAlex locations; Semantic Scholar Graph API openAccessPdf; the publisher landing page; repository links found by OpenAlex or by web search; arXiv API (title words; first- and last-author surname searches); and one web search on the exact title (2026-11-25). Stop after 60 positions if fewer than 10 qualify. Every skipped paper is listed with its rank and reason.",
+ "positions_screened": 60,
+ "skipped": [
+  {
+   "rank": 1,
+   "doi": "10.1016/j.energy.2023.127865",
+   "openalex_id": "W4376880182",
+   "title": "Multi-head attention-based probabilistic CNN-BiLSTM for day-ahead wind speed forecasting",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 206,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "uncertain: title and abstract summary describe a probabilistic day-ahead model (deep ensemble, proper scoring rule); whether point forecasts are evaluated could not be checked",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found. A web search on the exact title also returned a Cardiff ORCA link (orca.cardiff.ac.uk/id/eprint/184380/1/download.pdf) whose identity could not be verified: the site returned a Cloudflare 'Verification Required' page (HTTP 403).",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.127865",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223012598"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 2,
+   "doi": "10.1016/j.renene.2022.12.123",
+   "openalex_id": "W4313593261",
+   "title": "Near real-time wind speed forecast model with bidirectional LSTM networks",
+   "journal": "Renewable Energy",
+   "year": 2023,
+   "cited_by_count": 184,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed for this automated audit: a free copy is listed, but every copy sat behind a bot challenge or CAPTCHA and could not be retrieved",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "free_copy_listed_not_retrievable",
+   "criterion_b_detail": "A University of Southern Queensland repository PDF was found by web search (research.usq.edu.au/download/574efb7b.../8894419/Near real-time wind speed forecast model with bidirectional LSTM networks.pdf). curl and WebFetch both received an AWS WAF 'Human Verification' CAPTCHA page (HTTP 405). The CORE record (id 275468331) reports 'fullText: Not available for public API users'. The copy is probably openable by hand in a browser.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2022.12.123",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0960148122019164"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 3,
+   "doi": "10.1016/j.energy.2023.129604",
+   "openalex_id": "W4388454481",
+   "title": "A dual-optimization wind speed forecasting model based on deep learning and improved dung beetle optimization algorithm",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 169,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129604",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223029985"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 4,
+   "doi": "10.1016/j.energy.2024.130493",
+   "openalex_id": "W4391275467",
+   "title": "Enhancing wind speed forecasting through synergy of machine learning, singular spectral analysis, and variational mode decomposition",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 156,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) not verifiable: the repository record sat behind a bot challenge; no other free copy was found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "unverified_repository_record",
+   "criterion_b_detail": "A Fondazione Bruno Kessler repository record was found by web search (https://cris.fbk.eu/handle/11582/360134). It returned a Cloudflare challenge (HTTP 403), so whether a full text is deposited could not be checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.130493",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224002640"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 5,
+   "doi": "10.1016/j.energy.2024.131448",
+   "openalex_id": "W4395697085",
+   "title": "Arctic short-term wind speed forecasting based on CNN-LSTM model with CEEMDAN",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 152,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.131448",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224012210"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 6,
+   "doi": "10.1016/j.apenergy.2022.120601",
+   "openalex_id": "W4313594913",
+   "title": "A convolutional Transformer-based truncated Gaussian density network with data denoising for wind speed forecasting",
+   "journal": "Applied Energy",
+   "year": 2023,
+   "cited_by_count": 126,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "uncertain: probabilistic truncated-Gaussian density network; point-forecast evaluation could not be checked",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2022.120601",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S030626192201858X"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 7,
+   "doi": "10.1016/j.energy.2023.127526",
+   "openalex_id": "W4365511087",
+   "title": "Wind speed prediction by a swarm intelligence based deep learning model via signal decomposition and parameter optimization using improved chimp optimization algorithm",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 119,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.127526",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223009209"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 8,
+   "doi": "10.1016/j.apenergy.2023.122155",
+   "openalex_id": "W4387967410",
+   "title": "Applicability analysis of transformer to wind speed forecasting by a novel deep learning framework with multiple atmospheric variables",
+   "journal": "Applied Energy",
+   "year": 2023,
+   "cited_by_count": 113,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "The HKUST SPD repository record (OpenAlex location: submittedVersion, is_oa=false) offers only 'View full-text via Browzine', a subscription link. No open file.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2023.122155",
+     "Rare & Special e-Zone (The Hong Kong University of Science and Technology) [submittedVersion, is_oa=False] https://repository.hkust.edu.hk/ir/usage-metrics/download/1783.1-132079",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261923015192"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 9,
+   "doi": "10.1016/j.apenergy.2024.124034",
+   "openalex_id": "W4401357982",
+   "title": "STELLM: Spatio-temporal enhanced pre-trained large language model for wind speed forecasting",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 102,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2024.124034",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S030626192401417X"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 10,
+   "doi": "10.1016/j.renene.2022.12.120",
+   "openalex_id": "W4313461942",
+   "title": "A novel ensemble system for short-term wind speed forecasting based on Two-stage Attention-Based Recurrent Neural Network",
+   "journal": "Renewable Energy",
+   "year": 2023,
+   "cited_by_count": 101,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2022.12.120",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0960148122019188"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 11,
+   "doi": "10.1016/j.energy.2023.127799",
+   "openalex_id": "W4376116890",
+   "title": "An imputation and decomposition algorithms based integrated approach with bidirectional LSTM neural network for wind speed prediction",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 97,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.127799",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223011933"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 12,
+   "doi": "10.1016/j.energy.2024.132228",
+   "openalex_id": "W4400105798",
+   "title": "Multivariate short-term wind speed prediction based on PSO-VMD-SE-ICEEMDAN two-stage decomposition and Att-S2S",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 90,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.132228",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224020024"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 13,
+   "doi": "10.1016/j.apenergy.2024.124057",
+   "openalex_id": "W4401448504",
+   "title": "An attention-based multi-input LSTM with sliding window-based two-stage decomposition for wind speed forecasting",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 87,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2024.124057",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261924014405"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 14,
+   "doi": "10.1016/j.energy.2023.130225",
+   "openalex_id": "W4390488899",
+   "title": "The univariate model for long-term wind speed forecasting based on wavelet soft threshold denoising and improved Autoformer",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 86,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.130225",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223036198"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 15,
+   "doi": "10.1016/j.energy.2023.129728",
+   "openalex_id": "W4388947904",
+   "title": "Two-stage decomposition and temporal fusion transformers for interpretable wind speed forecasting",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 76,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129728",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223031225"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 16,
+   "doi": "10.1016/j.apenergy.2024.122624",
+   "openalex_id": "W4391206025",
+   "title": "Short-term wind speed forecasting using an optimized three-phase convolutional neural network fused with bidirectional long short-term memory network model",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 74,
+   "openalex_oa_status": "hybrid",
+   "reason": "criterion (b) failed for this automated audit: a free copy is listed, but every copy sat behind a bot challenge or CAPTCHA and could not be retrieved",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "free_copy_listed_not_retrievable",
+   "criterion_b_detail": "The publisher version is open access: the ScienceDirect page states 'Open access' and 'Under a Creative Commons license', and Semantic Scholar gives licence CCBY. The article body is loaded client-side and is absent from the static HTML. The PDF link returned a bot-challenge page, and WebFetch received HTTP 403. A web search also found a University of Southern Queensland repository copy (research.usq.edu.au/download/dfc7b822.../11461226/1-s2.0-S0306261924000072-main.pdf), which returned the same AWS WAF 'Human Verification' CAPTCHA (HTTP 405). The paper is probably openable by hand in a browser.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=True] https://doi.org/10.1016/j.apenergy.2024.122624",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261924000072"
+    ],
+    "semantic_scholar_openAccessPdf": "https://doi.org/10.1016/j.apenergy.2024.122624",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 17,
+   "doi": "10.1016/j.apenergy.2023.122248",
+   "openalex_id": "W4388440177",
+   "title": "A wind speed forecasting method based on EMD-MGM with switching QR loss function and novel subsequence superposition",
+   "journal": "Applied Energy",
+   "year": 2023,
+   "cited_by_count": 68,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2023.122248",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261923016124"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 18,
+   "doi": "10.1016/j.enconman.2023.117868",
+   "openalex_id": "W4388742619",
+   "title": "A new perspective of wind speed forecasting: Multi-objective and model selection-based ensemble interval-valued wind speed forecasting system",
+   "journal": "Energy Conversion and Management",
+   "year": 2023,
+   "cited_by_count": 64,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "doubtful: interval-valued wind speed forecasting system (title), not a point-forecast study",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2023.117868"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 19,
+   "doi": "10.1016/j.enconman.2024.118343",
+   "openalex_id": "W4393294796",
+   "title": "A novel ensemble system for short-term wind speed forecasting based on hybrid decomposition approach and artificial intelligence models optimized by self-attention mechanism",
+   "journal": "Energy Conversion and Management",
+   "year": 2024,
+   "cited_by_count": 63,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2024.118343"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 20,
+   "doi": "10.1016/j.energy.2024.130404",
+   "openalex_id": "W4391345467",
+   "title": "GAOformer: An adaptive spatiotemporal feature fusion transformer utilizing GAT and optimizable graph matrixes for offshore wind speed prediction",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 62,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.130404",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224001750"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 21,
+   "doi": "10.1016/j.apenergy.2023.121587",
+   "openalex_id": "W4385226727",
+   "title": "A compound framework incorporating improved outlier detection and correction, VMD, weight-based stacked generalization with enhanced DESMA for multi-step short-term wind speed forecasting",
+   "journal": "Applied Energy",
+   "year": 2023,
+   "cited_by_count": 62,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2023.121587",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261923009510"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 22,
+   "doi": "10.1016/j.energy.2024.130875",
+   "openalex_id": "W4392501978",
+   "title": "Point and interval wind speed forecasting of multivariate time series based on dual-layer LSTM",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 61,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible: point and interval forecasts (title)",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.130875",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224006479"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 23,
+   "doi": "10.1016/j.renene.2023.05.006",
+   "openalex_id": "W4372257357",
+   "title": "A unified multi-step wind speed forecasting framework based on numerical weather prediction grids and wind farm monitoring data",
+   "journal": "Renewable Energy",
+   "year": 2023,
+   "cited_by_count": 61,
+   "openalex_oa_status": "hybrid",
+   "reason": "criterion (b) failed for this automated audit: a free copy is listed, but every copy sat behind a bot challenge or CAPTCHA and could not be retrieved",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "free_copy_listed_not_retrievable",
+   "criterion_b_detail": "Three free copies are listed: the publisher hybrid OA version on ScienceDirect (body loaded client-side; PDF behind a bot challenge), an SSRN preprint (doi:10.2139/ssrn.4312855; papers.ssrn.com returned a Cloudflare 'Just a moment...' page, HTTP 403) and a Cardiff ORCA accepted manuscript PDF (Cloudflare 'Verification Required', HTTP 403). None could be retrieved. The paper is probably openable by hand in a browser.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=True] https://doi.org/10.1016/j.renene.2023.05.006",
+     "SSRN Electronic Journal [submittedVersion, is_oa=True] https://doi.org/10.2139/ssrn.4312855",
+     "ORCA Online Research @Cardiff (Cardiff University) [acceptedVersion, is_oa=False] https://orca.cardiff.ac.uk/id/eprint/160517/1/1-s2.0-S0960148123006195-main%20%281%29.pdf",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=True] http://www.sciencedirect.com/science/article/pii/S0960148123006195"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 24,
+   "doi": "10.1016/j.energy.2024.131016",
+   "openalex_id": "W4392821502",
+   "title": "Improving short-term offshore wind speed forecast accuracy using a VMD-PE-FCGRU hybrid model",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 59,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.131016",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224007886"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 25,
+   "doi": "10.1016/j.energy.2024.133826",
+   "openalex_id": "W4404386660",
+   "title": "A state-of-the-art analysis on decomposition method for short-term wind speed forecasting using LSTM and a novel hybrid deep learning model",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 57,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "The HKUST SPD repository record offers only 'View full-text via Browzine', a subscription link. No open file.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.133826",
+     "Rare & Special e-Zone (The Hong Kong University of Science and Technology) [submittedVersion, is_oa=False] http://repository.hkust.edu.hk/ir/Record/1783.1-144957",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224036041"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 26,
+   "doi": "10.1016/j.energy.2024.131173",
+   "openalex_id": "W4393393688",
+   "title": "Enhancing short-term wind speed prediction based on an outlier-robust ensemble deep random vector functional link network with AOA-optimized VMD",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 57,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.131173",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224009460"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 27,
+   "doi": "10.1016/j.energy.2024.130782",
+   "openalex_id": "W4392202905",
+   "title": "Interpretable wind speed forecasting with meteorological feature exploring and two-stage decomposition",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 57,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.130782",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224005541"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 28,
+   "doi": "10.1016/j.apenergy.2023.122553",
+   "openalex_id": "W4390599078",
+   "title": "An innovative interpretable combined learning model for wind speed forecasting",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 57,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "A web-search aggregator linked arXiv:2310.18629 to this title. The downloaded arXiv PDF is a different paper (Liao et al., 'Explainable Modeling for Wind Power Forecasting: A Glass-Box Approach with High Accuracy'). No other free copy was found.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2023.122553",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261923019177"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 29,
+   "doi": "10.1016/j.enconman.2023.117896",
+   "openalex_id": "W4388842264",
+   "title": "Mixformer: Mixture transformer with hierarchical context for spatio-temporal wind speed forecasting",
+   "journal": "Energy Conversion and Management",
+   "year": 2023,
+   "cited_by_count": 53,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2023.117896"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 30,
+   "doi": "10.1016/j.energy.2023.129618",
+   "openalex_id": "W4388509959",
+   "title": "Short-term wind speed forecasting based on adaptive secondary decomposition and robust temporal convolutional network",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 53,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129618",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223030128"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 31,
+   "doi": "10.1016/j.energy.2024.131787",
+   "openalex_id": "W4399011287",
+   "title": "A novel dynamic ensemble of numerical weather prediction for multi-step wind speed forecasting with deep reinforcement learning and error sequence modeling",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 52,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.131787",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224015603"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 32,
+   "doi": "10.1016/j.energy.2023.127852",
+   "openalex_id": "W4376880129",
+   "title": "Spatiotemporal analysis of bidimensional wind speed forecasting: Development and thorough assessment of LSTM and ensemble graph neural networks on the Dutch database",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 51,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.127852",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S036054422301246X"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 33,
+   "doi": "10.1016/j.renene.2023.119101",
+   "openalex_id": "W4385431044",
+   "title": "Rolling decomposition method in fusion with echo state network for wind speed forecasting",
+   "journal": "Renewable Energy",
+   "year": 2023,
+   "cited_by_count": 50,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2023.119101",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0960148123010157"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 34,
+   "doi": "10.1016/j.renene.2024.122191",
+   "openalex_id": "W4405436375",
+   "title": "A hybrid model based on CapSA-VMD-ResNet-GRU-attention mechanism for ultra-short-term and short-term wind speed prediction",
+   "journal": "Renewable Energy",
+   "year": 2024,
+   "cited_by_count": 49,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2024.122191",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0960148124022596"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 35,
+   "doi": "10.1016/j.rser.2024.114623",
+   "openalex_id": "W4399432229",
+   "title": "Wind speed prediction in China with fully-convolutional deep neural network",
+   "journal": "Renewable and Sustainable Energy Reviews",
+   "year": 2024,
+   "cited_by_count": 48,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible: original study (not a review) predicting gridded wind speed and direction over China",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable and Sustainable Energy Reviews [publishedVersion, is_oa=False] https://doi.org/10.1016/j.rser.2024.114623",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S1364032124003496"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 36,
+   "doi": "10.1016/j.enconman.2025.119819",
+   "openalex_id": "W4409720600",
+   "title": "Enhancement of wind speed forecasting using optimized decomposition technique, entropy-based reconstruction, and evolutionary PatchTST",
+   "journal": "Energy Conversion and Management",
+   "year": 2025,
+   "cited_by_count": 47,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2025.119819"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 37,
+   "doi": "10.1016/j.energy.2023.129824",
+   "openalex_id": "W4389060098",
+   "title": "A hybrid methodology using VMD and disentangled features for wind speed forecasting",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 47,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129824",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223032188"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 38,
+   "doi": "10.1016/j.enconman.2023.117891",
+   "openalex_id": "W4388898263",
+   "title": "A novel hybrid algorithm based on Empirical Fourier decomposition and deep learning for wind speed forecasting",
+   "journal": "Energy Conversion and Management",
+   "year": 2023,
+   "cited_by_count": 45,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2023.117891"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 39,
+   "doi": "10.1016/j.energy.2025.136660",
+   "openalex_id": "W4411021232",
+   "title": "CEEMDAN-SE-HDBSCAN-VMD-TCN-BiGRU: A two-stage decomposition-based parallel model for multi-altitude ultra-short-term wind speed forecasting",
+   "journal": "Energy",
+   "year": 2025,
+   "cited_by_count": 44,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2025.136660"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 40,
+   "doi": "10.1016/j.energy.2023.127926",
+   "openalex_id": "W4377695286",
+   "title": "A novel wind speed forecasting combined model using variational mode decomposition, sparse auto-encoder and optimized fuzzy cognitive mapping network",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 44,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.127926",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223013208"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 41,
+   "doi": "10.1016/j.energy.2025.136302",
+   "openalex_id": "W4409762644",
+   "title": "A physics-informed temporal convolutional network-temporal fusion transformer hybrid model for probabilistic wind speed predictions with quantile regression",
+   "journal": "Energy",
+   "year": 2025,
+   "cited_by_count": 43,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "doubtful: probabilistic forecasting with quantile regression (title)",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2025.136302",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544225019449"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 42,
+   "doi": "10.1016/j.rser.2024.114781",
+   "openalex_id": "W4401249821",
+   "title": "Dynamic non-constraint ensemble model for probabilistic wind power and wind speed forecasting",
+   "journal": "Renewable and Sustainable Energy Reviews",
+   "year": 2024,
+   "cited_by_count": 43,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "doubtful: probabilistic forecasting of wind power and wind speed (title); original study, not a review",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable and Sustainable Energy Reviews [publishedVersion, is_oa=False] https://doi.org/10.1016/j.rser.2024.114781",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S1364032124005070"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 43,
+   "doi": "10.1016/j.energy.2023.129408",
+   "openalex_id": "W4387827328",
+   "title": "A novel hybrid deep learning model for multi-step wind speed forecasting considering pairwise dependencies among multiple atmospheric variables",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 43,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "The HKUST SPD repository record offers only 'View full-text via Browzine', a subscription link. No open file.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129408",
+     "Rare & Special e-Zone (The Hong Kong University of Science and Technology) [submittedVersion, is_oa=False] http://repository.hkust.edu.hk/ir/Record/1783.1-132971",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223028025"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 44,
+   "doi": "10.1016/j.energy.2023.126778",
+   "openalex_id": "W4317716212",
+   "title": "A wind speed forecasting model based on multi-objective algorithm and interpretability learning",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 41,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "The UTS OPUS record (hdl.handle.net/10453/177903) lists the publisher PDF bitstream, but downloading it redirects to https://opus.lib.uts.edu.au/password-login (restricted).",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.126778",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S036054422300172X",
+     "OPUS - Open Publications of UTS Scholars (University of Technology Sydney) [submittedVersion, is_oa=False] http://hdl.handle.net/10453/177903"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 45,
+   "doi": "10.1016/j.enconman.2023.117385",
+   "openalex_id": "W4384028159",
+   "title": "Rotor equivalent wind speed prediction based on mechanism analysis and residual correction using Lidar measurements",
+   "journal": "Energy Conversion and Management",
+   "year": 2023,
+   "cited_by_count": 40,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "uncertain: rotor-equivalent wind speed prediction from lidar measurements for turbine control",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2023.117385"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 46,
+   "doi": "10.1016/j.energy.2023.129080",
+   "openalex_id": "W4386700262",
+   "title": "A robust De-Noising Autoencoder imputation and VMD algorithm based deep learning technique for short-term wind speed prediction ensuring cyber resilience",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 39,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129080",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S036054422302474X"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 47,
+   "doi": "10.1016/j.energy.2023.128418",
+   "openalex_id": "W4384071421",
+   "title": "Spatio-temporal correlation for simultaneous ultra-short-term wind speed prediction at multiple locations",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 39,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.128418",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223018121"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 48,
+   "doi": "10.1016/j.renene.2025.122515",
+   "openalex_id": "W4406931026",
+   "title": "Deterministic and probabilistic wind speed forecasting using decomposition methods: Accuracy and uncertainty",
+   "journal": "Renewable Energy",
+   "year": 2025,
+   "cited_by_count": 38,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible: deterministic and probabilistic forecasting (title)",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2025.122515",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0960148125001776"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 49,
+   "doi": "10.1016/j.apenergy.2024.124124",
+   "openalex_id": "W4401533814",
+   "title": "Short-term wind speed forecast based on dynamic spatio-temporal directed graph attention network",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 38,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2024.124124",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261924015071"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 50,
+   "doi": "10.1016/j.renene.2023.119391",
+   "openalex_id": "W4387335829",
+   "title": "A hybrid VMD based contextual feature representation approach for wind speed forecasting",
+   "journal": "Renewable Energy",
+   "year": 2023,
+   "cited_by_count": 38,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2023.119391",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S096014812301306X"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 51,
+   "doi": "10.1016/j.energy.2025.136739",
+   "openalex_id": "W4410618017",
+   "title": "A novel hybrid ensemble approach for wind speed forecasting with dual-stage decomposition strategy using optimized GRU and transformer models",
+   "journal": "Energy",
+   "year": 2025,
+   "cited_by_count": 37,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2025.136739"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 52,
+   "doi": "10.1016/j.energy.2024.133277",
+   "openalex_id": "W4402828764",
+   "title": "DMPR: A novel wind speed forecasting model based on optimized decomposition, multi-objective feature selection, and patch-based RNN",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 37,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.133277",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224030536"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 53,
+   "doi": "10.1016/j.apenergy.2024.123777",
+   "openalex_id": "W4400009313",
+   "title": "A wind speed forecasting framework for multiple turbines based on adaptive gate mechanism enhanced multi-graph attention networks",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 36,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2024.123777",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261924011607"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 55,
+   "doi": "10.1016/j.apenergy.2024.124717",
+   "openalex_id": "W4403737671",
+   "title": "Solving few-shot problem in wind speed prediction: A novel transfer strategy based on decomposition and learning ensemble",
+   "journal": "Applied Energy",
+   "year": 2024,
+   "cited_by_count": 34,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Applied Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.apenergy.2024.124717",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0306261924021007"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 56,
+   "doi": "10.1016/j.renene.2023.118932",
+   "openalex_id": "W4381052375",
+   "title": "A wind speed prediction system based on new data preprocessing strategy and improved multi-objective optimizer",
+   "journal": "Renewable Energy",
+   "year": 2023,
+   "cited_by_count": 34,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Renewable Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.renene.2023.118932",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0960148123008388"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 57,
+   "doi": "10.1016/j.energy.2023.129823",
+   "openalex_id": "W4389275827",
+   "title": "A novel spatio-temporal wind speed forecasting method based on the microscale meteorological model and a hybrid deep learning model",
+   "journal": "Energy",
+   "year": 2023,
+   "cited_by_count": 33,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2023.129823",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544223032176"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 58,
+   "doi": "10.1016/j.enconman.2023.117590",
+   "openalex_id": "W4386493597",
+   "title": "A novel selective ensemble system for wind speed forecasting: From a new perspective of multiple predictors for subseries",
+   "journal": "Energy Conversion and Management",
+   "year": 2023,
+   "cited_by_count": 31,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy Conversion and Management [publishedVersion, is_oa=False] https://doi.org/10.1016/j.enconman.2023.117590"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 59,
+   "doi": "10.1016/j.energy.2025.136497",
+   "openalex_id": "W4411137416",
+   "title": "A novel interpretable wind speed forecasting based on the multivariate variational mode decomposition and temporal fusion transformer",
+   "journal": "Energy",
+   "year": 2025,
+   "cited_by_count": 30,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "likely eligible from title (point wind speed forecasting/prediction model); not verified in full text",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2025.136497"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  },
+  {
+   "rank": 60,
+   "doi": "10.1016/j.energy.2024.131963",
+   "openalex_id": "W4399509433",
+   "title": "A new multi-objective ensemble wind speed forecasting system: Mixed-frequency interval-valued modeling paradigm",
+   "journal": "Energy",
+   "year": 2024,
+   "cited_by_count": 30,
+   "openalex_oa_status": "closed",
+   "reason": "criterion (b) failed: no openable full text found",
+   "criterion_a_screen": "doubtful: interval-valued wind speed forecasting system (title), not a point-forecast study",
+   "criterion_b_status": "not_openable",
+   "criterion_b_detail": "No free full text found in any source checked.",
+   "checks": {
+    "openalex_locations": [
+     "Energy [publishedVersion, is_oa=False] https://doi.org/10.1016/j.energy.2024.131963",
+     "RePEc: Research Papers in Economics [submittedVersion, is_oa=False] http://www.sciencedirect.com/science/article/pii/S0360544224017365"
+    ],
+    "semantic_scholar_openAccessPdf": "none",
+    "arxiv_api": "no matching preprint (title-word search, plus first- and last-author surname searches restricted to wind speed/forecast titles)",
+    "web_search_exact_title_2026-11-25": "searched; no retrievable free full text found (see criterion_b_detail for any copies that were listed but blocked)"
+   }
+  }
+ ],
+ "papers": [
+  {
+   "rank": 54,
+   "key": "lagomarsino-oneto2023physics",
+   "doi": "10.1016/j.energy.2023.126628",
+   "doi_verified_crossref": true,
+   "crossref_url": "https://api.crossref.org/works/10.1016/j.energy.2023.126628",
+   "openalex_id": "W4313643053",
+   "title": "Physics informed machine learning for wind speed prediction",
+   "journal": "Energy",
+   "volume": "268",
+   "article_number": "126628",
+   "year": 2023,
+   "cited_by_count": 35,
+   "openalex_oa_status": "bronze",
+   "full_text_source": "arXiv:2204.00495v1, https://arxiv.org/pdf/2204.00495 (submitted version dated 1 April 2022, titled 'Physics Informed Shallow Machine Learning for Wind Speed Prediction', same seven authors). Listed by OpenAlex as an OA location of this DOI. The publisher's free accepted manuscript (https://www.sciencedirect.com/science/article/am/pii/S0360544223000221) redirected to the article page and could not be fetched. The coding therefore rests on the preprint, not the version of record.",
+   "horizon_explicit": "yes",
+   "horizon_text": "Direct one-model-per-horizon forecasts at h = 1, 3, 6, 12, 18 and 24 h ahead. The two-station case study (Fig. 4) and the rolling-window test (Section 4) use h = 3 h. The external comparison (Table 1) covers 6, 12, 18 and 24 h on the Trebing-Mehrkanoon data and 24-h multi-step hourly forecasts on the Araya et al. data. Data resolution is 1 h: raw 10/15/30-min (Abruzzo) and 1-h (Liguria) records from 10-m anemometers at 32 stations were averaged to an hourly step. Train/test split at 1 January 2018.",
+   "persistence_baseline": "yes",
+   "persistence_numbers": [
+    {
+     "lead_time": "3 h",
+     "site": "station A1 (Abruzzo)",
+     "persistence_error": "not reported as a number; plotted only as the dashed grey line in Figure 4(a)",
+     "proposed_error": "NRMSE 0.390 for the locally best static model (Section 4). Section 3.1 says the tested models cut NRMSE 'by up to 20%' relative to persistence.",
+     "units": "NRMSE (dimensionless, Eq. 4)",
+     "source": "Section 3.1 and Figure 4(a); Section 4"
+    },
+    {
+     "lead_time": "3 h",
+     "site": "station L1 (Liguria)",
+     "persistence_error": "not reported as a number; Figure 4(b) only",
+     "proposed_error": "no absolute value given; the improvement over persistence is 'at most 4%' in NRMSE",
+     "units": "NRMSE (dimensionless)",
+     "source": "Section 3.1 and Figure 4(b)"
+    },
+    {
+     "lead_time": "horizons matched to the compared studies (1 h; 6-24 h; 24-h multi-step)",
+     "site": "all 32 stations",
+     "persistence_error": "reported only through the ratio γRMSE = RMSE(model)/RMSE(persistence), plotted in Figure 11 with no tabulated values",
+     "proposed_error": "Figure 11 only",
+     "units": "ratio (dimensionless)",
+     "source": "Section 5, Figure 11"
+    }
+   ],
+   "persistence_numbers_note": "No absolute persistence RMSE, MAE or NRMSE appears in the text or tables of the preprint. The figures were not read off graphically.",
+   "error_units": "normalized",
+   "error_units_note": "All main results are NRMSE as defined in Eq. 4 (RMSE divided by the root of the summed squared observations). The Table 1 comparison on third-party datasets reports RMSE without a stated unit.",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "none",
+   "code_or_data_note": "The preprint has no availability statement. The published version may carry an Elsevier data-availability statement, which could not be checked.",
+   "model_family": "Shallow machine learning: linear least squares and Nyström kernel ridge regression (Falkon, Gaussian kernel) on lagged wind speed or zonal/meridional components. No decomposition, no metaheuristic tuning; hyperparameters set by 5-fold cross-validation and grid search.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "section": "2. Data driven models for wind forecast",
+      "quote": "Our goal is use these data to learn a model that predicts the wind speed st+h at a future time t + h, where h defines the forecast horizon."
+     },
+     {
+      "section": "2. Data driven models for wind forecast",
+      "quote": "In particular we considered hourly horizons h ∈{1, 3, 6, 12, 18, 24} and memories up to 3 days in the past µ∈{2, 6, 24, 48, 72}."
+     },
+     {
+      "section": "2. Data driven models for wind forecast",
+      "quote": "Each time series contains data of wind speed and direction recorded hourly from the start of 2015 to the end of 2019"
+     },
+     {
+      "section": "2.3. Datasets",
+      "quote": "Each raw time series is provided with a variable sample time of 10, 15 or 30 minutes for stations in Abruzzo and 1 hour for stations in Liguria. A sliding window average has been applied to obtain a uniform time step of one hour on the whole dataset."
+     },
+     {
+      "section": "2.1. Supervised learning",
+      "quote": "For a given horizon h, memory µ and input-output for the model F, we compose n input-output pairs (xt,yt)n t=1."
+     },
+     {
+      "section": "3.1. Analysis of two case studies (Figure 4 caption)",
+      "quote": "All predictions were performed on a 3 hour horizon."
+     },
+     {
+      "section": "5. Comparison with state-of-the-art models",
+      "quote": "They report the averaged accuracy of 24h multi-step forecasts."
+     },
+     {
+      "section": "5. Comparison with state-of-the-art models (Table 1, Trebing block)",
+      "quote": "6h 1.675 1.814 1.714",
+      "note": "row label gives the lead time; columns are Trebing best, KRR(µ=48) zm → s and KRR(µ=48) s → s"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "section": "3.1. Analysis of two case studies",
+      "quote": "The analysis of predictive accuracy as measured by the NRMSE for the different parameters described above is shown in Figure 4, and is compared to the performance of a naïve model (the persistence model), whose predictions for time t + h are the observed values at time t."
+     },
+     {
+      "section": "3.1. Analysis of two case studies",
+      "quote": "All models outperform the persistence model, reducing the NRMSE by up to 20% which is quite significant."
+     },
+     {
+      "section": "3.1. Analysis of two case studies",
+      "quote": "First, improvements in NRMSE over the persistence model drop dramatically to at most 4%."
+     },
+     {
+      "section": "5. Comparison with state-of-the-art models",
+      "quote": "To this end we define a metric γRMSE which captures the improvement of a specific algorithm (A) over the persistence (Pers) on a specific dataset in terms of RMSE γRMSE(A) = RMSE(A)/RMSE(Pers)."
+     }
+    ],
+    "persistence_numbers": [
+     {
+      "section": "3.1. Analysis of two case studies (Figure 4 caption)",
+      "quote": "Panel (a) shows the predictive performance on station A1. All models improve considerably over the persistence (dashed grey line)."
+     },
+     {
+      "section": "4. Non-stationary effects and rolling window approach",
+      "quote": "For the sake of simplicity we consider a single station (A1) and a forecast horizon of 3 hours as a case study. We consider the locally best algorithm, which has a 24 h memory, includes both wind components in the input and predicts wind speed."
+     },
+     {
+      "section": "4. Non-stationary effects and rolling window approach",
+      "quote": "On the test set of the (A1) station, the NRMSE of the four updating strategies described above is as follows. static: 0.390, online: 0.382, incremental : 0.381 and online (3m): 0.401."
+     },
+     {
+      "section": "5. Comparison with state-of-the-art models (Figure 11 caption)",
+      "quote": "Comparing improvement over persistence among different papers. For our models (in red) we measured the γRMSE metric over all 32 stations for the same model"
+     }
+    ],
+    "error_units": [
+     {
+      "section": "2. Data driven models for wind forecast",
+      "quote": "We quantify the performance of the prediction with the normalised root mean squared error (NRMSE)."
+     },
+     {
+      "section": "2. Data driven models for wind forecast (Eq. 4)",
+      "quote": "NRMSE = √( ∑n t=1(st −ˆst)2 / ∑n t=1 s2 t )",
+      "note": "equation transcribed with the fraction layout flattened"
+     },
+     {
+      "section": "5. Comparison with state-of-the-art models (Table 1 caption)",
+      "quote": "RMSE of our models on the datasets of Araya and others [11] and Trebing, Mehrkanoon [18]."
+     }
+    ],
+    "stat_test": [
+     {
+      "section": "5. Comparison with state-of-the-art models",
+      "quote": "We confirm that our model achieves significantly better performance than Araya’s original work, both when using the two wind components (zm → s) and when using solely wind speed (s → s)."
+     },
+     {
+      "section": "whole text",
+      "note": "Not a quote. A text search of the full preprint found no named significance test (Diebold-Mariano, t-test, Wilcoxon, Friedman or similar). 'Significant' appears only as a descriptive word."
+     }
+    ],
+    "decomposition": [
+     {
+      "section": "2. Data driven models for wind forecast",
+      "quote": "We consider machine learning models, which infer the relation between the future value of the wind speed at time t + h from the past µ measurements, where µ is called memory"
+     },
+     {
+      "section": "2.1. Supervised learning",
+      "quote": "Linear regression assumes that future wind behavior depends linearly on its past trends"
+     },
+     {
+      "section": "2.1. Supervised learning",
+      "quote": "Kernel ridge regression (KRR) introduces a non-linear transformation of the features via the kernel function"
+     },
+     {
+      "section": "1. Introduction",
+      "quote": "Feature extraction may be accomplished through Wavelet Transforms[6, 7], Singular Spectrum Analysis[8, 9], Empirical Mode Decomposition[8, 10]."
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "section": "Acknowledgements",
+      "quote": "We thank the “Ufficio Idrografico e Mareografico” of the Abruzzo Region and ARPAL for providing us with station wind data."
+     },
+     {
+      "section": "whole text",
+      "note": "Not a quote. A text search for 'github', 'code' and 'available' found no code or data availability statement, repository link or GitHub URL in the preprint."
+     }
+    ],
+    "model_family": [
+     {
+      "section": "Abstract",
+      "quote": "We conclude with a systematic comparison with state of the art algorithms and show that, when the model is accurately designed, shallow algorithms are competitive with more complex deep architectures."
+     },
+     {
+      "section": "2.1. Supervised learning",
+      "quote": "We used the Falkon algorithm [25, 26] which solves Nyström KRR very efficiently by running a preconditioned conjugate gradient iteration, and can use GPU resources to further decrease the running time."
+     }
+    ],
+    "train_test_split": [
+     {
+      "section": "2. Data driven models for wind forecast",
+      "quote": "In order to measure the predictive performance of our models, we split the data from each location at a fixed date (January 1st, 2018). We then use all data before this date (the training set) to train model F and test the predictive performance of the model on the remaining data (test set)."
+     }
+    ]
+   },
+   "evidence_transcription_note": "Quotes were taken from pypdf text extraction of arXiv:2204.00495v1. Line breaks were joined and ligatures (fi, ff) and extraction-split diacritics (naïve, Nyström, Ufficio) normalised. The Eq. 4 fraction was flattened and the γRMSE fraction written with '/'. No words were changed. Section names follow the preprint's numbering."
+  }
+ ],
+ "counts": {
+  "n_kept": 1,
+  "target": 10,
+  "target_met": false,
+  "horizon_explicit": {
+   "yes": 1
+  },
+  "persistence_baseline": {
+   "yes": 1
+  },
+  "error_units": {
+   "normalized": 1
+  },
+  "stat_test": {
+   "no": 1
+  },
+  "decomposition": {
+   "none": 1
+  },
+  "code_or_data_available": {
+   "none": 1
+  },
+  "skipped_total": 59,
+  "skipped_by_criterion_b_status": {
+   "not_openable": 55,
+   "free_copy_listed_not_retrievable": 3,
+   "unverified_repository_record": 1
+  },
+  "top60_by_journal": {
+   "Energy": 32,
+   "Renewable Energy": 8,
+   "Applied Energy": 11,
+   "Energy Conversion and Management": 7,
+   "Renewable and Sustainable Energy Reviews": 2
+  },
+  "top60_by_openalex_oa_status": {
+   "closed": 57,
+   "hybrid": 2,
+   "bronze": 1
+  },
+  "top60_criterion_a_screen": {
+   "likely_eligible": 52,
+   "uncertain": 3,
+   "doubtful": 4,
+   "kept": 1
+  },
+  "all_110_matches_by_journal": {
+   "Energy": 61,
+   "Renewable Energy": 18,
+   "Applied Energy": 18,
+   "Energy Conversion and Management": 9,
+   "Renewable and Sustainable Energy Reviews": 2,
+   "Wind Energy": 1,
+   "IEEE Transactions on Sustainable Energy": 1
+  }
+ },
+ "notes": [
+  "Fewer than 10 papers qualified within the top 60 positions, so screening stopped at position 60 as the rule requires. One paper was kept (rank 54).",
+  "Fifty-seven of the top 60 are closed access in OpenAlex; two are hybrid OA (ranks 16 and 23) and one is bronze (rank 54). All 60 are Elsevier titles: Energy 32, Applied Energy 11, Renewable Energy 8, Energy Conversion and Management 7, Renewable and Sustainable Energy Reviews 2. No paper from IEEE Transactions on Sustainable Energy, Wind Energy, Wind Energy Science or the International Journal of Forecasting reached the top 60.",
+  "Ranks 2, 16 and 23 have free copies listed (institutional repository, publisher OA, SSRN or accepted manuscript), but every copy sat behind a CAPTCHA or bot challenge that the automated client could not pass. Rank 4 has a repository record behind the same kind of challenge. These four could be opened and coded by hand in a browser. Even then the stratum would hold at most 5 papers, short of 10.",
+  "The ScienceDirect landing pages reported an institutional IP-range subscription entitlement on the audit machine. Subscription full text was not used: programmatic retrieval of entitled content was blocked by the agent's permission policy, and subscription access cannot be reproduced openly. Under a reading of (b) that counts subscription access, nearly all 59 skipped papers would be openable, and the first 10 eligible papers by rank would need manual download.",
+  "cited_by_count values are an OpenAlex snapshot taken on 2026-11-25 and will drift over time.",
+  "OpenAlex returns no abstracts for most of these Elsevier records. The criterion (a) screen for skipped papers is therefore provisional, based on titles and abstract snippets seen in web-search results, and was never applied to a full text."
+ ],
+ "unverified": [
+  "Rank 54 was coded from the arXiv preprint (v1, April 2022), not from the version of record (Energy 268, 126628). Horizons, the persistence comparison, units and the availability statement may differ in the published version.",
+  "Rank 54 reports persistence errors only graphically (Figures 4 and 11), so no absolute persistence RMSE or MAE could be extracted.",
+  "Rank 4: whether the FBK repository holds a full text is unknown (Cloudflare challenge).",
+  "Rank 1: the identity of the Cardiff ORCA file eprint 184380 returned by a web search is unknown (Cloudflare challenge).",
+  "Ranks 2, 16 and 23: free copies are listed but could not be retrieved, so they were not coded."
+ ],
+ "extension_2023_2026": {
+  "query_url": "https://api.openalex.org/works?filter=type:article,publication_year:2023-2026,primary_location.source.id:S109565702|S815301|S2497375143|S105637730|S201762130|S79495670|S4210189655|S39841227|S68497187,title.search:%22wind+speed+forecasting%22+OR+%22wind+speed+prediction%22+OR+%22wind+speed+forecast%22&sort=cited_by_count:desc&per-page=100&page=1",
+  "query_date": "2026-12-02",
+  "openalex_total_matches": 125,
+  "raw_response": "bib_sources/audit_top_openalex_response_2023_2026.json",
+  "result": "Top 60 by citations: 57 closed, 2 hybrid, 1 bronze, as before. The kept paper stays at rank 54. One paper entered at rank 60 (10.1016/j.enconman.2025.119627, 2025, closed access, no OA location, no repository full text), which fails criterion (b) like the other closed papers. The most cited 2026 paper ranked 94 with 10 citations.",
+  "title_counts_top50": {
+   "decomposition": 26,
+   "metaheuristic": 3
+  }
+ }
+}

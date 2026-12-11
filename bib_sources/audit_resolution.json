@@ -1,0 +1,31 @@
+{
+ "date": "2026-11-25",
+ "rule": "Disagreements between the first coding (audit.json) and the blind second coding (audit_recode.json) were settled in favor of the audited study, i.e. the code that is less critical of the study was kept.",
+ "resolved": [
+  {
+   "key": "barjasteh2024hybrid",
+   "field": "decomposition",
+   "first": "unclear",
+   "second": "whole-series-before-split",
+   "final": "unclear",
+   "reason": "The paper never states the order of decomposition and split explicitly; 'unclear' is the code less critical of the study."
+  },
+  {
+   "key": "mollick2024wind",
+   "field": "code_or_data_available",
+   "first": "none",
+   "second": "data",
+   "final": "data",
+   "reason": "The paper links a public data source (NASA POWER) although its statement says data are not publicly available; the field definition counts a link to a public source."
+  },
+  {
+   "key": "surendran2023wind",
+   "field": "code_or_data_available",
+   "first": "none",
+   "second": "data",
+   "final": "data",
+   "reason": "The paper links a public data source (indianclimate.com) although its statement says 'on request'; the field definition counts a link to a public source."
+  }
+ ],
+ "status": "Both coding passes were made by a large language model. An author should confirm the final codes against the quotes before submission."
+}

@@ -1,0 +1,70 @@
+﻿sdwpf LSTM 0 {'val_wmse': 0.06257, 'epochs': 40, 'params': 17412, 'sec': 16.8, 'max_epochs': 100, 'val_mse_h': [0.02215, 0.23063, 0.90713, 1.45614]}
+sdwpf LSTM 1 {'val_wmse': 0.06223, 'epochs': 38, 'params': 17412, 'sec': 14.6, 'max_epochs': 100, 'val_mse_h': [0.02201, 0.22918, 0.90998, 1.4573]}
+sdwpf LSTM 2 {'val_wmse': 0.06223, 'epochs': 48, 'params': 17412, 'sec': 17.2, 'max_epochs': 100, 'val_mse_h': [0.02182, 0.22988, 0.91027, 1.4615]}
+sdwpf LSTM 3 {'val_wmse': 0.06222, 'epochs': 61, 'params': 17412, 'sec': 21.5, 'max_epochs': 100, 'val_mse_h': [0.02193, 0.23044, 0.90503, 1.45369]}
+sdwpf LSTM 4 {'val_wmse': 0.06235, 'epochs': 43, 'params': 17412, 'sec': 15.3, 'max_epochs': 100, 'val_mse_h': [0.02201, 0.22983, 0.91089, 1.45529]}
+sdwpf CNN-LSTM 0 {'val_wmse': 0.06208, 'epochs': 32, 'params': 25476, 'sec': 12.7, 'max_epochs': 100, 'val_mse_h': [0.0218, 0.22696, 0.89931, 1.46663]}
+sdwpf CNN-LSTM 1 {'val_wmse': 0.06137, 'epochs': 40, 'params': 25476, 'sec': 19.3, 'max_epochs': 100, 'val_mse_h': [0.02136, 0.22698, 0.89131, 1.45165]}
+sdwpf CNN-LSTM 2 {'val_wmse': 0.06194, 'epochs': 30, 'params': 25476, 'sec': 13.5, 'max_epochs': 100, 'val_mse_h': [0.02167, 0.22915, 0.9067, 1.45474]}
+sdwpf CNN-LSTM 3 {'val_wmse': 0.06204, 'epochs': 22, 'params': 25476, 'sec': 12.1, 'max_epochs': 100, 'val_mse_h': [0.0218, 0.22797, 0.90584, 1.46342]}
+sdwpf CNN-LSTM 4 {'val_wmse': 0.06227, 'epochs': 32, 'params': 25476, 'sec': 13.9, 'max_epochs': 100, 'val_mse_h': [0.02172, 0.22904, 0.90666, 1.45763]}
+sdwpf DLinear 0 {'val_wmse': 0.06317, 'epochs': 70, 'params': 1160, 'sec': 10.1, 'max_epochs': 100, 'val_mse_h': [0.02286, 0.23359, 0.88646, 1.44115]}
+sdwpf DLinear 1 {'val_wmse': 0.06293, 'epochs': 75, 'params': 1160, 'sec': 10.5, 'max_epochs': 100, 'val_mse_h': [0.02286, 0.23318, 0.88763, 1.4361]}
+sdwpf DLinear 2 {'val_wmse': 0.063, 'epochs': 74, 'params': 1160, 'sec': 10.3, 'max_epochs': 100, 'val_mse_h': [0.02288, 0.23404, 0.88753, 1.4261]}
+sdwpf DLinear 3 {'val_wmse': 0.06335, 'epochs': 57, 'params': 1160, 'sec': 7.7, 'max_epochs': 100, 'val_mse_h': [0.02296, 0.23401, 0.88774, 1.44649]}
+sdwpf DLinear 4 {'val_wmse': 0.06334, 'epochs': 61, 'params': 1160, 'sec': 9.6, 'max_epochs': 100, 'val_mse_h': [0.02311, 0.23344, 0.88908, 1.43992]}
+python.exe : C:\My 
+PC\Reviews\A_Review_of_WSFTime_Horizons_and_Methodologies__updat_11_june\benchmark\code\run_deep.py:93: UserWarning: 
+enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+At line:1 char:480
++ ... nrelm2')) { & $py -I benchmark\code\run_deep.py $d *> "benchmark\resu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (<project>..._first was True:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  self.enc = nn.TransformerEncoder(layer, layers)
+sdwpf PatchTST-mean 0 {'val_wmse': 0.0684, 'epochs': 56, 'params': 106948, 'sec': 47.1, 'max_epochs': 100, 'val_mse_h': [0.02559, 0.24173, 0.97061, 1.50015]}
+sdwpf PatchTST-mean 1 {'val_wmse': 0.0683, 'epochs': 55, 'params': 106948, 'sec': 46.1, 'max_epochs': 100, 'val_mse_h': [0.02524, 0.23975, 0.97026, 1.49559]}
+sdwpf PatchTST-mean 2 {'val_wmse': 0.06775, 'epochs': 60, 'params': 106948, 'sec': 49.2, 'max_epochs': 100, 'val_mse_h': [0.02523, 0.23987, 0.97089, 1.50203]}
+sdwpf PatchTST-mean 3 {'val_wmse': 0.06713, 'epochs': 70, 'params': 106948, 'sec': 57.0, 'max_epochs': 100, 'val_mse_h': [0.0241, 0.23912, 0.95249, 1.48916]}
+sdwpf PatchTST-mean 4 {'val_wmse': 0.06759, 'epochs': 73, 'params': 106948, 'sec': 60.1, 'max_epochs': 100, 'val_mse_h': [0.02456, 0.23932, 0.97256, 1.48018]}
+sdwpf PatchTST-last 0 {'val_wmse': 0.06639, 'epochs': 32, 'params': 106948, 'sec': 27.8, 'max_epochs': 100, 'val_mse_h': [0.02409, 0.23873, 0.93642, 1.4763]}
+sdwpf PatchTST-last 1 {'val_wmse': 0.06638, 'epochs': 45, 'params': 106948, 'sec': 37.2, 'max_epochs': 100, 'val_mse_h': [0.02355, 0.23761, 0.94767, 1.48396]}
+sdwpf PatchTST-last 2 {'val_wmse': 0.06688, 'epochs': 27, 'params': 106948, 'sec': 23.5, 'max_epochs': 100, 'val_mse_h': [0.02439, 0.24047, 0.94862, 1.49053]}
+sdwpf PatchTST-last 3 {'val_wmse': 0.06677, 'epochs': 35, 'params': 106948, 'sec': 31.1, 'max_epochs': 100, 'val_mse_h': [0.02394, 0.23999, 0.94813, 1.46509]}
+sdwpf PatchTST-last 4 {'val_wmse': 0.06646, 'epochs': 40, 'params': 106948, 'sec': 38.0, 'max_epochs': 100, 'val_mse_h': [0.02376, 0.23907, 0.94385, 1.49026]}
+sdwpf VMD-LSTM-leaky 0 {'val_wmse': 0.00158, 'epochs': 88, 'params': 19476, 'sec': 37.1, 'max_epochs': 100}
+sdwpf VMD-LSTM-leaky 1 {'val_wmse': 0.00143, 'epochs': 100, 'params': 19476, 'sec': 43.5, 'max_epochs': 100}
+sdwpf VMD-LSTM-leaky 2 {'val_wmse': 0.00204, 'epochs': 58, 'params': 19476, 'sec': 25.9, 'max_epochs': 100}
+sdwpf VMD-LSTM-leaky 3 {'val_wmse': 0.00157, 'epochs': 81, 'params': 19476, 'sec': 35.9, 'max_epochs': 100}
+sdwpf VMD-LSTM-leaky 4 {'val_wmse': 0.00258, 'epochs': 42, 'params': 19476, 'sec': 18.5, 'max_epochs': 100}
+sdwpf VMD-LSTM-leaky-direct 0 {'val_wmse': 0.02129, 'epochs': 100, 'params': 18436, 'sec': 41.8, 'max_epochs': 100, 'val_mse_h': [0.00835, 0.02092, 0.13648, 1.21031]}
+sdwpf VMD-LSTM-leaky-direct 1 {'val_wmse': 0.02326, 'epochs': 89, 'params': 18436, 'sec': 38.4, 'max_epochs': 100, 'val_mse_h': [0.00873, 0.02523, 0.1412, 1.32102]}
+sdwpf VMD-LSTM-leaky-direct 2 {'val_wmse': 0.02403, 'epochs': 72, 'params': 18436, 'sec': 31.1, 'max_epochs': 100, 'val_mse_h': [0.00924, 0.02824, 0.14939, 1.31925]}
+sdwpf VMD-LSTM-leaky-direct 3 {'val_wmse': 0.02359, 'epochs': 79, 'params': 18436, 'sec': 33.7, 'max_epochs': 100, 'val_mse_h': [0.00911, 0.026, 0.14279, 1.32217]}
+sdwpf VMD-LSTM-leaky-direct 4 {'val_wmse': 0.02242, 'epochs': 100, 'params': 18436, 'sec': 41.8, 'max_epochs': 100, 'val_mse_h': [0.00855, 0.0223, 0.1281, 1.30937]}
+sdwpf VMD-LSTM-causal 0 {'val_wmse': 0.08067, 'epochs': 52, 'params': 18436, 'sec': 23.2, 'max_epochs': 100, 'val_mse_h': [0.04118, 0.2412, 0.90389, 1.46729]}
+sdwpf VMD-LSTM-causal 1 {'val_wmse': 0.08224, 'epochs': 50, 'params': 18436, 'sec': 22.9, 'max_epochs': 100, 'val_mse_h': [0.04243, 0.2432, 0.91168, 1.46528]}
+sdwpf VMD-LSTM-causal 2 {'val_wmse': 0.08075, 'epochs': 59, 'params': 18436, 'sec': 26.2, 'max_epochs': 100, 'val_mse_h': [0.04031, 0.24143, 0.9105, 1.47083]}
+sdwpf VMD-LSTM-causal 3 {'val_wmse': 0.08144, 'epochs': 61, 'params': 18436, 'sec': 26.4, 'max_epochs': 100, 'val_mse_h': [0.0416, 0.2454, 0.89949, 1.46597]}
+sdwpf VMD-LSTM-causal 4 {'val_wmse': 0.08202, 'epochs': 62, 'params': 18436, 'sec': 27.5, 'max_epochs': 100, 'val_mse_h': [0.04198, 0.24523, 0.89465, 1.45035]}
+sdwpf VMD-LSTM-causal-raw 0 {'val_wmse': 0.06268, 'epochs': 58, 'params': 18692, 'sec': 26.2, 'max_epochs': 100, 'val_mse_h': [0.02229, 0.22807, 0.89249, 1.46261]}
+sdwpf VMD-LSTM-causal-raw 1 {'val_wmse': 0.06206, 'epochs': 61, 'params': 18692, 'sec': 28.2, 'max_epochs': 100, 'val_mse_h': [0.02217, 0.22635, 0.85041, 1.44797]}
+sdwpf VMD-LSTM-causal-raw 2 {'val_wmse': 0.0625, 'epochs': 71, 'params': 18692, 'sec': 31.5, 'max_epochs': 100, 'val_mse_h': [0.02244, 0.22597, 0.88366, 1.4604]}
+sdwpf VMD-LSTM-causal-raw 3 {'val_wmse': 0.06211, 'epochs': 77, 'params': 18692, 'sec': 34.0, 'max_epochs': 100, 'val_mse_h': [0.02211, 0.22541, 0.84594, 1.46531]}
+sdwpf VMD-LSTM-causal-raw 4 {'val_wmse': 0.06296, 'epochs': 74, 'params': 18692, 'sec': 33.1, 'max_epochs': 100, 'val_mse_h': [0.02249, 0.22707, 0.88559, 1.44846]}
+sdwpf LSTM-res 0 {'val_wmse': 0.07772, 'epochs': 26, 'params': 17668, 'sec': 10.7, 'max_epochs': 100, 'val_mse_h': [0.02222, 0.22607, 0.88355, 1.45984]}
+sdwpf LSTM-res 1 {'val_wmse': 0.07733, 'epochs': 23, 'params': 17668, 'sec': 10.2, 'max_epochs': 100, 'val_mse_h': [0.02223, 0.2262, 0.88254, 1.43629]}
+sdwpf LSTM-res 2 {'val_wmse': 0.07788, 'epochs': 23, 'params': 17668, 'sec': 10.2, 'max_epochs': 100, 'val_mse_h': [0.02231, 0.22667, 0.88688, 1.45699]}
+sdwpf LSTM-res 3 {'val_wmse': 0.07532, 'epochs': 31, 'params': 17668, 'sec': 13.0, 'max_epochs': 100, 'val_mse_h': [0.02209, 0.22742, 0.86144, 1.34171]}
+sdwpf LSTM-res 4 {'val_wmse': 0.07771, 'epochs': 23, 'params': 17668, 'sec': 8.6, 'max_epochs': 100, 'val_mse_h': [0.0221, 0.22704, 0.88682, 1.45003]}
+sdwpf DLinear-res 0 {'val_wmse': 0.07849, 'epochs': 39, 'params': 1160, 'sec': 6.9, 'max_epochs': 100, 'val_mse_h': [0.02331, 0.22951, 0.87208, 1.43553]}
+sdwpf DLinear-res 1 {'val_wmse': 0.0787, 'epochs': 34, 'params': 1160, 'sec': 3.5, 'max_epochs': 100, 'val_mse_h': [0.02329, 0.22889, 0.87714, 1.44146]}
+sdwpf DLinear-res 2 {'val_wmse': 0.07885, 'epochs': 22, 'params': 1160, 'sec': 4.4, 'max_epochs': 100, 'val_mse_h': [0.02371, 0.23024, 0.87457, 1.41912]}
+sdwpf DLinear-res 3 {'val_wmse': 0.07827, 'epochs': 44, 'params': 1160, 'sec': 5.6, 'max_epochs': 100, 'val_mse_h': [0.02328, 0.22978, 0.87549, 1.43682]}
+sdwpf DLinear-res 4 {'val_wmse': 0.07819, 'epochs': 39, 'params': 1160, 'sec': 5.3, 'max_epochs': 100, 'val_mse_h': [0.02321, 0.22945, 0.87921, 1.43168]}
+sdwpf LSTM-spatial 0 {'val_wmse': 0.05749, 'epochs': 57, 'params': 19460, 'sec': 25.7, 'max_epochs': 100, 'val_mse_h': [0.01846, 0.21681, 0.81275, 1.46141]}
+sdwpf LSTM-spatial 1 {'val_wmse': 0.05811, 'epochs': 40, 'params': 19460, 'sec': 17.8, 'max_epochs': 100, 'val_mse_h': [0.01921, 0.21942, 0.81217, 1.4424]}
+sdwpf LSTM-spatial 2 {'val_wmse': 0.05743, 'epochs': 58, 'params': 19460, 'sec': 23.9, 'max_epochs': 100, 'val_mse_h': [0.01876, 0.21767, 0.79547, 1.46288]}
+sdwpf LSTM-spatial 3 {'val_wmse': 0.05744, 'epochs': 55, 'params': 19460, 'sec': 16.1, 'max_epochs': 100, 'val_mse_h': [0.01862, 0.2173, 0.79802, 1.46795]}
+sdwpf LSTM-spatial 4 {'val_wmse': 0.05757, 'epochs': 52, 'params': 19460, 'sec': 19.3, 'max_epochs': 100, 'val_mse_h': [0.01844, 0.21921, 0.80563, 1.45327]}

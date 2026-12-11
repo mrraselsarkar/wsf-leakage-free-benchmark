@@ -1,0 +1,33 @@
+{
+ "horizon": {
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "n": 14
+ },
+ "persistence_baseline": {
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "n": 14
+ },
+ "error_units": {
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "n": 14
+ },
+ "stat_test": {
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "n": 14
+ },
+ "decomposition": {
+  "agreement": 0.929,
+  "kappa": 0.797,
+  "n": 14
+ },
+ "code_or_data_available": {
+  "agreement": 0.857,
+  "kappa": 0.788,
+  "n": 14
+ },
+ "overall_agreement": 0.964
+}

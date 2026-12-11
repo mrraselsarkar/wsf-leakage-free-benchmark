@@ -1,0 +1,362 @@
+{
+ "n_changed_cells_total": 230,
+ "changed_models": [
+  "ARIMA",
+  "Blend",
+  "CNN-LSTM",
+  "Chronos-2 (ctx 512)",
+  "Chronos-2+cov",
+  "DLinear",
+  "DLinear-res",
+  "IFS-MOS",
+  "LSTM",
+  "LSTM-res",
+  "LSTM-spatial",
+  "LightGBM",
+  "LightGBM+AIFS",
+  "LightGBM-res",
+  "LightGBM-spatial",
+  "PatchTST",
+  "VMD-LSTM-causal",
+  "VMD-LSTM-causal-raw"
+ ],
+ "rows_outside_chronos_cov": [
+  {
+   "dataset": "kelmarsh",
+   "model": "ARIMA",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "Blend",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.03,
+   "new": 0.029
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "CNN-LSTM",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "DLinear",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "LSTM",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "LSTM-res",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.0475,
+   "new": 0.065
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "LightGBM",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "LightGBM",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.0475,
+   "new": 0.065
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "LightGBM-res",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.03,
+   "new": 0.029
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "PatchTST",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "PatchTST",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.03,
+   "new": 0.029
+  },
+  {
+   "dataset": "kelmarsh",
+   "model": "VMD-LSTM-causal-raw",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.035,
+   "new": 0.034
+  },
+  {
+   "dataset": "ndbc44025",
+   "model": "IFS-MOS",
+   "horizon": "24 h",
+   "column": "mcs_p",
+   "old": 0.0695,
+   "new": 0.069
+  },
+  {
+   "dataset": "ndbc44025",
+   "model": "LightGBM+AIFS",
+   "horizon": "24 h",
+   "column": "mcs_p",
+   "old": 0.0695,
+   "new": 0.069
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "ARIMA",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "ARIMA",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "Blend",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "CNN-LSTM",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "CNN-LSTM",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "Chronos-2 (ctx 512)",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "Chronos-2 (ctx 512)",
+   "horizon": "24 h",
+   "column": "mcs_p",
+   "old": 0.033,
+   "new": 0.032
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "Chronos-2 (ctx 512)",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "DLinear",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "DLinear",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "DLinear-res",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LSTM",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LSTM-res",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LSTM-spatial",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LSTM-spatial",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LightGBM",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LightGBM",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LightGBM-res",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LightGBM-res",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LightGBM-spatial",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "LightGBM-spatial",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "PatchTST",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "PatchTST",
+   "horizon": "24 h",
+   "column": "mcs_p",
+   "old": 0.033,
+   "new": 0.0325
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "VMD-LSTM-causal",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "VMD-LSTM-causal-raw",
+   "horizon": "1 h",
+   "column": "mcs_p",
+   "old": 0.1615,
+   "new": 0.157
+  },
+  {
+   "dataset": "sdwpf",
+   "model": "VMD-LSTM-causal-raw",
+   "horizon": "6 h",
+   "column": "mcs_p",
+   "old": 0.4135,
+   "new": 0.4125
+  }
+ ],
+ "n_rows_outside_chronos_cov": 40,
+ "columns_changed_for_chronos_cov": [
+  "MAE",
+  "RMSE",
+  "bias",
+  "dm_p",
+  "dm_p_holm",
+  "dm_stat",
+  "mcs_p",
+  "skill",
+  "skill_blend",
+  "skill_blend_hi",
+  "skill_blend_lo",
+  "skill_hi",
+  "skill_lo",
+  "skill_pool"
+ ]
+}

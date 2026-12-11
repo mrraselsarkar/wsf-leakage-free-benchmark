@@ -1,0 +1,1619 @@
+{
+ "date": "2026-11-25",
+ "description": "Published studies reporting both persistence and best-model errors at stated lead times, for comparison with the review's benchmark. skill_pct = 100*(1 - model_error/persistence_error), computed by the compiler from the tabulated values.",
+ "studies": [
+  {
+   "key": "valldecabres2018very",
+   "citation": {
+    "authors": [
+     "Valldecabres, Laura",
+     "Peña, Alfredo",
+     "Courtney, Michael",
+     "von Bremen, Lueder",
+     "Kühn, Martin"
+    ],
+    "title": "Very short-term forecast of near-coastal flow using scanning lidars",
+    "journal": "Wind Energy Science",
+    "year": 2018,
+    "volume": "3",
+    "number": "1",
+    "pages": "313--327",
+    "article_number": null,
+    "doi": "10.5194/wes-3-313-2018",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Published version (Copernicus PDF, CC BY 4.0)",
+   "full_text_url": "https://wes.copernicus.org/articles/3/313/2018/wes-3-313-2018.pdf",
+   "target": "wind speed",
+   "site": "Near-coastal, Høvsøre (west coast of Denmark, RUNE campaign); scanning lidars, Høvsøre met mast at 100 m",
+   "onshore_offshore": "near-coastal (onshore/offshore transition)",
+   "data_resolution": "lidar PPI scans; 5-min forecast horizon (5-min moving averages used for advection)",
+   "test_period": "10 periods of 3 h 40 min to 8 h each, Dec 2015 to Jan 2016 (Table 2)",
+   "method_family": [
+    "physical / remote-sensing advection",
+    "spatio-temporal"
+   ],
+   "results": [
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 0.49,
+     "model_error": 0.99,
+     "model_name": "advection model AHRO (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": -102.0,
+     "source": "Table 3, period 1, RMSE row",
+     "quote": "Table 3, RMSE row for period 1 (columns A, AH, AHR, AHRO, P, ARIMA): '2.69 1.84 1.26 0.99 0.49 0.44'",
+     "note": "Period 1 (Stable); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.01,
+     "model_error": 0.71,
+     "model_name": "advection model AHRO (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 29.7,
+     "source": "Table 3, period 2, RMSE row",
+     "quote": "Table 3, RMSE row for period 2 (columns A, AH, AHR, AHRO, P, ARIMA): '2.61 1.29 0.75 0.71 1.01 0.93'",
+     "note": "Period 2 (Neutral); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.1,
+     "model_error": 0.87,
+     "model_name": "advection model AH (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 20.9,
+     "source": "Table 3, period 3, RMSE row",
+     "quote": "Table 3, RMSE row for period 3 (columns A, AH, AHR, AHRO, P, ARIMA): '2.16 0.87 0.91 1.05 1.10 0.91'",
+     "note": "Period 3 (Neutral); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 0.81,
+     "model_error": 0.59,
+     "model_name": "advection model AHR (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 27.2,
+     "source": "Table 3, period 4, RMSE row",
+     "quote": "Table 3, RMSE row for period 4 (columns A, AH, AHR, AHRO, P, ARIMA): '1.51 0.68 0.59 0.74 0.81 0.73'",
+     "note": "Period 4 (Neutral); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.13,
+     "model_error": 0.7,
+     "model_name": "advection model AHR (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 38.1,
+     "source": "Table 3, period 5, RMSE row",
+     "quote": "Table 3, RMSE row for period 5 (columns A, AH, AHR, AHRO, P, ARIMA): '1.81 0.93 0.70 0.76 1.13 0.97'",
+     "note": "Period 5 (Neutral); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 0.7,
+     "model_error": 0.52,
+     "model_name": "advection model AHR (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 25.7,
+     "source": "Table 3, period 6, RMSE row",
+     "quote": "Table 3, RMSE row for period 6 (columns A, AH, AHR, AHRO, P, ARIMA): '0.78 0.53 0.52 0.54 0.70 0.72'",
+     "note": "Period 6 (Stable); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.2,
+     "model_error": 0.9,
+     "model_name": "advection model AHR (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 25.0,
+     "source": "Table 3, period 7, RMSE row",
+     "quote": "Table 3, RMSE row for period 7 (columns A, AH, AHR, AHRO, P, ARIMA): '2.33 1.15 0.90 0.97 1.20 1.16'",
+     "note": "Period 7 (Neutral); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.02,
+     "model_error": 0.79,
+     "model_name": "advection model AHR (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 22.5,
+     "source": "Table 3, period 8, RMSE row",
+     "quote": "Table 3, RMSE row for period 8 (columns A, AH, AHR, AHRO, P, ARIMA): '2.62 1.15 0.79 0.87 1.02 0.96'",
+     "note": "Period 8 (Neutral); best advection model by RMSE"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 0.43,
+     "model_error": 1.36,
+     "model_name": "advection model AHRO (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": -216.3,
+     "source": "Table 3, period 9, RMSE row",
+     "quote": "Table 3, RMSE row for period 9 (columns A, AH, AHR, AHRO, P, ARIMA): '3.01 2.22 1.62 1.36 0.43 0.44'",
+     "note": "Period 9 (Stable); best advection model by RMSE; Table 4 prints ImpP for AHRO as '216.28' without a minus sign, the value computed from Table 3 is negative"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 0.43,
+     "model_error": 0.34,
+     "model_name": "advection model AH (lidar, Taylor frozen turbulence)",
+     "model_uses_nwp": false,
+     "skill_pct": 20.9,
+     "source": "Table 3, period 10, RMSE row",
+     "quote": "Table 3, RMSE row for period 10 (columns A, AH, AHR, AHRO, P, ARIMA): '0.44 0.34 0.42 0.48 0.43 0.45'",
+     "note": "Period 10 (Stable); best advection model by RMSE"
+    }
+   ],
+   "summary_quote": "The improvement over persistence using the best calibrated advection model for each period ranges from 21 to 38 % (see Table 4).",
+   "caveats": [
+    "Very short test periods (3.7-8 h each, N=95 forecasts in period 6)",
+    "Persistence beats all advection models in the two high-wind stable periods (1 and 9)",
+    "Lead time quote: 'we use lidar measurements to forecast near-coastal winds with lead times of 5 min'"
+   ]
+  },
+  {
+   "key": "theuer2020minutescale",
+   "citation": {
+    "authors": [
+     "Theuer, Frauke",
+     "van Dooren, Marijn Floris",
+     "von Bremen, Lueder",
+     "Kühn, Martin"
+    ],
+    "title": "Minute-scale power forecast of offshore wind turbines using long-range single-Doppler lidar measurements",
+    "journal": "Wind Energy Science",
+    "year": 2020,
+    "volume": "5",
+    "number": "4",
+    "pages": "1449--1468",
+    "article_number": null,
+    "doi": "10.5194/wes-5-1449-2020",
+    "crossref_verified": true,
+    "crossref_note": "Crossref title contains a double space ('turbines  using'), normalised here"
+   },
+   "full_text_checked": "Published version (Copernicus PDF, CC BY 4.0)",
+   "full_text_url": "https://wes.copernicus.org/articles/5/1449/2020/wes-5-1449-2020.pdf",
+   "target": "wind power (turbine level, 5 MW Adwen 5-116)",
+   "site": "Global Tech I offshore wind farm, German North Sea; 7 free-flow turbines T1-T7",
+   "onshore_offshore": "offshore",
+   "data_resolution": "lidar scans approx. every 2.5 min; verification against 1-min mean SCADA power",
+   "test_period": "8 March to 31 May 2019, below-rated production only",
+   "method_family": [
+    "physical / remote-sensing advection",
+    "probabilistic"
+   ],
+   "results": [
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "% of turbine nominal power",
+     "persistence_error": 10.8,
+     "model_error": 8.63,
+     "model_name": "lidar-based forecast (LF), unstable stratification, turbine T3",
+     "model_uses_nwp": false,
+     "skill_pct": 20.1,
+     "source": "Table 1, RMSE (%) rows, column T3 (all available forecasts, N=2948)",
+     "quote": "Table 1 RMSE (%): 'lidar-based 7.20 8.81 8.63 9.54 11.39 13.87 21.07'; 'persistence 8.37 9.99 10.80 10.95 12.09 10.94 11.35'; text: 'the largest improvement compared to persistence for T3 with 20.1 %'"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "CRPS",
+     "units": "% of turbine nominal power",
+     "persistence_error": 10.11,
+     "model_error": 8.25,
+     "model_name": "probabilistic lidar-based forecast, unstable stratification, turbine T3",
+     "model_uses_nwp": false,
+     "skill_pct": 18.4,
+     "source": "Table 3, crps (%) rows, column T3 (all available forecasts)",
+     "quote": "Table 3 crps (%): 'lidar-based 6.86 8.78 8.25 9.01 11.54 12.35 19.22'; 'persistence 7.53 9.17 10.11 10.62 11.58 11.49 11.61'"
+    },
+    {
+     "lead_time": "5 min",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "% of turbine nominal power",
+     "persistence_error": 6.85,
+     "model_error": 12.51,
+     "model_name": "lidar-based forecast (LF), stable and neutral stratification, turbine T3",
+     "model_uses_nwp": false,
+     "skill_pct": -82.6,
+     "source": "Table 2, RMSE (%) rows, column T3 (N=2209)",
+     "quote": "Table 2 RMSE (%): 'lidar-based 12.57 12.23 12.51 13.16 13.52 14.61 16.01'; 'persistence 6.87 6.90 6.85 7.29 7.78 6.56 6.36'",
+     "note": "Persistence wins clearly in stable/neutral conditions for all seven turbines"
+    }
+   ],
+   "caveats": [
+    "Wind power, not speed; errors normalised by turbine nominal power",
+    "Only below-rated production cases and scans with >=80 % spatial availability",
+    "Skill depends strongly on stability: positive for unstable, strongly negative for stable/neutral",
+    "Lead time quote: 'wind vectors were propagated with a lead time of k = 300 s'"
+   ]
+  },
+  {
+   "key": "dowell2016veryshortterm",
+   "citation": {
+    "authors": [
+     "Dowell, Jethro",
+     "Pinson, Pierre"
+    ],
+    "title": "Very-Short-Term Probabilistic Wind Power Forecasts by Sparse Vector Autoregression",
+    "journal": "IEEE Transactions on Smart Grid",
+    "year": 2016,
+    "volume": "7",
+    "number": "2",
+    "pages": "763--770",
+    "article_number": null,
+    "doi": "10.1109/TSG.2015.2424078",
+    "crossref_verified": "partial",
+    "crossref_note": "Crossref still holds the early-access record (issued 2015, page '1-1', no volume/issue). Volume 7 and pages 763-770 (2016) taken from Semantic Scholar (journals/tsg/DowellP16), issue 2 from OpenAlex; authors, title, journal and DOI verified on Crossref."
+   },
+   "full_text_checked": "Accepted author manuscript (Strathprints) - publisher version not accessed",
+   "full_text_url": "https://strathprints.strath.ac.uk/53822/1/Dowell_Pinsen_IEEE_TSG_2015_Very_short_term_probablistic_wind_power.pdf",
+   "target": "wind power (wind-farm level, normalised by nominal power)",
+   "site": "22 wind farms in south-eastern Australia (AEMO data)",
+   "onshore_offshore": "onshore",
+   "data_resolution": "5-min mean power",
+   "test_period": "calendar year 2013 (2012 used for training); >2.3 million forecasts",
+   "method_family": [
+    "statistical",
+    "spatio-temporal (sparse VAR)",
+    "probabilistic (logit-normal)"
+   ],
+   "results": [
+    {
+     "lead_time": "5 min (1 step)",
+     "lead_time_minutes": 5,
+     "metric": "RMSE",
+     "units": "% of nominal power",
+     "persistence_error": 3.956,
+     "model_error": 3.954,
+     "model_name": "sparse VAR (sVAR)",
+     "model_uses_nwp": false,
+     "skill_pct": 0.1,
+     "source": "Table I, RMSE row, columns Persistence and sVAR",
+     "quote": "Table I: 'Persistence AR VAR sVAR' / 'RMSE 3.956 3.970 3.962 3.954'"
+    },
+    {
+     "lead_time": "5 min (1 step)",
+     "lead_time_minutes": 5,
+     "metric": "MAE",
+     "units": "% of nominal power",
+     "persistence_error": 2.308,
+     "model_error": 2.343,
+     "model_name": "sparse VAR (sVAR)",
+     "model_uses_nwp": false,
+     "skill_pct": -1.5,
+     "source": "Table I, MAE row, columns Persistence and sVAR",
+     "quote": "Table I: 'MAE 2.308 2.347 2.358 2.343'; text: 'the sVAR improves on all the benchmarks in terms RMSE, and all but persistence in terms of MAE.'",
+     "note": "Persistence has the lowest MAE of all four point forecasts"
+    }
+   ],
+   "caveats": [
+    "Wind power, normalised errors",
+    "Values checked in the accepted manuscript, not the typeset IEEE version",
+    "Lead time quote: 'we only predict for t + 1 (one step ahead)' with '5 minute mean wind power data'"
+   ]
+  },
+  {
+   "key": "pinson2012veryshortterm",
+   "citation": {
+    "authors": [
+     "Pinson, P."
+    ],
+    "title": "Very-Short-Term Probabilistic Forecasting of Wind Power With Generalized Logit–Normal Distributions",
+    "journal": "Journal of the Royal Statistical Society Series C: Applied Statistics",
+    "year": 2012,
+    "volume": "61",
+    "number": "4",
+    "pages": "555--576",
+    "article_number": null,
+    "doi": "10.1111/j.1467-9876.2011.01026.x",
+    "crossref_verified": true,
+    "crossref_note": "Crossref gives the author's given name only as the initial 'P.'"
+   },
+   "full_text_checked": "Published version (OUP PDF)",
+   "full_text_url": "https://academic.oup.com/jrsssc/article-pdf/61/4/555/49549555/jrsssc_61_4_555.pdf",
+   "target": "wind power (wind-farm total, normalised by Pn = 160 MW)",
+   "site": "Horns Rev offshore wind farm, Denmark",
+   "onshore_offshore": "offshore",
+   "data_resolution": "10-min averages",
+   "test_period": "June 2005 to January 2006 (29,683 valid points)",
+   "method_family": [
+    "statistical",
+    "probabilistic (generalized logit-normal AR / conditional parametric AR)"
+   ],
+   "results": [
+    {
+     "lead_time": "10 min (1 step)",
+     "lead_time_minutes": 10,
+     "metric": "NMAE",
+     "units": "% of nominal capacity",
+     "persistence_error": 2.48,
+     "model_error": 2.36,
+     "model_name": "GL-normal CPAR (median)",
+     "model_uses_nwp": false,
+     "skill_pct": 4.8,
+     "source": "Table 1, row 'All', columns Persistence and GL-normal CPAR",
+     "quote": "Table 1 'All 3.50 2.48 2.45 2.38 2.36' (Moving average, Persistence, Normal AR, GL-normal AR, GL-normal CPAR)"
+    },
+    {
+     "lead_time": "10 min (1 step)",
+     "lead_time_minutes": 10,
+     "metric": "NRMSE",
+     "units": "% of nominal capacity",
+     "persistence_error": 4.7,
+     "model_error": 4.47,
+     "model_name": "GL-normal CPAR (expectation)",
+     "model_uses_nwp": false,
+     "skill_pct": 4.9,
+     "source": "Table 2, row 'All', columns Persistence and GL-normal CPAR",
+     "quote": "Table 2 'All 6.31 4.70 4.54 4.50 4.47'; text: 'the more advanced approaches only propose overall improvements up to 5%'"
+    },
+    {
+     "lead_time": "10 min (1 step)",
+     "lead_time_minutes": 10,
+     "metric": "CRPS",
+     "units": "% of nominal capacity",
+     "persistence_error": 2.12,
+     "model_error": 1.8,
+     "model_name": "GL-normal CPAR predictive density",
+     "model_uses_nwp": false,
+     "skill_pct": 15.1,
+     "source": "Table 3, row 'All', columns Persistence (probabilistic random-walk persistence) and GL-normal CPAR",
+     "quote": "Table 3 'All 20.47 2.12 2.01 1.92 1.86 1.80' (Climatology, Persistence, Normal AR, Beta AR, GL-normal AR, GL-normal CPAR)",
+     "note": "Persistence here is the probabilistic extension (Gaussian around last value)"
+    }
+   ],
+   "caveats": [
+    "Wind power, normalised errors",
+    "Single lead time (10 min) only"
+   ]
+  },
+  {
+   "key": "zhao2018correlationconstrained",
+   "citation": {
+    "authors": [
+     "Zhao, Yongning",
+     "Ye, Lin",
+     "Pinson, Pierre",
+     "Tang, Yong",
+     "Lu, Peng"
+    ],
+    "title": "Correlation-Constrained and Sparsity-Controlled Vector Autoregressive Model for Spatio-Temporal Wind Power Forecasting",
+    "journal": "IEEE Transactions on Power Systems",
+    "year": 2018,
+    "volume": "33",
+    "number": "5",
+    "pages": "5029--5040",
+    "article_number": null,
+    "doi": "10.1109/TPWRS.2018.2794450",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Revised (rev2) author manuscript on DTU Orbit - publisher version not accessed",
+   "full_text_url": "https://backend.orbit.dtu.dk/ws/files/142187119/Zhaoetal2017_rev2.pdf",
+   "target": "wind power (wind-farm level, normalised)",
+   "site": "25 randomly selected wind farms across Denmark",
+   "onshore_offshore": "mostly onshore (not stated per farm)",
+   "data_resolution": "15 min",
+   "test_period": "last 15,040 points of 2006 per farm (about 157 days)",
+   "method_family": [
+    "statistical",
+    "spatio-temporal (sparse VAR)"
+   ],
+   "results": [
+    {
+     "lead_time": "15 min (1 step)",
+     "lead_time_minutes": 15,
+     "metric": "NRMSE",
+     "units": "%",
+     "persistence_error": 4.5967,
+     "model_error": 4.4169,
+     "model_name": "CCSC-VAR",
+     "model_uses_nwp": false,
+     "skill_pct": 3.9,
+     "source": "Table I, Average NRMSE, 1-step",
+     "quote": "Table I rows: 'Persistence 4.5967 6.4880 7.6261 8.5363 9.3276 10.0358 2.7307 3.9314 4.6870 5.3034 5.8380 6.3192'; 'LASSO-VAR 4.4382 6.1056 7.0795 7.8659 8.5683 9.2135 2.7820 3.8676 4.5261 5.0618 5.5387 5.9757'; 'CCSC-VAR 4.4169 6.0842 7.0577 7.8465 8.5633 9.2222 2.7631 3.8471 4.5073 5.0437 5.5286 5.9707' (NRMSE 1-6 step, then NMAE 1-6 step)"
+    },
+    {
+     "lead_time": "15 min (1 step)",
+     "lead_time_minutes": 15,
+     "metric": "NMAE",
+     "units": "%",
+     "persistence_error": 2.7307,
+     "model_error": 2.7631,
+     "model_name": "CCSC-VAR (best spatio-temporal); persistence has lowest NMAE",
+     "model_uses_nwp": false,
+     "skill_pct": -1.2,
+     "source": "Table I, Average NMAE, 1-step",
+     "quote": "Table I rows: 'Persistence 4.5967 6.4880 7.6261 8.5363 9.3276 10.0358 2.7307 3.9314 4.6870 5.3034 5.8380 6.3192'; 'LASSO-VAR 4.4382 6.1056 7.0795 7.8659 8.5683 9.2135 2.7820 3.8676 4.5261 5.0618 5.5387 5.9757'; 'CCSC-VAR 4.4169 6.0842 7.0577 7.8465 8.5633 9.2222 2.7631 3.8471 4.5073 5.0437 5.5286 5.9707' (NRMSE 1-6 step, then NMAE 1-6 step)"
+    },
+    {
+     "lead_time": "1 h (4 steps)",
+     "lead_time_minutes": 60,
+     "metric": "NRMSE",
+     "units": "%",
+     "persistence_error": 8.5363,
+     "model_error": 7.8465,
+     "model_name": "CCSC-VAR",
+     "model_uses_nwp": false,
+     "skill_pct": 8.1,
+     "source": "Table I, Average NRMSE, 4-step",
+     "quote": "Table I rows: 'Persistence 4.5967 6.4880 7.6261 8.5363 9.3276 10.0358 2.7307 3.9314 4.6870 5.3034 5.8380 6.3192'; 'LASSO-VAR 4.4382 6.1056 7.0795 7.8659 8.5683 9.2135 2.7820 3.8676 4.5261 5.0618 5.5387 5.9757'; 'CCSC-VAR 4.4169 6.0842 7.0577 7.8465 8.5633 9.2222 2.7631 3.8471 4.5073 5.0437 5.5286 5.9707' (NRMSE 1-6 step, then NMAE 1-6 step)"
+    },
+    {
+     "lead_time": "1 h (4 steps)",
+     "lead_time_minutes": 60,
+     "metric": "NMAE",
+     "units": "%",
+     "persistence_error": 5.3034,
+     "model_error": 5.0437,
+     "model_name": "CCSC-VAR",
+     "model_uses_nwp": false,
+     "skill_pct": 4.9,
+     "source": "Table I, Average NMAE, 4-step",
+     "quote": "Table I rows: 'Persistence 4.5967 6.4880 7.6261 8.5363 9.3276 10.0358 2.7307 3.9314 4.6870 5.3034 5.8380 6.3192'; 'LASSO-VAR 4.4382 6.1056 7.0795 7.8659 8.5683 9.2135 2.7820 3.8676 4.5261 5.0618 5.5387 5.9757'; 'CCSC-VAR 4.4169 6.0842 7.0577 7.8465 8.5633 9.2222 2.7631 3.8471 4.5073 5.0437 5.5286 5.9707' (NRMSE 1-6 step, then NMAE 1-6 step)"
+    },
+    {
+     "lead_time": "1.5 h (6 steps)",
+     "lead_time_minutes": 90,
+     "metric": "NRMSE",
+     "units": "%",
+     "persistence_error": 10.0358,
+     "model_error": 9.2135,
+     "model_name": "LASSO-VAR",
+     "model_uses_nwp": false,
+     "skill_pct": 8.2,
+     "source": "Table I, Average NRMSE, 6-step",
+     "quote": "Table I rows: 'Persistence 4.5967 6.4880 7.6261 8.5363 9.3276 10.0358 2.7307 3.9314 4.6870 5.3034 5.8380 6.3192'; 'LASSO-VAR 4.4382 6.1056 7.0795 7.8659 8.5683 9.2135 2.7820 3.8676 4.5261 5.0618 5.5387 5.9757'; 'CCSC-VAR 4.4169 6.0842 7.0577 7.8465 8.5633 9.2222 2.7631 3.8471 4.5073 5.0437 5.5286 5.9707' (NRMSE 1-6 step, then NMAE 1-6 step)"
+    },
+    {
+     "lead_time": "1.5 h (6 steps)",
+     "lead_time_minutes": 90,
+     "metric": "NMAE",
+     "units": "%",
+     "persistence_error": 6.3192,
+     "model_error": 5.9707,
+     "model_name": "CCSC-VAR",
+     "model_uses_nwp": false,
+     "skill_pct": 5.5,
+     "source": "Table I, Average NMAE, 6-step",
+     "quote": "Table I rows: 'Persistence 4.5967 6.4880 7.6261 8.5363 9.3276 10.0358 2.7307 3.9314 4.6870 5.3034 5.8380 6.3192'; 'LASSO-VAR 4.4382 6.1056 7.0795 7.8659 8.5683 9.2135 2.7820 3.8676 4.5261 5.0618 5.5387 5.9757'; 'CCSC-VAR 4.4169 6.0842 7.0577 7.8465 8.5633 9.2222 2.7631 3.8471 4.5073 5.0437 5.5286 5.9707' (NRMSE 1-6 step, then NMAE 1-6 step)"
+    }
+   ],
+   "caveats": [
+    "Wind power, normalised errors",
+    "Checked in the rev2 review manuscript; typeset version may differ in layout",
+    "Lead time quote: 'up to 6 steps (i.e., 1.5 hours) ahead with each step being 15 minutes'"
+   ]
+  },
+  {
+   "key": "bentsen2023spatiotemporal",
+   "citation": {
+    "authors": [
+     "Bentsen, Lars Ødegaard",
+     "Warakagoda, Narada Dilp",
+     "Stenbro, Roy",
+     "Engelstad, Paal"
+    ],
+    "title": "Spatio-temporal wind speed forecasting using graph networks and novel Transformer architectures",
+    "journal": "Applied Energy",
+    "year": 2023,
+    "volume": "333",
+    "number": null,
+    "pages": "120565",
+    "article_number": "120565",
+    "doi": "10.1016/j.apenergy.2022.120565",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Published version (CC BY, via Norwegian archive NVA); arXiv v2 also checked, Table 2 identical",
+   "full_text_url": "https://doi.org/10.1016/j.apenergy.2022.120565",
+   "target": "wind speed",
+   "site": "14 offshore measurement stations on the Norwegian continental shelf (North Sea), MET Norway Frost API",
+   "onshore_offshore": "offshore",
+   "data_resolution": "10-min averages",
+   "test_period": "last 20 % of 23 Jun 2015 to 28 Feb 2022 (about 1.3 years)",
+   "method_family": [
+    "ML/DL",
+    "spatio-temporal (graph neural network + Transformer)"
+   ],
+   "results": [
+    {
+     "lead_time": "10 min (1 step)",
+     "lead_time_minutes": 10,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 0.4277,
+     "model_error": 0.4046,
+     "model_name": "ST-Autoformer",
+     "model_uses_nwp": false,
+     "skill_pct": 5.4,
+     "source": "Table 2, MAE, 1-step (10 min)",
+     "quote": "Table 2 rows (MSE 10 min, 1 h, 4 h | MAE 10 min, 1 h, 4 h): 'Persistence 0.4138 0.0% 1.0282 0.0% 2.9712 0.0% 0.4277 0.0% 0.6852 0.0% 1.1922 0.0%'; 'ST-Autoformer 0.3454 16.5% 0.8203 20.2% 2.3990 19.3% 0.4046 5.4% 0.6231 9.1% 1.0907 8.5%'; 'ST-FFTransformer 0.3492 15.6% 0.8147 20.8% 2.1336 28.2% 0.4098 4.2% 0.6245 8.9% 1.0329 13.4%'"
+    },
+    {
+     "lead_time": "1 h (6 steps, pooled 10-60 min)",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 0.6852,
+     "model_error": 0.6231,
+     "model_name": "ST-Autoformer",
+     "model_uses_nwp": false,
+     "skill_pct": 9.1,
+     "source": "Table 2, MAE, 6-steps (1 h)",
+     "quote": "Table 2 rows (MSE 10 min, 1 h, 4 h | MAE 10 min, 1 h, 4 h): 'Persistence 0.4138 0.0% 1.0282 0.0% 2.9712 0.0% 0.4277 0.0% 0.6852 0.0% 1.1922 0.0%'; 'ST-Autoformer 0.3454 16.5% 0.8203 20.2% 2.3990 19.3% 0.4046 5.4% 0.6231 9.1% 1.0907 8.5%'; 'ST-FFTransformer 0.3492 15.6% 0.8147 20.8% 2.1336 28.2% 0.4098 4.2% 0.6245 8.9% 1.0329 13.4%'"
+    },
+    {
+     "lead_time": "4 h (24 steps, pooled 10-240 min)",
+     "lead_time_minutes": 240,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.1922,
+     "model_error": 1.0329,
+     "model_name": "ST-FFTransformer",
+     "model_uses_nwp": false,
+     "skill_pct": 13.4,
+     "source": "Table 2, MAE, 24-steps (4 h)",
+     "quote": "Table 2 rows (MSE 10 min, 1 h, 4 h | MAE 10 min, 1 h, 4 h): 'Persistence 0.4138 0.0% 1.0282 0.0% 2.9712 0.0% 0.4277 0.0% 0.6852 0.0% 1.1922 0.0%'; 'ST-Autoformer 0.3454 16.5% 0.8203 20.2% 2.3990 19.3% 0.4046 5.4% 0.6231 9.1% 1.0907 8.5%'; 'ST-FFTransformer 0.3492 15.6% 0.8147 20.8% 2.1336 28.2% 0.4098 4.2% 0.6245 8.9% 1.0329 13.4%'"
+    },
+    {
+     "lead_time": "10 min (1 step)",
+     "lead_time_minutes": 10,
+     "metric": "RMSE (sqrt of reported MSE)",
+     "units": "m/s",
+     "persistence_error": 0.6433,
+     "model_error": 0.5877,
+     "model_name": "ST-Autoformer",
+     "model_uses_nwp": false,
+     "skill_pct": 8.6,
+     "source": "Table 2, MSE, 1-step; RMSE = sqrt(MSE) computed by compiler",
+     "quote": "Table 2 rows (MSE 10 min, 1 h, 4 h | MAE 10 min, 1 h, 4 h): 'Persistence 0.4138 0.0% 1.0282 0.0% 2.9712 0.0% 0.4277 0.0% 0.6852 0.0% 1.1922 0.0%'; 'ST-Autoformer 0.3454 16.5% 0.8203 20.2% 2.3990 19.3% 0.4046 5.4% 0.6231 9.1% 1.0907 8.5%'; 'ST-FFTransformer 0.3492 15.6% 0.8147 20.8% 2.1336 28.2% 0.4098 4.2% 0.6245 8.9% 1.0329 13.4%'",
+     "skill_based_on_values_derived_by_compiler": true
+    },
+    {
+     "lead_time": "1 h (6 steps, pooled 10-60 min)",
+     "lead_time_minutes": 60,
+     "metric": "RMSE (sqrt of reported MSE)",
+     "units": "m/s",
+     "persistence_error": 1.014,
+     "model_error": 0.9026,
+     "model_name": "ST-FFTransformer",
+     "model_uses_nwp": false,
+     "skill_pct": 11.0,
+     "source": "Table 2, MSE, 6-steps; RMSE = sqrt(MSE) computed by compiler",
+     "quote": "Table 2 rows (MSE 10 min, 1 h, 4 h | MAE 10 min, 1 h, 4 h): 'Persistence 0.4138 0.0% 1.0282 0.0% 2.9712 0.0% 0.4277 0.0% 0.6852 0.0% 1.1922 0.0%'; 'ST-Autoformer 0.3454 16.5% 0.8203 20.2% 2.3990 19.3% 0.4046 5.4% 0.6231 9.1% 1.0907 8.5%'; 'ST-FFTransformer 0.3492 15.6% 0.8147 20.8% 2.1336 28.2% 0.4098 4.2% 0.6245 8.9% 1.0329 13.4%'",
+     "skill_based_on_values_derived_by_compiler": true
+    },
+    {
+     "lead_time": "4 h (24 steps, pooled 10-240 min)",
+     "lead_time_minutes": 240,
+     "metric": "RMSE (sqrt of reported MSE)",
+     "units": "m/s",
+     "persistence_error": 1.7237,
+     "model_error": 1.4607,
+     "model_name": "ST-FFTransformer",
+     "model_uses_nwp": false,
+     "skill_pct": 15.3,
+     "source": "Table 2, MSE, 24-steps; RMSE = sqrt(MSE) computed by compiler",
+     "quote": "Table 2 rows (MSE 10 min, 1 h, 4 h | MAE 10 min, 1 h, 4 h): 'Persistence 0.4138 0.0% 1.0282 0.0% 2.9712 0.0% 0.4277 0.0% 0.6852 0.0% 1.1922 0.0%'; 'ST-Autoformer 0.3454 16.5% 0.8203 20.2% 2.3990 19.3% 0.4046 5.4% 0.6231 9.1% 1.0907 8.5%'; 'ST-FFTransformer 0.3492 15.6% 0.8147 20.8% 2.1336 28.2% 0.4098 4.2% 0.6245 8.9% 1.0329 13.4%'",
+     "skill_based_on_values_derived_by_compiler": true
+    }
+   ],
+   "caveats": [
+    "For 6- and 24-step settings errors are pooled over all 10-min steps up to the horizon: 'a prediction was made for every 10-min interval also in the 1- and 4-h ahead settings'",
+    "Paper reports MSE, not RMSE; RMSE values here are square roots computed by the compiler",
+    "Autoformer/FFTransformer use internal series decomposition of the input window only (no leakage indicated)",
+    "Errors are means over five training runs"
+   ]
+  },
+  {
+   "key": "vassallo2021utilizing",
+   "citation": {
+    "authors": [
+     "Vassallo, Daniel",
+     "Krishnamurthy, Raghavendra",
+     "Fernando, Harindra J. S."
+    ],
+    "title": "Utilizing physics-based input features within a machine learning model to predict wind speed forecasting error",
+    "journal": "Wind Energy Science",
+    "year": 2021,
+    "volume": "6",
+    "number": "1",
+    "pages": "295--309",
+    "article_number": null,
+    "doi": "10.5194/wes-6-295-2021",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Published version (Copernicus PDF, CC BY 4.0)",
+   "full_text_url": "https://wes.copernicus.org/articles/6/295/2021/wes-6-295-2021.pdf",
+   "target": "wind speed (100 m a.g.l.)",
+   "site": "Perdigão campaign, 100 m tower on a ridge, complex terrain, central Portugal",
+   "onshore_offshore": "onshore (complex terrain)",
+   "data_resolution": "5-min data averaged to 10-min, hourly and 3-h values (5-min moving window)",
+   "test_period": "10 March to 16 June 2017, stratified 10-fold cross-validation",
+   "method_family": [
+    "ML (hybrid ARIMA + random forest on physics-based features)"
+   ],
+   "results": [
+    {
+     "lead_time": "10 min",
+     "lead_time_minutes": 10,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 0.737,
+     "model_error": 0.712,
+     "model_name": "ARIMA-RF, all features except T",
+     "model_uses_nwp": false,
+     "skill_pct": 3.4,
+     "source": "Table 1, 10 min RMSE",
+     "quote": "Table 1 rows (10 min RMSE MAE | Hourly RMSE MAE | 3 h RMSE MAE): 'Persistence 0.737 0.531 1.165 0.884 1.676 1.315'; 'All features except T 0.712 0.518 1.071 0.813 1.379 1.083'; 'U, θ, t, TI 0.730 0.531 1.072 0.812 1.533 1.191'"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.165,
+     "model_error": 1.071,
+     "model_name": "ARIMA-RF, all features except T",
+     "model_uses_nwp": false,
+     "skill_pct": 8.1,
+     "source": "Table 1, Hourly RMSE",
+     "quote": "Table 1 rows (10 min RMSE MAE | Hourly RMSE MAE | 3 h RMSE MAE): 'Persistence 0.737 0.531 1.165 0.884 1.676 1.315'; 'All features except T 0.712 0.518 1.071 0.813 1.379 1.083'; 'U, θ, t, TI 0.730 0.531 1.072 0.812 1.533 1.191'"
+    },
+    {
+     "lead_time": "3 h",
+     "lead_time_minutes": 180,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.676,
+     "model_error": 1.379,
+     "model_name": "ARIMA-RF, all features except T",
+     "model_uses_nwp": false,
+     "skill_pct": 17.7,
+     "source": "Table 1, 3 h RMSE",
+     "quote": "Table 1 rows (10 min RMSE MAE | Hourly RMSE MAE | 3 h RMSE MAE): 'Persistence 0.737 0.531 1.165 0.884 1.676 1.315'; 'All features except T 0.712 0.518 1.071 0.813 1.379 1.083'; 'U, θ, t, TI 0.730 0.531 1.072 0.812 1.533 1.191'"
+    },
+    {
+     "lead_time": "10 min",
+     "lead_time_minutes": 10,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 0.531,
+     "model_error": 0.518,
+     "model_name": "ARIMA-RF, all features except T",
+     "model_uses_nwp": false,
+     "skill_pct": 2.4,
+     "source": "Table 1, 10 min MAE",
+     "quote": "Table 1 rows (10 min RMSE MAE | Hourly RMSE MAE | 3 h RMSE MAE): 'Persistence 0.737 0.531 1.165 0.884 1.676 1.315'; 'All features except T 0.712 0.518 1.071 0.813 1.379 1.083'; 'U, θ, t, TI 0.730 0.531 1.072 0.812 1.533 1.191'"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 0.884,
+     "model_error": 0.812,
+     "model_name": "ARIMA-RF (U, θ, t, TI) - lowest hourly MAE",
+     "model_uses_nwp": false,
+     "skill_pct": 8.1,
+     "source": "Table 1, Hourly MAE",
+     "quote": "Table 1 rows (10 min RMSE MAE | Hourly RMSE MAE | 3 h RMSE MAE): 'Persistence 0.737 0.531 1.165 0.884 1.676 1.315'; 'All features except T 0.712 0.518 1.071 0.813 1.379 1.083'; 'U, θ, t, TI 0.730 0.531 1.072 0.812 1.533 1.191'"
+    },
+    {
+     "lead_time": "3 h",
+     "lead_time_minutes": 180,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.315,
+     "model_error": 1.083,
+     "model_name": "ARIMA-RF, all features except T",
+     "model_uses_nwp": false,
+     "skill_pct": 17.6,
+     "source": "Table 1, 3 h MAE",
+     "quote": "Table 1 rows (10 min RMSE MAE | Hourly RMSE MAE | 3 h RMSE MAE): 'Persistence 0.737 0.531 1.165 0.884 1.676 1.315'; 'All features except T 0.712 0.518 1.071 0.813 1.379 1.083'; 'U, θ, t, TI 0.730 0.531 1.072 0.812 1.533 1.191'"
+    }
+   ],
+   "caveats": [
+    "Single-step forecasts whose averaging window equals the horizon: 'a 3 h forecast predicts 3 h averaged wind speed'",
+    "Stratified 10-fold cross-validation over a 3-month campaign rather than a separate later test period",
+    "Inputs are on-site tower measurements only (no NWP)"
+   ]
+  },
+  {
+   "key": "ziel2016forecasting",
+   "citation": {
+    "authors": [
+     "Ziel, Florian",
+     "Croonenbroeck, Carsten",
+     "Ambach, Daniel"
+    ],
+    "title": "Forecasting wind power – Modeling periodic and non-linear effects under conditional heteroscedasticity",
+    "journal": "Applied Energy",
+    "year": 2016,
+    "volume": "177",
+    "number": null,
+    "pages": "285--297",
+    "article_number": null,
+    "doi": "10.1016/j.apenergy.2016.05.111",
+    "crossref_verified": true
+   },
+   "full_text_checked": "arXiv:1606.00546v1 (posted 2 Jun 2016 with journal reference Applied Energy 177 (2016) 285-297); publisher version not accessed",
+   "full_text_url": "https://arxiv.org/pdf/1606.00546",
+   "target": "wind power (turbine level)",
+   "site": "wind park of 8 turbines (1500 kW each) in a plain rural region of Germany (location confidential)",
+   "onshore_offshore": "onshore",
+   "data_resolution": "10 min",
+   "test_period": "Nov 2011 to Nov 2012, N = 1000 randomly chosen forecast origins, one-year rolling training window",
+   "method_family": [
+    "statistical (multivariate periodic time-series model with lasso)"
+   ],
+   "results": [
+    {
+     "lead_time": "10 min (1 step)",
+     "lead_time_minutes": 10,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 47.12,
+     "model_error": 43.1,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 8.5,
+     "source": "Table 4, column 1 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'"
+    },
+    {
+     "lead_time": "1 h (6 steps)",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 92.04,
+     "model_error": 88.59,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 3.7,
+     "source": "Table 4, column 6 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'"
+    },
+    {
+     "lead_time": "4 h (24 steps)",
+     "lead_time_minutes": 240,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 141.58,
+     "model_error": 133.87,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 5.4,
+     "source": "Table 4, column 24 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'"
+    },
+    {
+     "lead_time": "8 h (48 steps)",
+     "lead_time_minutes": 480,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 173.09,
+     "model_error": 157.58,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 9.0,
+     "source": "Table 4, column 48 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'"
+    },
+    {
+     "lead_time": "12 h (72 steps)",
+     "lead_time_minutes": 720,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 186.3,
+     "model_error": 167.2,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 10.3,
+     "source": "Table 4, column 72 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'"
+    },
+    {
+     "lead_time": "24 h (144 steps)",
+     "lead_time_minutes": 1440,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 216.38,
+     "model_error": 190.42,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 12.0,
+     "source": "Table 4, column 144 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'",
+     "note": "Lowest MAE at 144 steps is GWPPT 188.77 kW (skill 12.8 %); lasso is within the 2-sigma range"
+    },
+    {
+     "lead_time": "48 h (288 steps)",
+     "lead_time_minutes": 2880,
+     "metric": "MAE",
+     "units": "kW (turbine rated 1500 kW; mean over 8 turbines)",
+     "persistence_error": 242.99,
+     "model_error": 199.49,
+     "model_name": "periodic TVARMA-power-TGARCH estimated by iteratively re-weighted lasso ('lasso')",
+     "model_uses_nwp": false,
+     "skill_pct": 17.9,
+     "source": "Table 4, column 288 steps, rows 'persistent' and 'lasso'",
+     "quote": "Table 4 (MAE, columns 1 6 24 48 72 144 288 steps): 'persistent 47.12(0.61) 92.04(1.16) 141.58(1.59) 173.09(1.97) 186.30(2.19) 216.38(2.42) 242.99(2.59)'; 'lasso 43.10(0.52) 88.59(1.08) 133.87(1.48) 157.58(1.79) 167.20(1.96) 190.42(2.19) 199.49(2.12)'; 'GWPPT 59.72(0.75) 95.64(1.15) 139.26(1.52) 160.66(1.76) 169.49(1.92) 188.77(2.12) 201.04(2.21)'"
+    }
+   ],
+   "caveats": [
+    "Wind power, not speed; MAE in kW per turbine",
+    "Statistical model using only past wind speed and power (no NWP)",
+    "Only 1000 forecast origins; standard deviations given in Table 4",
+    "Checked in the arXiv version, not in the typeset Elsevier PDF"
+   ]
+  },
+  {
+   "key": "zhu2014spacetime",
+   "citation": {
+    "authors": [
+     "Zhu, Xinxin",
+     "Genton, Marc G.",
+     "Gu, Yingzhong",
+     "Xie, Le"
+    ],
+    "title": "Space-time wind speed forecasting for improved power system dispatch",
+    "journal": "TEST",
+    "year": 2014,
+    "volume": "23",
+    "number": "1",
+    "pages": "1--25",
+    "article_number": null,
+    "doi": "10.1007/s11749-014-0351-0",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Published version (Springer PDF hosted on the second author's site)",
+   "full_text_url": "https://marcgenton.github.io/2014.ZGGX.TEST.pdf",
+   "target": "wind speed",
+   "site": "Vansycle, Kennewick and Goodnoe Hills met towers, U.S. Pacific Northwest (Columbia River Gorge)",
+   "onshore_offshore": "onshore",
+   "data_resolution": "hourly averages",
+   "test_period": "May to November 2003",
+   "method_family": [
+    "statistical",
+    "spatio-temporal regime-switching (RRSTD)"
+   ],
+   "results": [
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.24,
+     "model_error": 1.14,
+     "model_name": "two-regime RRSTD",
+     "model_uses_nwp": false,
+     "skill_pct": 8.1,
+     "source": "Table 1, Vansycle, Overall column",
+     "quote": "Table 1 (MAE, Overall column): 'Vansycle PSS ... 1.24 / AR ... 1.22 / RRSTD ... 1.14'; 'Kennewick PSS ... 1.36 / AR ... 1.35 / RRSTD ... 1.33'; 'Goodnoe Hills PSS ... 1.20 / AR ... 1.16 / RRSTD ... 1.13'; text: 'Overall, the RRSTD model outperforms PSS, reducing the MAE value by 8.1 %'"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.36,
+     "model_error": 1.33,
+     "model_name": "two-regime RRSTD",
+     "model_uses_nwp": false,
+     "skill_pct": 2.2,
+     "source": "Table 1, Kennewick, Overall column",
+     "quote": "Table 1 (MAE, Overall column): 'Vansycle PSS ... 1.24 / AR ... 1.22 / RRSTD ... 1.14'; 'Kennewick PSS ... 1.36 / AR ... 1.35 / RRSTD ... 1.33'; 'Goodnoe Hills PSS ... 1.20 / AR ... 1.16 / RRSTD ... 1.13'; text: 'Overall, the RRSTD model outperforms PSS, reducing the MAE value by 8.1 %'"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.2,
+     "model_error": 1.13,
+     "model_name": "two-regime RRSTD",
+     "model_uses_nwp": false,
+     "skill_pct": 5.8,
+     "source": "Table 1, Goodnoe Hills, Overall column",
+     "quote": "Table 1 (MAE, Overall column): 'Vansycle PSS ... 1.24 / AR ... 1.22 / RRSTD ... 1.14'; 'Kennewick PSS ... 1.36 / AR ... 1.35 / RRSTD ... 1.33'; 'Goodnoe Hills PSS ... 1.20 / AR ... 1.16 / RRSTD ... 1.13'; text: 'Overall, the RRSTD model outperforms PSS, reducing the MAE value by 8.1 %'"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.24,
+     "model_error": 1.22,
+     "model_name": "on-site AR (single-site benchmark)",
+     "model_uses_nwp": false,
+     "skill_pct": 1.6,
+     "source": "Table 1, Vansycle, Overall column",
+     "quote": "Table 1 (MAE, Overall column): 'Vansycle PSS ... 1.24 / AR ... 1.22 / RRSTD ... 1.14'; 'Kennewick PSS ... 1.36 / AR ... 1.35 / RRSTD ... 1.33'; 'Goodnoe Hills PSS ... 1.20 / AR ... 1.16 / RRSTD ... 1.13'; text: 'Overall, the RRSTD model outperforms PSS, reducing the MAE value by 8.1 %'",
+     "note": "On-site univariate AR, comparable with a wind-speed-history-only model"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.36,
+     "model_error": 1.35,
+     "model_name": "on-site AR (single-site benchmark)",
+     "model_uses_nwp": false,
+     "skill_pct": 0.7,
+     "source": "Table 1, Kennewick, Overall column",
+     "quote": "Table 1 (MAE, Overall column): 'Vansycle PSS ... 1.24 / AR ... 1.22 / RRSTD ... 1.14'; 'Kennewick PSS ... 1.36 / AR ... 1.35 / RRSTD ... 1.33'; 'Goodnoe Hills PSS ... 1.20 / AR ... 1.16 / RRSTD ... 1.13'; text: 'Overall, the RRSTD model outperforms PSS, reducing the MAE value by 8.1 %'"
+    },
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.2,
+     "model_error": 1.16,
+     "model_name": "on-site AR (single-site benchmark)",
+     "model_uses_nwp": false,
+     "skill_pct": 3.3,
+     "source": "Table 1, Goodnoe Hills, Overall column",
+     "quote": "Table 1 (MAE, Overall column): 'Vansycle PSS ... 1.24 / AR ... 1.22 / RRSTD ... 1.14'; 'Kennewick PSS ... 1.36 / AR ... 1.35 / RRSTD ... 1.33'; 'Goodnoe Hills PSS ... 1.20 / AR ... 1.16 / RRSTD ... 1.13'; text: 'Overall, the RRSTD model outperforms PSS, reducing the MAE value by 8.1 %'"
+    }
+   ],
+   "caveats": [
+    "Same Pacific Northwest data set as gneiting2006calibrated and hering2010powering (not independent evidence)",
+    "Model for August applied to May-July test months due to data limitations"
+   ]
+  },
+  {
+   "key": "azizezzat2019spatiotemporal",
+   "citation": {
+    "authors": [
+     "Aziz Ezzat, Ahmed",
+     "Jun, Mikyoung",
+     "Ding, Yu"
+    ],
+    "title": "Spatio-temporal short-term wind forecast: A calibrated regime-switching method",
+    "journal": "The Annals of Applied Statistics",
+    "year": 2019,
+    "volume": "13",
+    "number": "3",
+    "pages": "1484--1510",
+    "article_number": null,
+    "doi": "10.1214/19-AOAS1243",
+    "crossref_verified": true,
+    "crossref_note": "Crossref records the first author as family name 'Aziz Ezzat', given name 'Ahmed'"
+   },
+   "full_text_checked": "Author manuscript in PubMed Central (PMC7422960) - Project Euclid version not accessed",
+   "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7422960/",
+   "target": "wind speed (hub height 80 m); wind power also reported",
+   "site": "onshore wind farm in the United States, flat terrain, 200 turbines plus 3 met masts (location masked)",
+   "onshore_offshore": "onshore",
+   "data_resolution": "hourly",
+   "test_period": "11 months after a 1-month initialisation (from Sept 2010); 3,213,600 forecasts",
+   "method_family": [
+    "statistical",
+    "spatio-temporal regime-switching",
+    "probabilistic (CRPS also reported)"
+   ],
+   "results": [
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "MAE",
+     "units": "m/s (units not printed in table; wind speed in m/s per text)",
+     "persistence_error": 1.11,
+     "model_error": 1.12,
+     "model_name": "calibrated regime-switching (CRS)",
+     "model_uses_nwp": false,
+     "skill_pct": -0.9,
+     "source": "Table 1, MAE for wind speed, column h = 1, rows PER and CRS",
+     "quote": "Table 1 (MAE wind speed, h = 1..12): 'PER 1.11 1.46 1.73 1.97 2.16 2.31 2.44 2.57 2.74 2.84 2.92 2.96'; 'CRS 1.12 1.45 1.71 1.89 2.06 2.15 2.25 2.29 2.37 2.44 2.52 2.56'; text: 'For the very short-term horizon, h = 1, PER offers the best performance, with CRS slightly behind'",
+     "note": "Persistence is the best method at h = 1"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "MAE",
+     "units": "m/s (units not printed in table; wind speed in m/s per text)",
+     "persistence_error": 1.46,
+     "model_error": 1.45,
+     "model_name": "calibrated regime-switching (CRS)",
+     "model_uses_nwp": false,
+     "skill_pct": 0.7,
+     "source": "Table 1, MAE for wind speed, column h = 2, rows PER and CRS",
+     "quote": "Table 1 (MAE wind speed, h = 1..12): 'PER 1.11 1.46 1.73 1.97 2.16 2.31 2.44 2.57 2.74 2.84 2.92 2.96'; 'CRS 1.12 1.45 1.71 1.89 2.06 2.15 2.25 2.29 2.37 2.44 2.52 2.56'; text: 'For the very short-term horizon, h = 1, PER offers the best performance, with CRS slightly behind'"
+    },
+    {
+     "lead_time": "3 h",
+     "lead_time_minutes": 180,
+     "metric": "MAE",
+     "units": "m/s (units not printed in table; wind speed in m/s per text)",
+     "persistence_error": 1.73,
+     "model_error": 1.71,
+     "model_name": "calibrated regime-switching (CRS)",
+     "model_uses_nwp": false,
+     "skill_pct": 1.2,
+     "source": "Table 1, MAE for wind speed, column h = 3, rows PER and CRS",
+     "quote": "Table 1 (MAE wind speed, h = 1..12): 'PER 1.11 1.46 1.73 1.97 2.16 2.31 2.44 2.57 2.74 2.84 2.92 2.96'; 'CRS 1.12 1.45 1.71 1.89 2.06 2.15 2.25 2.29 2.37 2.44 2.52 2.56'; text: 'For the very short-term horizon, h = 1, PER offers the best performance, with CRS slightly behind'"
+    },
+    {
+     "lead_time": "6 h",
+     "lead_time_minutes": 360,
+     "metric": "MAE",
+     "units": "m/s (units not printed in table; wind speed in m/s per text)",
+     "persistence_error": 2.31,
+     "model_error": 2.15,
+     "model_name": "calibrated regime-switching (CRS)",
+     "model_uses_nwp": false,
+     "skill_pct": 6.9,
+     "source": "Table 1, MAE for wind speed, column h = 6, rows PER and CRS",
+     "quote": "Table 1 (MAE wind speed, h = 1..12): 'PER 1.11 1.46 1.73 1.97 2.16 2.31 2.44 2.57 2.74 2.84 2.92 2.96'; 'CRS 1.12 1.45 1.71 1.89 2.06 2.15 2.25 2.29 2.37 2.44 2.52 2.56'; text: 'For the very short-term horizon, h = 1, PER offers the best performance, with CRS slightly behind'"
+    },
+    {
+     "lead_time": "12 h",
+     "lead_time_minutes": 720,
+     "metric": "MAE",
+     "units": "m/s (units not printed in table; wind speed in m/s per text)",
+     "persistence_error": 2.96,
+     "model_error": 2.56,
+     "model_name": "calibrated regime-switching (CRS)",
+     "model_uses_nwp": false,
+     "skill_pct": 13.5,
+     "source": "Table 1, MAE for wind speed, column h = 12, rows PER and CRS",
+     "quote": "Table 1 (MAE wind speed, h = 1..12): 'PER 1.11 1.46 1.73 1.97 2.16 2.31 2.44 2.57 2.74 2.84 2.92 2.96'; 'CRS 1.12 1.45 1.71 1.89 2.06 2.15 2.25 2.29 2.37 2.44 2.52 2.56'; text: 'For the very short-term horizon, h = 1, PER offers the best performance, with CRS slightly behind'"
+    }
+   ],
+   "caveats": [
+    "Turbine-level nacelle/hub wind speed",
+    "Wind-power MAE (normalised power) also in Table 1, not extracted here"
+   ]
+  },
+  {
+   "key": "browell2018improved",
+   "citation": {
+    "authors": [
+     "Browell, J.",
+     "Drew, D. R.",
+     "Philippopoulos, K."
+    ],
+    "title": "Improved very short-term spatio-temporal wind forecasting using atmospheric regimes",
+    "journal": "Wind Energy",
+    "year": 2018,
+    "volume": "21",
+    "number": "11",
+    "pages": "968--979",
+    "article_number": null,
+    "doi": "10.1002/we.2207",
+    "crossref_verified": true,
+    "crossref_note": "Crossref gives author given names as initials"
+   },
+   "full_text_checked": "Published version (Wiley PDF via Strathprints)",
+   "full_text_url": "https://strathprints.strath.ac.uk/63855/",
+   "target": "wind speed (10 m)",
+   "site": "23 UK Met Office weather stations (MIDAS)",
+   "onshore_offshore": "onshore",
+   "data_resolution": "hourly means",
+   "test_period": "2006-2007 out-of-sample (2002-2005 training); >2.41 million forecasts",
+   "method_family": [
+    "statistical",
+    "spatio-temporal regime-switching (conditional VAR)"
+   ],
+   "results": [
+    {
+     "lead_time": "1 h",
+     "lead_time_minutes": 60,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.01,
+     "model_error": 0.93,
+     "model_name": "conditional VAR on 3 atmospheric modes (CVAR_d)",
+     "model_uses_nwp": "reanalysis-derived regimes (MERRA-2), no NWP forecasts",
+     "skill_pct": 7.9,
+     "source": "Table 1, rows Persistence and CVAR_d, column 1-Hour Ahead",
+     "quote": "Table 1 (RMSE m/s, 1-, 3-, 6-hour ahead): 'Persistence 1.01 1.72 2.35'; 'CVAR with 3 Modes CVAR_d 0.93 1.44 1.82'",
+     "note": "Tenfold cross-validation on the training data set; test-set text: '7.8% relative to persistence' at 1 h"
+    },
+    {
+     "lead_time": "3 h",
+     "lead_time_minutes": 180,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.72,
+     "model_error": 1.44,
+     "model_name": "CVAR_d",
+     "model_uses_nwp": "reanalysis-derived regimes (MERRA-2), no NWP forecasts",
+     "skill_pct": 16.3,
+     "source": "Table 1, rows Persistence and CVAR_d, column 3-Hour Ahead",
+     "quote": "Table 1 (RMSE m/s, 1-, 3-, 6-hour ahead): 'Persistence 1.01 1.72 2.35'; 'CVAR with 3 Modes CVAR_d 0.93 1.44 1.82'",
+     "note": "Tenfold cross-validation on the training data set"
+    },
+    {
+     "lead_time": "6 h",
+     "lead_time_minutes": 360,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.35,
+     "model_error": 1.82,
+     "model_name": "CVAR_d",
+     "model_uses_nwp": "reanalysis-derived regimes (MERRA-2), no NWP forecasts",
+     "skill_pct": 22.6,
+     "source": "Table 1, rows Persistence and CVAR_d, column 6-Hour Ahead",
+     "quote": "Table 1 (RMSE m/s, 1-, 3-, 6-hour ahead): 'Persistence 1.01 1.72 2.35'; 'CVAR with 3 Modes CVAR_d 0.93 1.44 1.82'",
+     "note": "Tenfold cross-validation on the training data set; test-set text: '23.9% relative to persistence' at 6 h"
+    }
+   ],
+   "test_set_reported_skill": [
+    {
+     "lead_time": "1 h",
+     "skill_pct_reported": 7.8,
+     "quote": "For the 1-hour ahead forecast, the RMSE of the predicted wind speed averaged across the 23 sites is improved by 1.6% relative to VAR with diurnal dummies (VAR_d) and 7.8% relative to persistence"
+    },
+    {
+     "lead_time": "6 h",
+     "skill_pct_reported": 23.9,
+     "quote": "for the 6-hour ahead forecast, CVAR_d improves the RMSE by 3.1% relative to VAR_d, and 23.9% relative to persistence."
+    }
+   ],
+   "caveats": [
+    "Tabulated errors are from tenfold cross-validation on 2002-2005 training data; test-set (2006-2007) gains are given only as percentages",
+    "Regime classification uses MERRA-2 reanalysis fields, which would need an analysis/forecast in real time"
+   ]
+  },
+  {
+   "key": "gneiting2006calibrated",
+   "citation": {
+    "authors": [
+     "Gneiting, Tilmann",
+     "Larson, Kristin",
+     "Westrick, Kenneth",
+     "Genton, Marc G.",
+     "Aldrich, Eric"
+    ],
+    "title": "Calibrated Probabilistic Forecasting at the Stateline Wind Energy Center: The Regime-Switching Space–Time Method",
+    "journal": "Journal of the American Statistical Association",
+    "year": 2006,
+    "volume": "101",
+    "number": "475",
+    "pages": "968--979",
+    "article_number": null,
+    "doi": "10.1198/016214506000000456",
+    "crossref_verified": true,
+    "crossref_note": "Crossref splits the title into title and subtitle ('The Regime-Switching Space–Time Method')"
+   },
+   "full_text_checked": "Published version (JASA PDF hosted on co-author's site)",
+   "full_text_url": "https://marcgenton.github.io/2006.GLWGA.JASA.pdf",
+   "target": "wind speed",
+   "site": "Vansycle met tower next to the Stateline wind energy center (Oregon-Washington border), off-site towers Kennewick and Goodnoe Hills",
+   "onshore_offshore": "onshore",
+   "data_resolution": "hourly averages (from 10-min data)",
+   "test_period": "May to November 2003 (monthly scores)",
+   "method_family": [
+    "statistical",
+    "spatio-temporal regime-switching",
+    "probabilistic (truncated normal, CRPS)"
+   ],
+   "results": [
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.14,
+     "model_error": 1.73,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 19.2,
+     "source": "Table 3, rows Persistence and RST-D, column May 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month May 2003"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.97,
+     "model_error": 1.56,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 20.8,
+     "source": "Table 3, rows Persistence and RST-D, column Jun 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Jun 2003"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.37,
+     "model_error": 1.69,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 28.7,
+     "source": "Table 3, rows Persistence and RST-D, column Jul 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Jul 2003"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.27,
+     "model_error": 1.78,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 21.6,
+     "source": "Table 3, rows Persistence and RST-D, column Aug 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Aug 2003"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.17,
+     "model_error": 1.77,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 18.4,
+     "source": "Table 3, rows Persistence and RST-D, column Sep 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Sep 2003"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.38,
+     "model_error": 2.07,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 13.0,
+     "source": "Table 3, rows Persistence and RST-D, column Oct 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Oct 2003"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.11,
+     "model_error": 1.87,
+     "model_name": "regime-switching space-time RST-D (off-site predictors)",
+     "model_uses_nwp": false,
+     "skill_pct": 11.4,
+     "source": "Table 3, rows Persistence and RST-D, column Nov 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Nov 2003; RST-N ties at 1.87"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.14,
+     "model_error": 2.01,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 6.1,
+     "source": "Table 3, rows Persistence and AR-D, column May 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month May 2003; on-site wind speed history only"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 1.97,
+     "model_error": 1.85,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 6.1,
+     "source": "Table 3, rows Persistence and AR-D, column Jun 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Jun 2003; on-site wind speed history only"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.37,
+     "model_error": 2.0,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 15.6,
+     "source": "Table 3, rows Persistence and AR-D, column Jul 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Jul 2003; on-site wind speed history only"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.27,
+     "model_error": 2.03,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 10.6,
+     "source": "Table 3, rows Persistence and AR-D, column Aug 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Aug 2003; on-site wind speed history only"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.17,
+     "model_error": 2.03,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 6.5,
+     "source": "Table 3, rows Persistence and AR-D, column Sep 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Sep 2003; on-site wind speed history only"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.38,
+     "model_error": 2.3,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 3.4,
+     "source": "Table 3, rows Persistence and AR-D, column Oct 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Oct 2003; on-site wind speed history only"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.11,
+     "model_error": 2.08,
+     "model_name": "on-site AR with diurnal component (AR-D)",
+     "model_uses_nwp": false,
+     "skill_pct": 1.4,
+     "source": "Table 3, rows Persistence and AR-D, column Nov 2003",
+     "quote": "Table 3 (RMSE m/s, May Jun Jul Aug Sep Oct Nov): 'Persistence 2.14 1.97 2.37 2.27 2.17 2.38 2.11'; 'AR–D 2.01 1.85 2.00 2.03 2.03 2.30 2.08'; 'RST–N 1.76 1.58 1.78 1.83 1.81 2.08 1.87'; 'RST–D 1.73 1.56 1.69 1.78 1.77 2.07 1.87'",
+     "note": "Month Nov 2003; on-site wind speed history only"
+    }
+   ],
+   "summary_quote": "In May–October 2003, the RST–D forecast outperformed all others and had RMSE 19.2%, 21.0%, 28.8%, 21.7%, 18.8%, and 13.2% less than the persistence forecast.",
+   "caveats": [
+    "Monthly scores only (no overall value in Table 3)",
+    "Same data set as hering2010powering and zhu2014spacetime",
+    "Univariate on-site AR gains: 'reduced the persistence RMSE by up to 16.0%'"
+   ]
+  },
+  {
+   "key": "hering2010powering",
+   "citation": {
+    "authors": [
+     "Hering, Amanda S.",
+     "Genton, Marc G."
+    ],
+    "title": "Powering Up With Space-Time Wind Forecasting",
+    "journal": "Journal of the American Statistical Association",
+    "year": 2010,
+    "volume": "105",
+    "number": "489",
+    "pages": "92--104",
+    "article_number": null,
+    "doi": "10.1198/jasa.2009.ap08117",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Published version (JASA PDF hosted on co-author's site)",
+   "full_text_url": "https://marcgenton.github.io/2010.HG.JASA.pdf",
+   "target": "wind speed",
+   "site": "Vansycle met tower (U.S. Pacific Northwest), off-site towers Kennewick and Goodnoe Hills",
+   "onshore_offshore": "onshore",
+   "data_resolution": "hourly averages",
+   "test_period": "May to November 2003 (5,136 two-hour-ahead forecasts); 2002 data used for model building",
+   "method_family": [
+    "statistical",
+    "spatio-temporal (trigonometric direction diurnal TDD model)",
+    "probabilistic (CRPS)"
+   ],
+   "results": [
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "RMSE",
+     "units": "m/s",
+     "persistence_error": 2.21,
+     "model_error": 1.78,
+     "model_name": "TDD (trigonometric direction diurnal) space-time model",
+     "model_uses_nwp": false,
+     "skill_pct": 19.5,
+     "source": "Table 2, RMSE, Overall column",
+     "quote": "Table 2, 'Overall' column: RMSE 'Persistence ... 2.21', 'RSTD ... 1.79', 'TDD ... 1.78', 'BST ... 1.82'; MAE 'Persistence ... 1.61', 'RSTD ... 1.34', 'TDD ... 1.34'"
+    },
+    {
+     "lead_time": "2 h",
+     "lead_time_minutes": 120,
+     "metric": "MAE",
+     "units": "m/s",
+     "persistence_error": 1.61,
+     "model_error": 1.34,
+     "model_name": "TDD (RSTD ties)",
+     "model_uses_nwp": false,
+     "skill_pct": 16.8,
+     "source": "Table 2, MAE, Overall column",
+     "quote": "Table 2, 'Overall' column: RMSE 'Persistence ... 2.21', 'RSTD ... 1.79', 'TDD ... 1.78', 'BST ... 1.82'; MAE 'Persistence ... 1.61', 'RSTD ... 1.34', 'TDD ... 1.34'"
+    }
+   ],
+   "caveats": [
+    "Same Vansycle 2003 data and persistence as gneiting2006calibrated",
+    "The text says 'Table 2 lists the results on the training data', while Section 4.1 is titled 'Comparing Model Performance on Testing Data' and the 2003 data are described as 'used for testing'"
+   ]
+  },
+  {
+   "key": "chen2014wind",
+   "citation": {
+    "authors": [
+     "Chen, Niya",
+     "Qian, Zheng",
+     "Nabney, Ian T.",
+     "Meng, Xiaofeng"
+    ],
+    "title": "Wind Power Forecasts Using Gaussian Processes and Numerical Weather Prediction",
+    "journal": "IEEE Transactions on Power Systems",
+    "year": 2014,
+    "volume": "29",
+    "number": "2",
+    "pages": "656--665",
+    "article_number": null,
+    "doi": "10.1109/TPWRS.2013.2282366",
+    "crossref_verified": true
+   },
+   "full_text_checked": "Accepted author manuscript (Aston Publications Explorer) - IEEE version not accessed",
+   "full_text_url": "https://publications.aston.ac.uk/id/eprint/25571/1/Wind_power_forecasts_using_Gaussian_processes_and_numerical_weather_prediction.pdf",
+   "target": "wind power (wind-farm level)",
+   "site": "Farm-G (Gansu province, western China; G1 = 58 x 850 kW, G2 = 33 x 1500 kW) and Farm-J (Jiangsu province, coastal southern China, 67 x 1500 kW)",
+   "onshore_offshore": "onshore (Farm-J coastal)",
+   "data_resolution": "hourly WRF NWP and SCADA data",
+   "test_period": "April 2011 to April 2013 (training April 2010 to April 2011)",
+   "method_family": [
+    "NWP-based post-processing",
+    "ML (Gaussian process)"
+   ],
+   "results": [
+    {
+     "lead_time": "1-24 h (pooled)",
+     "lead_time_minutes": null,
+     "metric": "NRMSE",
+     "units": "% of installed capacity",
+     "persistence_error": 21.89,
+     "model_error": 17.72,
+     "model_name": "GP-CSpeed (GP-corrected WRF wind speed + censored GP power curve)",
+     "model_uses_nwp": true,
+     "skill_pct": 19.0,
+     "source": "Table V, rows Persistence and GP-CSpeed, NRMSE column",
+     "quote": "Table V (Farm-G1, nominal 49.3 MW): 'Persistence 10.79 21.89% 7.49 15.19%'; 'GP-CSpeed 8.74 17.72% 6.32 12.82% 15.64%' (RMSE, NRMSE, MAE, NMAPE, Improvement)",
+     "note": "Farm-G1"
+    },
+    {
+     "lead_time": "1-24 h (pooled)",
+     "lead_time_minutes": null,
+     "metric": "NMAPE (MAE / capacity)",
+     "units": "% of installed capacity",
+     "persistence_error": 15.19,
+     "model_error": 12.82,
+     "model_name": "GP-CSpeed",
+     "model_uses_nwp": true,
+     "skill_pct": 15.6,
+     "source": "Table V, rows Persistence and GP-CSpeed, NMAPE column",
+     "quote": "Table V (Farm-G1, nominal 49.3 MW): 'Persistence 10.79 21.89% 7.49 15.19%'; 'GP-CSpeed 8.74 17.72% 6.32 12.82% 15.64%' (RMSE, NRMSE, MAE, NMAPE, Improvement)",
+     "note": "Farm-G1"
+    },
+    {
+     "lead_time": "1-24 h (pooled)",
+     "lead_time_minutes": null,
+     "metric": "NRMSE",
+     "units": "% of installed capacity",
+     "persistence_error": 21.6,
+     "model_error": 17.28,
+     "model_name": "GP-CSpeed (GP-corrected WRF wind speed + censored GP power curve)",
+     "model_uses_nwp": true,
+     "skill_pct": 20.0,
+     "source": "Table VI, rows Persistence and GP-CSpeed, NRMSE column",
+     "quote": "Table VI (Farm-G2, nominal 49.5 MW): 'Persistence 10.69 21.60% 7.69 15.52%'; 'GP-CSpeed 8.55 17.28% 6.12 12.36% 20.37%'",
+     "note": "Farm-G2"
+    },
+    {
+     "lead_time": "1-24 h (pooled)",
+     "lead_time_minutes": null,
+     "metric": "NMAPE (MAE / capacity)",
+     "units": "% of installed capacity",
+     "persistence_error": 15.52,
+     "model_error": 12.36,
+     "model_name": "GP-CSpeed",
+     "model_uses_nwp": true,
+     "skill_pct": 20.4,
+     "source": "Table VI, rows Persistence and GP-CSpeed, NMAPE column",
+     "quote": "Table VI (Farm-G2, nominal 49.5 MW): 'Persistence 10.69 21.60% 7.69 15.52%'; 'GP-CSpeed 8.55 17.28% 6.12 12.36% 20.37%'",
+     "note": "Farm-G2"
+    },
+    {
+     "lead_time": "1-24 h (pooled)",
+     "lead_time_minutes": null,
+     "metric": "NRMSE",
+     "units": "% of installed capacity",
+     "persistence_error": 26.87,
+     "model_error": 15.34,
+     "model_name": "GP-CSpeed (GP-corrected WRF wind speed + censored GP power curve)",
+     "model_uses_nwp": true,
+     "skill_pct": 42.9,
+     "source": "Table VII, rows Persistence and GP-CSpeed, NRMSE column",
+     "quote": "Table VII (Farm-J, nominal 100.5 MW): 'Persistence 27.01 26.87% 18.53 18.43%'; 'GP-CSpeed 15.42 15.34% 10.34 10.29% 44.21%'",
+     "note": "Farm-J"
+    },
+    {
+     "lead_time": "1-24 h (pooled)",
+     "lead_time_minutes": null,
+     "metric": "NMAPE (MAE / capacity)",
+     "units": "% of installed capacity",
+     "persistence_error": 18.43,
+     "model_error": 10.29,
+     "model_name": "GP-CSpeed",
+     "model_uses_nwp": true,
+     "skill_pct": 44.2,
+     "source": "Table VII, rows Persistence and GP-CSpeed, NMAPE column",
+     "quote": "Table VII (Farm-J, nominal 100.5 MW): 'Persistence 27.01 26.87% 18.53 18.43%'; 'GP-CSpeed 15.42 15.34% 10.34 10.29% 44.21%'",
+     "note": "Farm-J"
+    }
+   ],
+   "caveats": [
+    "Errors pooled over all 1-24 h horizons (no per-horizon table); persistence holds the current value for all 24 h",
+    "Wind power, not speed; normalised errors used because Tables VI-VII label RMSE/MAE columns as kW although the values match MW",
+    "Historical measurements used as extra inputs for 1-4 h models only"
+   ]
+  }
+ ]
+}

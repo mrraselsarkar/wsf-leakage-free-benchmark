@@ -1,0 +1,37 @@
+{
+ "cited": 148,
+ "in_map": 40,
+ "other_methods": 108,
+ "eligible_in_map": 40,
+ "eligible_not_in_map": 5,
+ "borderline_not_in_map": 4,
+ "recall_pct": 88.9,
+ "recall_wilson95": [
+  76.5,
+  95.2
+ ],
+ "recall_if_borderline_eligible_pct": 81.6,
+ "recall_if_borderline_wilson95": [
+  68.6,
+  90.0
+ ],
+ "pre2010_would_be_eligible": [
+  "lei2009review",
+  "wu2007literature"
+ ],
+ "missed_keys": [
+  "azizezzat2019spatiotemporal",
+  "browell2018improved",
+  "hering2010powering",
+  "qian2019decomposition",
+  "valldecabres2018very"
+ ],
+ "borderline_keys": [
+  "olson2019wfip2",
+  "pinson2013wind",
+  "schulz2022gusts",
+  "shaw2019wfip2"
+ ],
+ "cited_found_by_doi_among_identified": 40,
+ "cited_with_title_match_in_identified_but_not_map": 0
+}

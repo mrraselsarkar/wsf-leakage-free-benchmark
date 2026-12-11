@@ -1,0 +1,1000 @@
+{
+ "coder": "second (blind)",
+ "date": "2026-11-25",
+ "papers": [
+  {
+   "key": "elkenawy2023feature",
+   "doi": "10.1371/journal.pone.0278491",
+   "version_coded": "Publisher version (PLOS ONE HTML, journals.plos.org). PLOS renders tables as images, so table values were read from the PMC copy of the same published article (PMC9904490).",
+   "horizon_explicit": "no",
+   "horizon_text": "Borderline. Lead time of the reported errors is not stated. The paper describes the GEF2012 task as hourly forecasts up to 48 h ahead, but reports a single RMSE (0.0035) with no lead time, input window or forecast set-up attached. Data resolution: hourly.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "yes: one-way ANOVA + Wilcoxon (called rank-sum in the text; Table 10 is a signed-rank test of each optimizer's values against a theoretical median of 0) | compared: RMSE values from 20 runs of the ensemble tuned by each of 7 optimizers (ADGWDTO, DTO, GWO, WOA, PSO, FA, GA), i.e. optimizer runs, not paired forecast errors of different models; Appendix also has ANOVA/t-test on benchmark functions F1-F7",
+   "decomposition": "none",
+   "code_or_data_available": "data",
+   "notes": "Data are min-max scaled to [0,1] and the reported RMSE is 0.0035, which suggests the normalized scale, but the paper never states the scale of the errors. No code link.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "The tests are based on a dataset for wind power forecasting to anticipate the future hourly power generation at seven wind farms for up to 48 hours.",
+      "section": "4.1 Dataset"
+     },
+     {
+      "quote": "As a case study to demonstrate the efficacy of the proposed algorithm, the Kaggle dataset for wind power forecasting is used to estimate the hourly wind speed for the following 48 hours.",
+      "section": "5 Conclusion"
+     },
+     {
+      "quote": "the proposed weighted optimized ensemble model (Ensemble using ADGWDTO) achieved a root mean square error of 0.0035 compared to state-of-the-art algorithms.",
+      "section": "Abstract"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "Table 7 presents the evaluation results of the proposed ensemble using ADGWDTO with comparison to the base regression models and two other ensemble models, namely, average ensemble and ensemble using support vector regression (SVR).",
+      "section": "4.4 Ensemble prediction results"
+     },
+     {
+      "quote": "In order to demonstrate the efficacy of the suggested optimization algorithm, the proposed ensemble model is optimized using GA, FA, PSO, WOA, GWO, and DTO in addition to the proposed optimization technique.",
+      "section": "4.4 Ensemble prediction results"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "This article employs the min-max scaler as a fundamental data scaling approach, including scaling and bounding data features between 0 and 1.",
+      "section": "4.1.1 Dataset preprocessing"
+     },
+     {
+      "quote": "RMSE | 0.150217182 | 0.017911248 | 0.157801477 | 0.100417713 | 0.010771429 | 0.003478279",
+      "section": "Table 7 (row for RMSE; no unit given anywhere in the table)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "To prove the stability and significance of the proposed algorithm, two types of statistical tests were performed, namely the one-way analysis of variance (ANOVA) test and the Wilcoxon rank-sum test. In the ANOVA test, the mean, μ, values of null hypothesis represented by H0 includes μADGWDTO = μGA = μFA = μPSO = μWOA = μGWO = μDTO.",
+      "section": "4.5 Statistical analysis"
+     },
+     {
+      "quote": "Table 10. Wilcoxon signed rank test results of the proposed algorithm compared to state-of-the-art algorithms.",
+      "section": "Table 10 (rows include 'Number of values | 20' and 'Theoretical median | 0' for every optimizer)"
+     },
+     {
+      "quote": "Table 8. Analysis of the results achieved by the proposed ensemble model compared to state-of-the-art algorithms.",
+      "section": "Table 8 (row 'Number of values | 20' for each optimizer)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "To deal with the missing values, the previous and next non-missing values are averaged and used to set the values of the lost recordings. On the other hand, scaling and normalizing dataset values are essential to guarantee that the machine learning model considers all features similarly.",
+      "section": "4.1.1 Dataset preprocessing"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "Data Availability: The data is free available on Kaggle online at: https://www.kaggle.com/c/GEF2012-wind-forecasting.",
+      "section": "Data Availability statement (front matter)"
+     }
+    ]
+   }
+  },
+  {
+   "key": "barjasteh2024hybrid",
+   "doi": "10.1016/j.engappai.2023.107340",
+   "version_coded": "Preprint: Research Square rs-2909112 v1 (DOI 10.21203/rs.3.rs-2909112/v1, posted 11 May 2023). The published EAAI version is paywalled and was not coded, so it may differ.",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time not stated. Data are hourly (Sotavento aggregated from 10-min records, Jan 2020-Feb 2022; Kerman hourly 2009, 1200 samples). Window length |w| = 56; 80/20 train/test split.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "whole-series-before-split",
+   "code_or_data_available": "data",
+   "notes": "Decomposition is coded from the described order of steps. DWT is applied to 'the original wind speed data X', then sub-band models predict 'the test values for each sub-band'. Figure 5 shows DWT on the raw data before any split, and no training-only or rolling decomposition is described. Data: public link for Sotavento only (ref. 45); the Kerman data are cited to another paper. No code. Error tables carry no unit; inputs are z-normalized.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "Although the wind speed at the Sotaventogalicia wind farm is monitored every ten minutes, the hourly wind speed is used in this analysis.",
+      "section": "4-1) Data Set"
+     },
+     {
+      "quote": "In this instance, hourly wind speed data from 2009 was used as the short-term wind speed prediction dataset.",
+      "section": "4-1) Data Set"
+     },
+     {
+      "quote": "Using the grid search method, two parameters, window length (|w|) and batch size, were selected.",
+      "section": "4-2) Configuration"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "The performance of our proposed method, named DWT-BiLSTM-BiGRU, is evaluated against twelve algorithms, including DWT-BiGRU, DWT-BiLSTM, DWT-GRU, DWT-LSTM, DWT-BPNN, DWT-SVR, BiGRU, BiLSTM, LSTM, GRU, BPNN, and SVR.",
+      "section": "4-4) Evaluation"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "Prior to the training process, z-normalization is used for preprocessing the input data.",
+      "section": "4-2) Configuration"
+     },
+     {
+      "quote": "Table 3: The results for the Sotaventogalicia site dataset MAPE RMSE MAE",
+      "section": "4-4-1) Sotaventogalicia site dataset (table header, no unit)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "The results of Figure 9 demonstrate that DWT-BiLSTM-BiGRU significantly outperforms other approaches in reducing absolute error.",
+      "section": "4-4-2) Kerman site dataset ('significantly' used without any test)"
+     },
+     {
+      "quote": "The best values for each metric are indicated in bold in the table.",
+      "section": "4-4-1) Sotaventogalicia site dataset"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "After signal decomposition with DWT, a hybrid deep learning model including BiLSTM and BiGRU is trained on each frequency sub-band, and the test values for each sub-band are predicted.",
+      "section": "1. Introduction"
+     },
+     {
+      "quote": "The original wind speed data X undergo decomposition through low and highpass filters, resulting in three detailed sub-bands (d1, d2, and d3) and one approximate sub-band (a1) as illustrated in Figure 5.",
+      "section": "4-Proposed method"
+     },
+     {
+      "quote": "80% of the total samples are utilized for train sets, while 20% are used as test sets.",
+      "section": "4-1) Data Set"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The first is the wind speed data in the Sotaventogalicia site [45], and the second is the Kerman site dataset [46].",
+      "section": "4-1) Data Set"
+     },
+     {
+      "quote": "[dataset] [56] https://www.sotaventogalicia.com/en/technical-area/monitored-data/",
+      "section": "References (ref. 45)"
+     }
+    ]
+   }
+  },
+  {
+   "key": "zhang2025machine",
+   "doi": "10.1038/s41467-025-58456-4",
+   "version_coded": "Publisher version (Nature Communications HTML, including the separate table pages for Tables 1, 2 and 5).",
+   "horizon_explicit": "yes",
+   "horizon_text": "Lead times from 1 h to 24 h at 1-h resolution. Tables report errors per lead hour ('0 h' = first predicted hour up to '23 h'). 24-h forecasts are issued twice a day (also 4x/day, 'MFWPN-6'). Data: ERA5 hourly, 0.25° grid, 100 m u/v wind.",
+   "persistence_baseline": "no",
+   "error_units": "m/s",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "both",
+   "notes": "The baselines are ML spatiotemporal models and ECMWF-HRES NWP. There is no persistence or climatology baseline.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "All models predict wind speeds twice a day, each time for the next 24 h.",
+      "section": "Results - Comprehensive performance analysis"
+     },
+     {
+      "quote": "0 h, 1 h, and up to 23 h represent the hours from 00:00 to 23:00, with 0 h being the first hour predicted based on the input historical data.",
+      "section": "Table 1 footnote"
+     },
+     {
+      "quote": "The spatial resolution of the selected data is 0.25° × 0.25° and the temporal resolution is 1 h.",
+      "section": "Methods - Data"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "The comparison methods include CNN, ConvLSTM, E3DLSTM, PhyDNet, SimVP, TAU, STDGN, WPN and ECMWF-HRES.",
+      "section": "Results - Implementation details (citation superscripts omitted)"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "In the prediction with a 1-hour lead time, the RMSE is 1.22 m s−1 for ECMWF and 0.42 m s−1 for MFWPN, which is a 66% difference.",
+      "section": "Results - Comprehensive performance analysis"
+     },
+     {
+      "quote": "Table 1 RMSE results of different models for WSP ... 0 h [m s−1] | 1 h [m s−1] | 2 h [m s−1]",
+      "section": "Table 1 (column headers)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "Tables 1, 2, and 3 present the evaluation results of each algorithm in terms of the RMSE, MAE, and ACC, respectively.",
+      "section": "Results - Comprehensive performance analysis (comparison by point metrics only; no test found)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "To account for the varying units in different data sources, which can negatively impact model training, we first normalize all source data via the data normalization method.",
+      "section": "Methods - Data (only preprocessing step; no signal decomposition)"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The source code used to train and run the MFWPN model in this study is available on GitHub: https://github.com/Zhang-zongwei/MFWPN.",
+      "section": "Code availability"
+     },
+     {
+      "quote": "In addition, to facilitate the discussion of the study, we also provide the data that have been downloaded and processed in https://github.com/Zhang-zongwei/MFWPN. Source data is available as a Source Data file.",
+      "section": "Data availability"
+     }
+    ]
+   }
+  },
+  {
+   "key": "baris2024robust",
+   "doi": "10.7717/peerj-cs.2393",
+   "version_coded": "Published version (PeerJ Computer Science article as mirrored on PMC, PMC11623228).",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time not stated. Data points are 10-h averages (5,173 records, Bandırma 2008-2014). Chronological 70/15/15 split. No input window or step-ahead set-up given.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "whole-series-before-split",
+   "code_or_data_available": "both",
+   "notes": "The series is z-score normalized. Error tables give no unit, and the text does not state whether errors are back-transformed to m/s.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "The dataset was obtained by averaging 10-h data collected from the station shown in Fig. 2.",
+      "section": "Dataset"
+     },
+     {
+      "quote": "The first 3,623 wind speed data points were used for model training, followed by validation using the subsequent 775 data points. Finally, model performance was evaluated using the last 775 wind speed data points in the dataset.",
+      "section": "Dataset"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "We present the proposed REMD-LSTM-TAVO wind speed forecasting model and compare its performance with single LSTM, EMD-LSTM, REMD-LSTM, and REMD-LSTM-CPSO models.",
+      "section": "Results and discussion"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "This involves filling missing data with a weighted moving average (WMA) method (Demirhan & Renwick, 2018), smoothing the data with WMA filtering, and normalizing it using Z-score normalization (Jain, Nandakumar & Ross, 2005).",
+      "section": "Data preprocessing phase"
+     },
+     {
+      "quote": "The proposed REMD-LSTM-TAVO hybrid model exhibits forecast performance values of 0.6785 for MAE, 0.8692 for MSE, 0.9323 for RMSE, and 0.9396 for R.",
+      "section": "Experimental results and discussions (Table 6 has no unit)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "The empirical results indicate that the REMD-LSTM-TAVO model significantly outperforms other models, demonstrating notable improvements in the performance metrics such as MAE, MSE, RMSE, and R.",
+      "section": "Conclusions and future research ('significantly' used without a test)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "To address the nonlinear dynamics in the wind speed time series used in this study, a dataset of 5,173 wind speed values was decomposed into 10 sub-bands using the EMD technique, as shown in Fig. 3. From these decomposed IMFs, 10 hybrid wind speed forecasting models were created, each excluding one specific IMF to analyze its impact on model performance. The test phase utilized a subset of 775 data points, representing 15% of the dataset, marked by a red line in Fig. 3.",
+      "section": "Experimental results and discussions"
+     },
+     {
+      "quote": "To address the impact of nonlinear dynamics in the wind speed time series utilized in this study, a dataset of 5,173 wind speed measurements was decomposed into 10 sub-bands using the REMD technique, as illustrated in Fig. 4.",
+      "section": "Experimental results and discussions"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "Supplemental Information 1. Raw data.",
+      "section": "Supplemental Information"
+     },
+     {
+      "quote": "Supplemental Information 2. REMD LSTM TAVO function code.",
+      "section": "Supplemental Information"
+     },
+     {
+      "quote": "The raw data are available in the Supplemental File.",
+      "section": "Data Availability"
+     }
+    ]
+   }
+  },
+  {
+   "key": "li2023exploring",
+   "doi": "10.3390/en16237785",
+   "version_coded": "Publisher version (MDPI PDF from mdpi-res.com). The PDF text layer is garbled on p. 16, so the data-description quote was transcribed from the rendered page.",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time not stated. 15-min data (1761 points, 1-19 Jan 2016, two Gansu plants). Lag / look-back = 3 for ANN/CNN; 80/20 split.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "none",
+   "notes": "ANN uses Feature_range (−1, 1) scaling. Error tables have no units, and the text does not state the scale of the errors.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "The time span covers from 1 January 2016, at 00:00, to 19 January 2016, at 08:00, comprising a total of 1761 wind speed monitoring data points, with each data point spaced at 15 min intervals.",
+      "section": "2.4. Data Description"
+     },
+     {
+      "quote": "Finally, we divide the entire dataset into two parts, with the first 80% designated as the training set and the remaining 20% as the test set.",
+      "section": "2.1. Technology Roadmap"
+     },
+     {
+      "quote": "Look-Back 3",
+      "section": "Appendix A, Table A6 (CNN); Table A4 (ANN) lists 'Lag 3'"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "These models include statistical models such as ARIMA (AutoRegressive Integrated Moving Average) and GM (Grey Model), traditional machine learning models like LR (Linear Regression), RF (random forest), and SVR (Support Vector Regression), as well as deep learning models comprising ANN (Artificial Neural Network), LSTM (Long Short-Term Memory), and CNN (Convolutional Neural Network).",
+      "section": "Abstract"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "Table 2. Model performance comparison for power plant 1. Power Plant 1 Statistical Model MSE RMSE MAE MAPE R2",
+      "section": "3. Results (table header, no unit)"
+     },
+     {
+      "quote": "Feature_range (−1, 1)",
+      "section": "Appendix A, Table A4 (ANN parameter settings)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "We employed five evaluation metrics to comprehensively assess the performance of each model. The specific model results are presented in Tables 2 and 3, which provide valuable insights for evaluating the quality of the models.",
+      "section": "3. Results"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "Then, we conduct necessary data engineering and cleaning to ensure data quality and consistency, including handling missing values and outlier data.",
+      "section": "2.1. Technology Roadmap (VMD/EMD appear only in the literature review)"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "Data Availability Statement: The datasets and materials used in this study are available upon request.",
+      "section": "Data Availability Statement"
+     }
+    ]
+   }
+  },
+  {
+   "key": "parmaksiz2023mutation",
+   "doi": "10.1016/j.knosys.2023.110472",
+   "version_coded": "Published version (typeset Knowledge-Based Systems 268 (2023) 110472 PDF from the Bilecik Seyh Edebali University repository).",
+   "horizon_explicit": "yes",
+   "horizon_text": "1-step ahead at hourly resolution: ANFIS inputs x(t), x(t−1), x(t−2), x(t−3) are hourly values. Four monthly datasets (January, April, July, October) from Turkey; 70/30 split per month.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "none",
+   "notes": "A Wilcoxon rank-sum test is used, but only for MIDA vs DA on the CEC2014 benchmark functions (optimizer runs), never on wind forecast errors. The wind results report best/worst/mean/std over 50 runs and ranks (Tables 12-16). Data are normalized and errors are small (test RMSE ~0.085, MSE reported as 0.902%), which suggests the normalized scale, but this is not stated. No data or code availability statement was found.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "Four sequential wind speed dataset inputs (x(t), x(t − 1), x(t − 2), x(t − 3)) are used in the ANFIS model based on MIDA for one-step short-term wind speed forecasting.",
+      "section": "3.10. MIDA-ANFIS hybrid model for wind speed forecasting problem"
+     },
+     {
+      "quote": "The inputs consist of the hourly wind speed instantaneous and its values one hour, two hours, and three hours ago.",
+      "section": "2.3. Adaptive neuro-Fuzzy Inference System (ANFIS) model"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "These models are Back Propagation Neural Network (BPNN), Elman Neural Network, Long Short-Term Memory (LSTM), ANFIS, ANFIS-Genetic Algorithm hybrid model (ANFIS-GA), ANFIS-Particle Swarm Optimizer hybrid model (ANFIS-PSO).",
+      "section": "3.10. MIDA-ANFIS hybrid model for wind speed forecasting problem"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "Following normalization, 70% of the data is employed for training the model, with the remaining 30% used for testing the model's performance.",
+      "section": "3.10. MIDA-ANFIS hybrid model for wind speed forecasting problem"
+     },
+     {
+      "quote": "The MSE mean values for test results of the MIDA hybrid model on the four-month datasets are found to be 0.902%, 0.994%, 0.534%, and 0.446%, which are lower than the corresponding results of the DA hybrid model.",
+      "section": "3.10 (results text; Tables 12-16 give no unit)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "The results of the proposed MIDA and the original DA were compared using the Wilcoxon rank-sum test, that is one of the non-parametric tests for statistical significance for all problem dimensions.",
+      "section": "3.8. Comparison results for the CEC2014 benchmark problems (not applied to forecasts)"
+     },
+     {
+      "quote": "All implemented models are run separately 50 times to eliminate the errors caused by the randomness of the model parameters.",
+      "section": "3.10. MIDA-ANFIS hybrid model for wind speed forecasting problem"
+     },
+     {
+      "quote": "The performance rankings of the models are given below each error metric result.",
+      "section": "3.10 (Table 16; comparison by ranks, no test)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "The hybrid models are applied to monthly wind speed data collected in different seasons in Turkey (Fig. 17). Following normalization, 70% of the data is employed for training the model, with the remaining 30% used for testing the model's performance.",
+      "section": "3.10. MIDA-ANFIS hybrid model for wind speed forecasting problem"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The hybrid models are applied to monthly wind speed data collected in different seasons in Turkey (Fig. 17).",
+      "section": "3.10 (no source, link or availability statement; end matter has only CRediT, Declaration of competing interest, Acknowledgments)"
+     }
+    ]
+   }
+  },
+  {
+   "key": "surendran2023wind",
+   "doi": "10.32604/csse.2023.034465",
+   "version_coded": "Publisher version (Tech Science Press PDF, CSSE vol. 46 no. 3).",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time not stated. Data at a 3-h interval (Feb-Jul 2022, Kotdwara); three 'scenarios' of 100 points each. The method text also mentions 'normalized thirty min units' per observation window, which does not match the 3-h data.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "data",
+   "notes": "Borderline for data availability. The text names a public download source (indianclimate.com), but the formal statement says the datasets are not publicly available and are available on request. Coded 'data' because a public source link is given; recoding to 'none' is defensible if the formal statement takes precedence. Error tables give no unit for MSE/MAE (MAPE in %).",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "This proposed work measured the wind speed data of a wind farm, starting from February 1, 2022, to July 30, 2022, with an interval of 3 h, each containing 100 data points in the Kotdwara location.",
+      "section": "4 Results and Discussion"
+     },
+     {
+      "quote": "n refers to the number of normalized thirty min units for each observation window, which fed as an input vector",
+      "section": "3.1 Level I: CBLSTMAE-Based Prediction Process"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "In contrast, the Jaya algorithm based-support vector machines (SVM), absolute shrinkage and selection operator (LASSO), Extreme Gradient Boosting (XGBoost) algorithm, Machine learning and pattern recognition (MLPR), deep belief network (DBN), Gaussian processing regression (GPR), Stacked Sparse AutoEncoder (SSAE), and governance, risk, and compliance (GrC) models have accomplished increased MSE of 0.6492, 0.6508, 0.6699, 0.6769, 0.7032, 0.7094, 0.7159, and 0.8310 respectively.",
+      "section": "4 Results and Discussion"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "Table 1: Comparative analysis of IWSP-CSODL approach with existing approaches under scenario 1 Scenario-1 Methods MSE MAE MAPE (%) R2",
+      "section": "4 Results and Discussion (table header; no unit for MSE/MAE)"
+     },
+     {
+      "quote": "Concerning MSE, the IWSP-CSODL model has offered a lower MSE of 0.5318.",
+      "section": "4 Results and Discussion"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "The comparative study pointed out the better outcomes of the IWSP-CSODL model over other recent wind speed prediction models.",
+      "section": "5 Conclusion (comparison by point metrics only)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "In the presented IWSP-CSODL model, the prediction process is performed via CNN-based long short-term memory with autoencoder (CBLSTMAE) model.",
+      "section": "1 Introduction (no decomposition in the method; decomposition appears only in Related Works)"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The current work uses climate data information that has been downloaded from the website of https://www.indianclimate.com/show-data.php, and the geographical locations of Kotdwara (a City on Uttarakhand state, India country) have been tabulated in this website.",
+      "section": "4 Results and Discussion"
+     },
+     {
+      "quote": "Availability of Data and Materials: Available Based on Request. The datasets generated and/or analyzed during the current study are not publicly available due to the extension of the submitted research work. Still, they are available from the corresponding author on reasonable request.",
+      "section": "Availability of Data and Materials"
+     }
+    ]
+   }
+  },
+  {
+   "key": "alhussan2023wind",
+   "doi": "10.3389/fenrg.2023.1172176",
+   "version_coded": "Publisher version (Frontiers in Energy Research HTML, full text).",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time not stated. Daily data (Kaggle 'Wind speed prediction dataset', 6,574 daily records 1961-1978; wind in knots). Split 70/10/20.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "yes: one-way ANOVA + Wilcoxon signed-rank (each method's values tested against a theoretical median of 0) | compared: RMSE values of 10 runs/'scenarios' of BiLSTM tuned by GADTO, DTO, GA, GWO, PSO (optimizer runs); also applied to the feature-selection results of 7 binary optimizers",
+   "decomposition": "none",
+   "code_or_data_available": "data",
+   "notes": "Data are min-max scaled to [0,1], and the text calls an RMSE of 0.012 '0.012 units of wind speed'. The raw wind unit is knots, so the scale of the reported errors stays undetermined. The one-sample Wilcoxon against median 0 does not test differences between methods.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "From the beginning of 1961 to the end of 1978, the data were collected for 17 years. Precipitation, high and low temperatures, and the grass's lowest temperature were supplied daily as recorded by the Ground Truth.",
+      "section": "2.1 Description of the dataset"
+     },
+     {
+      "quote": "The optimized BiLSTM is used to predict the future values of the wind speed, and the resulting predictions are analyzed using a set of evaluation criteria.",
+      "section": "Abstract"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "To prove the superiority of the proposed method, four other optimization methods are included in the conducted experiments.",
+      "section": "4 Conclusion"
+     },
+     {
+      "quote": "GADTO-BiLSTM | DTO-BiLSTM | GA-BiLSTM | GWO-BiLSTM | PSO-BiLSTM",
+      "section": "3.4 Wind speed forecasting results (Table 9 columns; Table 8 adds baseline BiLSTM)"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "In addition, scaling the data into the interval [0, 1] is achieved using min-max normalization.",
+      "section": "2.2 Data preprocessing"
+     },
+     {
+      "quote": "An RMSE of 0.012 means that the average difference between the model's predictions and the true values is 0.012 units of wind speed.",
+      "section": "3.4 Wind speed forecasting results"
+     },
+     {
+      "quote": "WIND | Average wind speed [knots]",
+      "section": "2.1 Description of the dataset (Table 1)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "The results of the ANOVA test, when applied to the results of the wind speed prediction using the optimized BiLSTM prediction model, are shown in Table 10.",
+      "section": "3.4 Wind speed forecasting results"
+     },
+     {
+      "quote": "Table 11 presents the Wilcoxon signed rank test results. Similar to the ANOVA test, the Wilcoxon test is applied to the prediction results using the proposed optimized BiLSTM and the other optimization methods.",
+      "section": "3.4 Wind speed forecasting results"
+     },
+     {
+      "quote": "Theor. median | 0 | 0 | 0 | 0 | 0",
+      "section": "3.4 (Table 11 row; 'Num. of values | 10' per method)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "Removing anomalies from the data, such as outliers and missing values, is necessary. Interpolation of the observed data is used for imputation in time series to replace missing values.",
+      "section": "2.2 Data preprocessing"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The benchmark dataset employed in this work is freely available on Kaggle (Fedesoriano, 2022).",
+      "section": "2.1 Description of the dataset"
+     },
+     {
+      "quote": "FedesorianoF. (2022). Wind speed prediction dataset. [Online] Available at: https://www.kaggle.com/datasets/fedesoriano/wind-speed-prediction-dataset.",
+      "section": "References"
+     },
+     {
+      "quote": "The original contributions presented in the study are included in the article/supplementary material, further inquiries can be directed to the corresponding author.",
+      "section": "Data availability statement"
+     }
+    ]
+   }
+  },
+  {
+   "key": "scheepens2023adapting",
+   "doi": "10.5194/gmd-16-251-2023",
+   "version_coded": "Publisher version (GMD HTML; tables read from the publisher PDF gmd-16-251-2023.pdf).",
+   "horizon_explicit": "yes",
+   "horizon_text": "Lead times 1-12 h at 1-h steps (12 h input, 12 h output). Fig. 6 shows scores by lead time; Tables 3-4 aggregate over all lead times. Data: ERA5 hourly, 1000 hPa, 0.25° grid over central Europe.",
+   "persistence_baseline": "yes",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "both",
+   "notes": "Data are Yeo-Johnson transformed and standardized per grid point, and forecast distributions are shown in 'standardised wind speed'. RMSE tables carry no unit, and the paper does not say whether RMSE is back-transformed, so the errors are likely on the standardized scale but this is not stated. Section 3.5 'Permutation tests' is a permutation feature-importance analysis, not a significance test.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "This work explores the possibility of adapting a deep convolutional recurrent neural network (RNN)-based regression model to the spatio-temporal prediction of extreme wind speed events in the short to medium range (12 h lead time in 1 h intervals) through the manipulation of the loss function.",
+      "section": "Abstract"
+     },
+     {
+      "quote": "The model is implemented as a multi-frame forecasting model, with 12 h input and 12 h prediction.",
+      "section": "2.2 Model description"
+     },
+     {
+      "quote": "The data were collected with a temporal resolution of 1 h between 1 January 1979 and 1 January 2021 (42 years) on a spatial grid over central Europe.",
+      "section": "2.1 Data collection and preprocessing"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "The persistence forecast, which simply consists of a repetition of the final input frame, is included in the table for reference.",
+      "section": "3.2 Comparison over intensity thresholds"
+     },
+     {
+      "quote": "Not only does the figure provide a temporal picture of forecasting performance, but the different models can also readily be compared to the “baseline” persistence forecast (dotted black line).",
+      "section": "3.3 Temporal assessment"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "The data were preprocessed at each coordinate using a Yeo–Johnson power transform (Yeo and Johnson, 2000) to make the local wind speed distributions more Gaussian-like and were subsequently standardised locally using zero-mean, unit-variance normalisation.",
+      "section": "2.1 Data collection and preprocessing"
+     },
+     {
+      "quote": "Table 4. As Table 3 but presented for the root-mean-squared error (RMSE), which is computed between all pairs of forecast and observation values (f, o) where the observation values lie between p1 and p2, i.e. p1 ≤ o < p2.",
+      "section": "Table 4 caption (values 0.29-1.24, no unit)"
+     },
+     {
+      "quote": "The distributions were sampled with a step size of 0.5 (standardised wind speed).",
+      "section": "3.4 Forecast distributions"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "Results are shown as the mean ± 1 standard deviation from the 4-fold cross-validation.",
+      "section": "3.1 Validation loss"
+     },
+     {
+      "quote": "In order to determine the importance of each of the 12 input frames that are used by the ConvLSTM to make its predictions, a permutation test was carried out on the input data.",
+      "section": "3.5 Permutation tests (feature importance, not a significance test)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "The data were preprocessed at each coordinate using a Yeo–Johnson power transform (Yeo and Johnson, 2000) to make the local wind speed distributions more Gaussian-like and were subsequently standardised locally using zero-mean, unit-variance normalisation.",
+      "section": "2.1 Data collection and preprocessing (no signal decomposition)"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The current version of the model is available at the project repository on GitHub at https://github.com/dscheepens/Deep-RNN-for-extreme-wind-speed-prediction (last access: 2 January 2023) under the MIT license. The exact version of the model used to produce the results used in this paper is archived on Zenodo (https://doi.org/10.5281/zenodo.7369015, Scheepens, 2022), as are scripts to run the model and produce the plots for all the simulations presented in this paper.",
+      "section": "Code and data availability"
+     },
+     {
+      "quote": "The data used in this paper can be downloaded from the Copernicus Climate Change Service Climate Data Store (CDS) of the ECMWF (see Hersbach et al., 2018, https://doi.org/10.24381/cds.bd0915c6)",
+      "section": "Code and data availability"
+     }
+    ]
+   }
+  },
+  {
+   "key": "mollick2024wind",
+   "doi": "10.1186/s40807-024-00098-z",
+   "version_coded": "Publisher version (Springer, Sustainable Energy Research HTML, including table pages 1, 10 and 15).",
+   "horizon_explicit": "yes",
+   "horizon_text": "3 h ahead at a 3-h interval (one step), 2001-2022, two coastal stations (BMD Dataset 1, NASA POWER Dataset 2). Lagged inputs (12/8/18 lags) plus a rolling mean; 70/15/15 split.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "data",
+   "notes": "Persistence is mentioned only as a method family in the Introduction and is not evaluated. Borderline for data availability: the formal statement is 'on request', but Dataset 2 comes from the public NASA POWER viewer, which is linked in the references. Coded 'data' because a public source link is given (the BMD Dataset 1 is not public). Robust scaling is applied, and the result tables have no unit.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "In this stage, 14 distinct regression-based ML methods, including MLR, Lasso, Ridge, Elastic Net, KNN, DT, GBR, RF, XGBoost, LightGBM, CatBoost, LSTM, and GRU, are deployed to predict the wind speed three hours ahead.",
+      "section": "System model (Step 5)"
+     },
+     {
+      "quote": "The gathered dataset comprises wind speed values recorded at a 3-h interval from January 1, 2001, to June 30, 2022.",
+      "section": "Data formatting"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "As stated earlier, in this study, 14 ML techniques, including MLR, Lasso, Ridge, Elastic Net, KNN, DT, RF, GBR, AdaBoost, XGBoost, LightGBM, CatBoost, LSTM, and GRU, have been used to estimate the short− time wind speed forecast.",
+      "section": "Results and discussion"
+     },
+     {
+      "quote": "The persistence method seems to be more accurate than other wind forecasting techniques in very short-term forecasting.",
+      "section": "Introduction (mentioned only, not evaluated)"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "In this study, robust scaling is adopted for data normalization.",
+      "section": "Data preprocessing"
+     },
+     {
+      "quote": "Moving to the testing phase, in Dataset 1, CatBoost achieved an MSE of 0.3942, a MAE of 0.4042, and an R2 of 0.6242 for Kutubdia station.",
+      "section": "Results and discussion (Tables 9-12 give no unit)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "Overall, all models exhibit similar performance, providing moderate predictions. Notably, CatBoost model outperforms other machine-learning models across various performance metrics for both weather stations.",
+      "section": "Results and discussion - Comparing predictive models using evaluation metrics"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "This preprocessing phase covers tasks such as handling missing values, extracting and selecting features, and normalizing data.",
+      "section": "System model (Step 3)"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "On request, we will provide the information.",
+      "section": "Availability of data and materials"
+     },
+     {
+      "quote": "have been collected from two sources: i) BMD (Kutubdia and Cox's Bazar weather stations) and ii) the website of NASA (Data Access Viewer)",
+      "section": "System model (Step 1)"
+     },
+     {
+      "quote": "“POWER | Data Access Viewer.” Accessed: Dec. 29, 2023. [Online]. Available: https://power.larc.nasa.gov/data-access-viewer/",
+      "section": "References"
+     }
+    ]
+   }
+  },
+  {
+   "key": "malakouti2023prediction",
+   "doi": "10.18280/ijepm.080105",
+   "version_coded": "Publisher version (IIETA PDF, IJEPM vol. 8 no. 1).",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time not stated, and it is unclear whether the task is a forecast or a same-time estimate from the SCADA attributes. The resolution is reported inconsistently: 'recorded every hour' in the Conclusion versus 10-min points in Fig. 10. Split: 85% train (10 months), 7.5% test (1 month), 7.5% validation.",
+   "persistence_baseline": "no",
+   "error_units": "m/s",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "data",
+   "notes": "Units are coded m/s because the text explicitly reports the errors in m/s ('mean square error ... 0.32 m/s', MAE '0.21 m/s'). The MSE is mislabelled as m/s, the data were normalized, and the Conclusion's RMSE (0.2503) differs from Table 1 (0.56). Treat with caution.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "The data used in this paper are taken from the SCADA system in Turkey [19]. The data comprise attributes as below: LV Active Power (kW), Wind Speed (m/s), Wind Direction (°), and Theoretical Power (kW)",
+      "section": "2.1 Data preparation"
+     },
+     {
+      "quote": "The data of a Turkey farm were recorded every hour for a year.",
+      "section": "5. Conclusion"
+     },
+     {
+      "quote": "In this figure, every 10 minutes during 24 hours a day, the WS anticipated by the LightGBM algorithm and the actual amount of wind speeds are recorded and collected together in one illustration.",
+      "section": "3. Results and discussion"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "By comparing the results of Table 3 and Table 1, the superiority of the results of the proposed LightGBM algorithm over the Extra Trees, AdaBoost, KNN, and Ridge algorithms in predicting wind speed is evident.",
+      "section": "4. Comparison with other studies"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "The present article's best mean square error for the SCADA system in Turkey was 0.32 m/s",
+      "section": "5. Conclusion"
+     },
+     {
+      "quote": "The mean absolute error in predicting WS for 6 hours by Pearre and Swan [25] was 2 m/s, whereas the greatest reached in this work based on the SCADA system in Turkey was 0.21 m/s.",
+      "section": "5. Conclusion"
+     },
+     {
+      "quote": "This involved filling the missing values with the average method, deleting the noise data, and normalizing the data",
+      "section": "2.5 Evaluation process"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "some evaluation criteria such as root mean square error and R2 were calculated to show the performances of the LightGBM.",
+      "section": "Abstract (comparison by point metrics only)"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "First, the required pre-processing of the data (Section 2.1) was applied. This involved filling the missing values with the average method, deleting the noise data, and normalizing the data",
+      "section": "2.5 Evaluation process"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The data used in the present research can be accessed on: https://www.kaggle.com/datasets/berkerisen/wind-turbinescada-dataset.",
+      "section": "Data availability"
+     }
+    ]
+   }
+  },
+  {
+   "key": "hou2025machine",
+   "doi": "10.3390/electronics14122329",
+   "version_coded": "Publisher version (MDPI PDF from mdpi-res.com).",
+   "horizon_explicit": "yes",
+   "horizon_text": "Default 3-step ahead: 30 min for Case 1 (10-min data, 16 days) and 3 h for Case 2 (hourly data, ~6 months). Table 11 reports 1-, 2- and 3-step errors. 7:3 split; averages over 10 trials.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "yes: t-test (described as independent-sample; Eq. 45 is the one-sample form (x̄−μ)/(s/√n)) plus 95% confidence intervals | compared: RMSE/MAPE from 10 independent runs of the proposed model vs each of 7 baselines, per case and step",
+   "decomposition": "none",
+   "code_or_data_available": "none",
+   "notes": "There is no signal decomposition. The series is preprocessed with IQR clipping and an adaptive moving-average filter (window chosen by minimum MSE), and the paper does not say that this is restricted to training data. Min-max normalization is applied, and the error tables give no unit.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "Dataset 1 originates from a wind farm, with a 10 min sampling interval from 14 March 2022, to 30 March 2022 (16 days), comprising 2448 sampling points.",
+      "section": "3.1. Dataset Description and Preprocessing"
+     },
+     {
+      "quote": "In contrast, Dataset 2 features 2390 wind speed data points without missing values, sampled hourly from 3 June 2020 (20:00) to 11 September 2020 (09:00), spanning six months. The training and testing datasets were split in a 7:3 ratio, with default three-step-ahead predictions.",
+      "section": "3.1. Dataset Description and Preprocessing"
+     },
+     {
+      "quote": "we evaluated the MAPE and RMSE of eight different models under single-step, two-step, and three-step predictions on both the Case 1 and Case 2 datasets.",
+      "section": "4.4. The Impact of Time Steps on Prediction Results"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "We conducted comparative experiments of the proposed method with seven mainstream wind speed forecasting baseline models, as shown in Table 7.",
+      "section": "4.1. Parameter Setting and Comparison Model (Table 7: BP neural network, XGBoost, Transformer, Informer, LSTM, NRBO–Transformer, XGBoost–Transformer)"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "The data, after being processed, undergoes Min–max normalization as shown in Equation (41). This ensures that input features lie within the [0, 1] interval, enhancing the neural network's training convergence speed and stability.",
+      "section": "3.1.2. Adaptive Moving Average Filter"
+     },
+     {
+      "quote": "Table 10. Prediction error evaluation of different models. Case Method MAPE/% RMSE",
+      "section": "4.3. Prediction and Error Plots (table header; RMSE without unit)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "Each model was independently run ten times, and the RMSE and MAPE were calculated for each run. Based on these results, independent-sample t-tests, as defined in Equation (45), were performed to assess the statistical significance of the differences between the proposed model and the others.",
+      "section": "4.5. Uncertainty Analysis"
+     },
+     {
+      "quote": "where 𝛼 denotes the significance level, which is set to 0.05 for a 95% confidence interval.",
+      "section": "4.5. Uncertainty Analysis"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "The model first applies the IQR method to eliminate outliers. Then, it uses an adaptive moving average filter to smooth the time series data while preserving important features.",
+      "section": "2.4. Framework of the NRBO-TXAD Model"
+     },
+     {
+      "quote": "To enhance data quality and model robustness, we employed two data preprocessing techniques: the IQR method for outlier removal and an innovative AMAF for noise reduction and data smoothing.",
+      "section": "3.1. Dataset Description and Preprocessing"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "Data Availability Statement: The data presented in this study is available on request from the corresponding author.",
+      "section": "Data Availability Statement"
+     }
+    ]
+   }
+  },
+  {
+   "key": "xinxin2023short",
+   "doi": "10.1371/journal.pone.0289161",
+   "version_coded": "Published version (PLOS ONE article as mirrored on PMC, PMC10490920).",
+   "horizon_explicit": "no",
+   "horizon_text": "Lead time of the reported errors not stated. Case 1: 10-min data (2448 points); Case 2: hourly (2390 points); 70/30 split. Table 6 lists Informer 'input sequence length 96' and 'prediction sequence length 24', and RF 'delay step 15', but the errors are single values not tied to any lead time.",
+   "persistence_baseline": "no",
+   "error_units": "unclear",
+   "stat_test": "no",
+   "decomposition": "whole-series-before-split",
+   "code_or_data_available": "both",
+   "notes": "The only test is an ADF unit-root test on the raw series (stationarity), not on forecast errors. The error tables give no unit; m/s appears only in the data statistics table, and no normalization is mentioned.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "Case 1: The wind speed data in Case 1 were obtained from a wind farm with a 10-minute sampling interval over a 16-day period from March 14, 2022, to March 30, 2022.",
+      "section": "Case study - Data source"
+     },
+     {
+      "quote": "Case 2: This dataset contains 2,390 wind speed data points, with no missing data. The data was recorded at an hourly sampling frequency, covering a period of 6 months from 20:00 on June 3, 2020 to 9:00 on September 11, 2020.",
+      "section": "Case study - Data source"
+     },
+     {
+      "quote": "input sequence length | 96 ... prediction sequence length | 24",
+      "section": "Parameter setting and comparison model (Table 6, INFORMER parameters)"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "The proposed model based on ICEEMDAN-MFE-LSTM-INFORMER was compared with seven relevant models, namely, ICEEMDAN-MFE-INFORMER, ICEEMDAN-MFE-LSTM, ICEEMDAN-MFE-RF, VMD-MFE-LSTM, CEEMDAN-MFE-LSTM, INFORMER, LSTM and RF, to verify its effectiveness in predicting wind speed.",
+      "section": "Parameter setting and comparison model"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "Table 12. Comparison of mixed prediction models. | Models | RMSE | MAE | MAPE | R2",
+      "section": "Case study - (3) Comparison of mixed prediction models (no unit in Tables 10-12)"
+     },
+     {
+      "quote": "Statistical information(m/s)",
+      "section": "Table 4 (data statistics only, not errors)"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "The unit root test (ADF) was performed on the wind speed series to analyze their volatility and non-stationarity.",
+      "section": "Case study - Data source (test on the raw series, not on forecasts)"
+     },
+     {
+      "quote": "The four evaluation indexes (RMSE, MAE, MAPE, and R2) of each model were calculated separately. Their prediction accuracy is indicated below.",
+      "section": "Case study - comparative experiments"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "Then complete continuous wind speed time series is decomposed into multiple intrinsic mode components as well as a residual by ICEEMDAN to make it less difficult to predict non-smooth series.",
+      "section": "Wind speed prediction model"
+     },
+     {
+      "quote": "The complete wind speed series was obtained by interpolation method and decomposed by ICEEMDAN method.",
+      "section": "Decomposition and recombination"
+     },
+     {
+      "quote": "The first 70% of the data were used for training the model and the remaining 30% for testing.",
+      "section": "Case study - Data source"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The data are available at the following links: Link to case information: https://figshare.com/s/647fd507896f406f7118 DOI to case:10.6084/m9.figshare.23690061 Link to code: https://figshare.com/s/dc8cc7eb56a621e7511a DOI to code:10.6084/m9.figshare.23690064.",
+      "section": "Data Availability"
+     }
+    ]
+   }
+  },
+  {
+   "key": "tyass2023wind",
+   "doi": "10.14710/ijred.2023.48672",
+   "version_coded": "Publisher version (IJRED PDF, vol. 12 no. 2, pp. 288-299).",
+   "horizon_explicit": "yes",
+   "horizon_text": "1-step ahead (walk-forward) at 10-min sampling, i.e. 10 min ahead. Separate models for March, July and October 2018 (Tetouan, 100 m); 75/25 split per month.",
+   "persistence_baseline": "no",
+   "error_units": "m/s",
+   "stat_test": "no",
+   "decomposition": "none",
+   "code_or_data_available": "none",
+   "notes": "A classical trend/seasonal/residual decomposition is used only for exploratory analysis (Fig. 5) and is not used as model input. Units are coded m/s because the LSTM errors are computed after inverting the scaling to the original scale, and the wind speeds are in m/s. LSTM scaling is fitted on training data only. No data/code availability statement or public link.",
+   "evidence": {
+    "horizon_explicit": [
+     {
+      "quote": "The data used in this is recorded daily with a 10 min sampling period at a height of 100 m above the ground.",
+      "section": "4.2. Data preparation"
+     },
+     {
+      "quote": "The forecasts were generated at one-step forward, meaning that the forecasts at each date are compiled using the complete history up to that time.",
+      "section": "5.1.2 Forecasting validation"
+     },
+     {
+      "quote": "The observation from the prior time step (t-1) is used as the input, while the observation from the current time step (t) is used as the output.",
+      "section": "5.2.2 LSTM data preparation"
+     }
+    ],
+    "persistence_baseline": [
+     {
+      "quote": "This work aims to forecast the wind speed using the statistical Seasonal Auto-Regressive Integrated Moving Average (SARIMA) model and the Deep Neural Network model of Long Short-Term Memory (LSTM).",
+      "section": "Abstract (only SARIMA and LSTM compared; Table 4 'Errors comparison')"
+     }
+    ],
+    "error_units": [
+     {
+      "quote": "Therefore, the training dataset was employed to generate the scaling coefficients (min and max) and then used the results to scale the test dataset and the observations were transformed to get a certain scale: the scale was reversed in order to restore the values to the original scale while computing error score in order to interpret and compare the acquired results.",
+      "section": "5.2.2 LSTM data preparation"
+     }
+    ],
+    "stat_test": [
+     {
+      "quote": "MAPE values obtained with different periods for the same number of iterations show significant variances.",
+      "section": "5.2.4 Reinforcement of the model ('significant' used without a test)"
+     },
+     {
+      "quote": "As shown in Table 4, besides the improvement, LSTM model still provides the highest predictive performance in terms of minimal metrics error in March and October the months with a high velocity and more extreme values.",
+      "section": "5.3 Results discussion"
+     }
+    ],
+    "decomposition": [
+     {
+      "quote": "A time series must be decomposed to systematic and nonsystematic components. Systematic components are time series components with consistency or recurrence that can be characterized and modeled.",
+      "section": "4.3. Time series wind data analysis (exploratory only; no EMD/VMD/wavelet in the forecasting pipeline)"
+     }
+    ],
+    "code_or_data_available": [
+     {
+      "quote": "The meteorological data for this study was recorded at the site \"Abdelkhalak Torres\" in \"Al Koudia Al Baida -Tetouen\" located at (Latitude: 35° 45' 35.1, Longitude: -5° 41' 19.9'').",
+      "section": "4.2. Data preparation (no availability statement or link anywhere in the paper)"
+     }
+    ]
+   }
+  }
+ ]
+}

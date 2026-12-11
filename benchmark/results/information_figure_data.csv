@@ -1,0 +1,17 @@
+dataset,horizon,best_trained,family_min,family_max,best_trained_model,best_lo,best_hi,chronos,extra_best,extra_lo,extra_hi,extra_model
+kelmarsh,10 min,3.626,2.933,3.626,ARIMA,3.276,4.019,2.765,7.213,5.826,8.445,LightGBM-spatial
+kelmarsh,1 h,4.947,3.361,4.947,ARIMA,4.389,5.513,2.316,7.032,6.452,7.655,LSTM-spatial
+kelmarsh,6 h,2.522,0.034,2.522,VMD-LSTM-causal-raw,1.330,3.741,-7.376,5.415,3.876,6.926,LSTM-spatial
+kelmarsh,24 h,0.035,-2.913,0.035,LightGBM-res,-0.724,0.830,-20.065,1.995,-0.388,4.291,LSTM-spatial
+sdwpf,10 min,17.312,14.266,17.312,CNN-LSTM,14.967,20.063,12.010,20.807,17.174,23.738,LightGBM-spatial
+sdwpf,1 h,4.221,3.764,4.221,CNN-LSTM,3.362,5.048,3.936,6.849,4.814,8.713,LightGBM-spatial
+sdwpf,6 h,3.884,-0.062,3.884,ARIMA,0.806,7.123,-0.157,5.093,0.955,8.426,LightGBM-spatial
+sdwpf,24 h,0.245,0.048,0.245,CNN-LSTM,-2.917,2.897,-13.386,0.205,-3.129,2.940,LSTM-spatial
+ndbc44025,10 min,0.903,0.360,0.903,LSTM,0.303,1.456,-0.605,-0.495,-1.270,0.345,Chronos-2+cov
+ndbc44025,1 h,0.340,-0.638,0.340,LSTM-res,0.196,0.476,-0.845,7.934,6.855,9.042,Chronos-2+cov
+ndbc44025,6 h,1.110,-4.223,1.110,LSTM-res,0.521,1.771,-6.553,41.090,37.769,44.451,AIFS-MOS+blend
+ndbc44025,24 h,0.188,-10.614,0.188,LSTM-res,-0.017,0.396,-22.578,50.289,45.986,54.704,AIFS-MOS+blend
+nrelm2,10 min,1.593,1.123,1.593,ARIMA,1.367,1.841,-0.738,-0.415,-0.902,0.084,Chronos-2+cov
+nrelm2,1 h,3.184,2.369,3.184,VMD-LSTM-causal-raw,2.554,3.846,-0.032,0.982,-0.061,2.006,Chronos-2+cov
+nrelm2,6 h,2.344,0.948,2.344,VMD-LSTM-causal,1.309,3.378,-3.173,8.644,6.254,11.014,LightGBM+AIFS
+nrelm2,24 h,0.859,-0.024,0.859,VMD-LSTM-causal-raw,-0.622,2.387,-13.058,10.597,7.683,13.364,LightGBM+AIFS

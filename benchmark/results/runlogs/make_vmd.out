@@ -1,0 +1,4 @@
+﻿kelmarsh global omega [0.     0.0065 0.0266 0.0654 0.1256] causal (100694, 5, 144) 122s
+sdwpf global omega [0.0001 0.0058 0.0148 0.0335 0.07  ] causal (48193, 5, 144) 54s
+ndbc44025 global omega [0.     0.0045 0.0135 0.0359 0.0802] causal (88219, 5, 144) 105s
+nrelm2 global omega [0.0002 0.0109 0.0311 0.064  0.119 ] causal (103281, 5, 144) 160s

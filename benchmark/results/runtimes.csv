@@ -1,0 +1,87 @@
+dataset,model,sec,kind,epochs,params
+kelmarsh,reference,0.1,CPU (4 threads),,
+kelmarsh,ARIMA,10.3,CPU (4 threads),,
+kelmarsh,LightGBM,1.3,CPU (4 threads),,
+kelmarsh,LightGBM-Q,32.0,CPU (4 threads),,
+kelmarsh,LightGBM-spatial,2.7,CPU (4 threads),,
+kelmarsh,NWP models,0.0,CPU (4 threads),,
+kelmarsh,LightGBM-res,1.9,CPU (4 threads),,
+kelmarsh,LightGBM-spatial (3 variants),6.9,CPU (4 threads),,
+kelmarsh,CNN-LSTM,23.5,"GPU, per seed",26.0,25476.0
+kelmarsh,DLinear,5.26,"GPU, per seed",19.4,1160.0
+kelmarsh,DLinear-res,5.6,"GPU, per seed",18.4,1160.0
+kelmarsh,LSTM,19.800000000000004,"GPU, per seed",29.8,17412.0
+kelmarsh,LSTM-res,9.900000000000002,"GPU, per seed",12.4,17668.0
+kelmarsh,LSTM-spatial,18.279999999999998,"GPU, per seed",23.0,19204.0
+kelmarsh,PatchTST-last,30.120000000000005,"GPU, per seed",20.2,106948.0
+kelmarsh,PatchTST-mean,33.56,"GPU, per seed",26.0,106948.0
+kelmarsh,VMD-LSTM-causal,26.939999999999998,"GPU, per seed",33.4,18436.0
+kelmarsh,VMD-LSTM-causal-raw,25.860000000000003,"GPU, per seed",31.6,18692.0
+kelmarsh,VMD-LSTM-leaky,46.22,"GPU, per seed",57.4,19476.0
+kelmarsh,VMD-LSTM-leaky-direct,33.64,"GPU, per seed",43.4,18436.0
+sdwpf,reference,0.0,CPU (4 threads),,
+sdwpf,ARIMA,10.3,CPU (4 threads),,
+sdwpf,LightGBM,1.0,CPU (4 threads),,
+sdwpf,LightGBM-Q,27.8,CPU (4 threads),,
+sdwpf,LightGBM-spatial,3.0,CPU (4 threads),,
+sdwpf,NWP models,0.0,CPU (4 threads),,
+sdwpf,LightGBM-res,1.3,CPU (4 threads),,
+sdwpf,LightGBM-spatial (3 variants),7.5,CPU (4 threads),,
+sdwpf,CNN-LSTM,14.3,"GPU, per seed",31.2,25476.0
+sdwpf,DLinear,9.64,"GPU, per seed",67.4,1160.0
+sdwpf,DLinear-res,5.14,"GPU, per seed",35.6,1160.0
+sdwpf,LSTM,17.08,"GPU, per seed",46.0,17412.0
+sdwpf,LSTM-res,10.54,"GPU, per seed",25.2,17668.0
+sdwpf,LSTM-spatial,20.56,"GPU, per seed",52.4,19460.0
+sdwpf,PatchTST-last,31.52,"GPU, per seed",35.8,106948.0
+sdwpf,PatchTST-mean,51.9,"GPU, per seed",62.8,106948.0
+sdwpf,VMD-LSTM-causal,25.24,"GPU, per seed",56.8,18436.0
+sdwpf,VMD-LSTM-causal-raw,30.6,"GPU, per seed",68.2,18692.0
+sdwpf,VMD-LSTM-leaky,32.18,"GPU, per seed",73.8,19476.0
+sdwpf,VMD-LSTM-leaky-direct,37.36,"GPU, per seed",88.0,18436.0
+ndbc44025,reference,0.1,CPU (4 threads),,
+ndbc44025,ARIMA,7.7,CPU (4 threads),,
+ndbc44025,LightGBM,1.4,CPU (4 threads),,
+ndbc44025,LightGBM-Q,36.1,CPU (4 threads),,
+ndbc44025,NWP models,1.9,CPU (4 threads),,
+ndbc44025,LightGBM-res,1.4,CPU (4 threads),,
+ndbc44025,CNN-LSTM,12.879999999999999,"GPU, per seed",25.6,25476.0
+ndbc44025,DLinear,2.2,"GPU, per seed",22.8,1160.0
+ndbc44025,DLinear-res,1.8800000000000001,"GPU, per seed",20.8,1160.0
+ndbc44025,LSTM,13.1,"GPU, per seed",32.2,17412.0
+ndbc44025,LSTM-res,6.120000000000001,"GPU, per seed",12.8,17668.0
+ndbc44025,PatchTST-last,24.679999999999996,"GPU, per seed",33.4,106948.0
+ndbc44025,PatchTST-mean,28.04,"GPU, per seed",43.4,106948.0
+ndbc44025,VMD-LSTM-causal,20.22,"GPU, per seed",44.8,18436.0
+ndbc44025,VMD-LSTM-causal-raw,20.34,"GPU, per seed",44.4,18692.0
+ndbc44025,VMD-LSTM-leaky,35.88,"GPU, per seed",69.6,19476.0
+ndbc44025,VMD-LSTM-leaky-direct,27.060000000000002,"GPU, per seed",60.8,18436.0
+nrelm2,reference,0.1,CPU (4 threads),,
+nrelm2,ARIMA,16.6,CPU (4 threads),,
+nrelm2,LightGBM,1.3,CPU (4 threads),,
+nrelm2,LightGBM-Q,31.6,CPU (4 threads),,
+nrelm2,NWP models,1.7,CPU (4 threads),,
+nrelm2,LightGBM-res,1.7,CPU (4 threads),,
+nrelm2,CNN-LSTM,14.52,"GPU, per seed",18.0,25476.0
+nrelm2,DLinear,4.7,"GPU, per seed",23.4,1160.0
+nrelm2,DLinear-res,1.9599999999999997,"GPU, per seed",17.4,1160.0
+nrelm2,LSTM,14.2,"GPU, per seed",20.4,17412.0
+nrelm2,LSTM-res,6.4,"GPU, per seed",21.2,17668.0
+nrelm2,PatchTST-last,24.839999999999996,"GPU, per seed",26.2,106948.0
+nrelm2,PatchTST-mean,32.8,"GPU, per seed",28.8,106948.0
+nrelm2,VMD-LSTM-causal,22.88,"GPU, per seed",38.2,18436.0
+nrelm2,VMD-LSTM-causal-raw,10.820000000000002,"GPU, per seed",31.4,18692.0
+nrelm2,VMD-LSTM-leaky,47.7,"GPU, per seed",70.4,19476.0
+nrelm2,VMD-LSTM-leaky-direct,25.939999999999998,"GPU, per seed",41.8,18436.0
+kelmarsh,Chronos-2 (ctx144),32.2,"GPU, inference",,
+kelmarsh,Chronos-2 (ctx512),81.5,"GPU, inference",,
+kelmarsh,Chronos-2 (cov),537.1,"GPU, inference",,
+sdwpf,Chronos-2 (ctx144),13.3,"GPU, inference",,
+sdwpf,Chronos-2 (ctx512),33.7,"GPU, inference",,
+sdwpf,Chronos-2 (cov),258.8,"GPU, inference",,
+ndbc44025,Chronos-2 (ctx144),33.4,"GPU, inference",,
+ndbc44025,Chronos-2 (ctx512),84.4,"GPU, inference",,
+ndbc44025,Chronos-2 (cov),142.9,"GPU, inference",,
+nrelm2,Chronos-2 (ctx144),33.6,"GPU, inference",,
+nrelm2,Chronos-2 (ctx512),85.4,"GPU, inference",,
+nrelm2,Chronos-2 (cov),143.9,"GPU, inference",,

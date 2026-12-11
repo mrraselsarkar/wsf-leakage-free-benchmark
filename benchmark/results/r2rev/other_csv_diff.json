@@ -1,0 +1,40 @@
+{
+ "seasons": {
+  "n_changed_cells": 28,
+  "models": [
+   "Chronos-2+cov"
+  ]
+ },
+ "regimes": {
+  "n_changed_cells": 76,
+  "models": [
+   "Chronos-2+cov"
+  ]
+ },
+ "application": {
+  "n_changed_cells": 24,
+  "models": [
+   "Chronos-2+cov"
+  ]
+ },
+ "chronos_median": {
+  "n_changed_cells": 32,
+  "models": [
+   "Chronos-2+cov"
+  ]
+ },
+ "nwp_versions": {
+  "n_changed_cells": 0,
+  "models": []
+ },
+ "prob_metrics": {
+  "n_changed_cells": 0,
+  "models": []
+ },
+ "metrics_by_seed": {
+  "n_changed_cells": 64,
+  "models": [
+   "Chronos-2+cov"
+  ]
+ }
+}

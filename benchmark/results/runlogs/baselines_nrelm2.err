@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<project>\benchmark\code\run_baselines.py", line 277, in <module>
+    run(ds, parts)
+  File "<project>\benchmark\code\run_baselines.py", line 265, in run
+    nwp_models(name, times, ws, tr, va, te, (Xtr, Xva, Xte), Ytr, Yva, log)
+  File "<project>\benchmark\code\run_baselines.py", line 219, in nwp_models
+    lightgbm_point(Xtr_l, Ytr, Xva_l, Yva, Xte_l, log, "lgb_ifs", horizons=list(NWP_H)))
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<project>\benchmark\code\run_baselines.py", line 156, in lightgbm_point
+    out[:, j] = m.predict(Xte[j] if isinstance(Xte, list) else Xte)
+    ~~~^^^^^^
+ValueError: could not broadcast input array from shape (52416,) into shape (4,)

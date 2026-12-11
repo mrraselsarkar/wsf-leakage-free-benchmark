@@ -1,0 +1,1426 @@
+{
+ "cells": {
+  "kelmarsh|10 min": {
+   "best": "LightGBM-spatial",
+   "best_rmse": 0.673,
+   "best_skill": 7.2,
+   "best_skill_ci": [
+    5.8,
+    8.4
+   ],
+   "best_vs_clim": 77.2,
+   "best_vs_blend": 7.2,
+   "best_vs_blend_ci": [
+    5.8,
+    8.4
+   ],
+   "hist_best": "ARIMA",
+   "hist_best_rmse": 0.699,
+   "hist_skill": 3.7,
+   "hist_skill_ci": [
+    3.2,
+    4.1
+   ],
+   "hist_vs_clim": 76.3,
+   "hist_vs_blend": 3.6,
+   "hist_vs_blend_ci": [
+    3.3,
+    4.0
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 2.9,
+   "resid_vs_blend_ci": [
+    2.6,
+    3.3
+   ],
+   "blend_skill": 0.0,
+   "clim_skill": -306.3,
+   "mcs": [
+    "LSTM-spatial",
+    "LightGBM-spatial"
+   ],
+   "mcs_size": 2,
+   "mcs_size_b3": 2,
+   "mcs_size_b10": 2,
+   "n_candidates": 18,
+   "n_better": 15,
+   "n_sig_holm": 13,
+   "chronos_vs_hist_best": 0.9,
+   "chronos_vs_clim": -76.1,
+   "chronos_cov_vs_plain": 1.9,
+   "chronos_cov_vs_best": 2.9,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -76.1,
+   "leaky_direct_below_best": 41.1,
+   "leaky_direct_below_hist": 43.3,
+   "leaky_modes_below_best": 16.0,
+   "leaky_direct_vs_causal": 46.5,
+   "causal_vs_lstm": 5.8,
+   "causal_raw_vs_lstm": 0.4,
+   "causal_vs_pers": 2.1,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 5.9,
+    "LightGBM-dir": 0.4,
+    "LightGBM-neigh": 4.9
+   },
+   "spatial_vs_hist_best": 3.7,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 0.6923527442857782
+   },
+   "lgb_vs_res": {
+    "LightGBM": 0.715343351408489,
+    "LightGBM-res": 0.7041634153851359
+   }
+  },
+  "kelmarsh|1 h": {
+   "best": "LSTM-spatial",
+   "best_rmse": 1.164,
+   "best_skill": 8.2,
+   "best_skill_ci": [
+    7.6,
+    8.8
+   ],
+   "best_vs_clim": 60.5,
+   "best_vs_blend": 7.0,
+   "best_vs_blend_ci": [
+    6.5,
+    7.7
+   ],
+   "hist_best": "ARIMA",
+   "hist_best_rmse": 1.191,
+   "hist_skill": 6.1,
+   "hist_skill_ci": [
+    5.5,
+    6.7
+   ],
+   "hist_vs_clim": 59.6,
+   "hist_vs_blend": 4.9,
+   "hist_vs_blend_ci": [
+    4.4,
+    5.5
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 3.7,
+   "resid_vs_blend_ci": [
+    3.3,
+    4.3
+   ],
+   "blend_skill": 1.2,
+   "clim_skill": -132.5,
+   "mcs": [
+    "LSTM-spatial"
+   ],
+   "mcs_size": 1,
+   "mcs_size_b3": 1,
+   "mcs_size_b10": 2,
+   "n_candidates": 18,
+   "n_better": 16,
+   "n_sig_holm": 16,
+   "chronos_vs_hist_best": 2.8,
+   "chronos_vs_clim": -58.5,
+   "chronos_cov_vs_plain": 2.8,
+   "chronos_cov_vs_best": 2.2,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -59.2,
+   "leaky_direct_below_best": 56.0,
+   "leaky_direct_below_hist": 56.9,
+   "leaky_modes_below_best": 35.8,
+   "leaky_direct_vs_causal": 57.4,
+   "causal_vs_lstm": 1.0,
+   "causal_raw_vs_lstm": 0.3,
+   "causal_vs_pers": -5.1,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 3.6,
+    "LightGBM-dir": 1.2,
+    "LightGBM-neigh": 2.3
+   },
+   "spatial_vs_hist_best": 2.2,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 1.189568413359491
+   },
+   "lgb_vs_res": {
+    "LightGBM": 1.219841266779614,
+    "LightGBM-res": 1.2101567839577978
+   }
+  },
+  "kelmarsh|6 h": {
+   "best": "LSTM-spatial",
+   "best_rmse": 1.995,
+   "best_skill": 11.0,
+   "best_skill_ci": [
+    9.2,
+    12.3
+   ],
+   "best_vs_clim": 32.2,
+   "best_vs_blend": 5.4,
+   "best_vs_blend_ci": [
+    3.9,
+    6.9
+   ],
+   "hist_best": "VMD-LSTM-causal-raw",
+   "hist_best_rmse": 2.057,
+   "hist_skill": 8.2,
+   "hist_skill_ci": [
+    6.1,
+    9.9
+   ],
+   "hist_vs_clim": 30.1,
+   "hist_vs_blend": 2.4,
+   "hist_vs_blend_ci": [
+    1.3,
+    3.7
+   ],
+   "resid_best": "DLinear-res",
+   "resid_vs_blend": 1.0,
+   "resid_vs_blend_ci": [
+    0.7,
+    1.4
+   ],
+   "blend_skill": 5.9,
+   "clim_skill": -31.3,
+   "mcs": [
+    "DLinear",
+    "LSTM-spatial",
+    "LightGBM-spatial"
+   ],
+   "mcs_size": 3,
+   "mcs_size_b3": 4,
+   "mcs_size_b10": 8,
+   "n_candidates": 18,
+   "n_better": 15,
+   "n_sig_holm": 15,
+   "chronos_vs_hist_best": 10.2,
+   "chronos_vs_clim": -23.0,
+   "chronos_cov_vs_plain": 6.0,
+   "chronos_cov_vs_best": 6.8,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -27.3,
+   "leaky_direct_below_best": 43.0,
+   "leaky_direct_below_hist": 44.7,
+   "leaky_modes_below_best": 20.7,
+   "leaky_direct_vs_causal": 44.9,
+   "causal_vs_lstm": -0.1,
+   "causal_raw_vs_lstm": -0.4,
+   "causal_vs_pers": -7.9,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 3.0,
+    "LightGBM-dir": 2.7,
+    "LightGBM-neigh": 1.8
+   },
+   "spatial_vs_hist_best": 3.0,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 2.13152652634946
+   },
+   "lgb_vs_res": {
+    "LightGBM": 2.131057121224392,
+    "LightGBM-res": 2.1082715127696265
+   }
+  },
+  "kelmarsh|24 h": {
+   "best": "LSTM-spatial",
+   "best_rmse": 2.711,
+   "best_skill": 17.8,
+   "best_skill_ci": [
+    14.6,
+    21.1
+   ],
+   "best_vs_clim": 8.2,
+   "best_vs_blend": 2.1,
+   "best_vs_blend_ci": [
+    -0.4,
+    4.3
+   ],
+   "hist_best": "LightGBM-res",
+   "hist_best_rmse": 2.768,
+   "hist_skill": 16.1,
+   "hist_skill_ci": [
+    12.5,
+    20.1
+   ],
+   "hist_vs_clim": 6.2,
+   "hist_vs_blend": 0.0,
+   "hist_vs_blend_ci": [
+    -0.7,
+    0.8
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 0.0,
+   "resid_vs_blend_ci": [
+    -0.7,
+    0.8
+   ],
+   "blend_skill": 16.0,
+   "clim_skill": 10.5,
+   "mcs": [
+    "Blend",
+    "CNN-LSTM",
+    "DLinear",
+    "DLinear-res",
+    "LSTM",
+    "LSTM-res",
+    "LSTM-spatial",
+    "LightGBM-res",
+    "LightGBM-spatial",
+    "VMD-LSTM-causal",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 11,
+   "mcs_size_b3": 11,
+   "mcs_size_b10": 12,
+   "n_candidates": 18,
+   "n_better": 16,
+   "n_sig_holm": 16,
+   "chronos_vs_hist_best": 20.0,
+   "chronos_vs_clim": 12.5,
+   "chronos_cov_vs_plain": 9.4,
+   "chronos_cov_vs_best": 11.0,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": 3.1,
+   "leaky_direct_below_best": 9.8,
+   "leaky_direct_below_hist": 11.6,
+   "leaky_modes_below_best": 5.4,
+   "leaky_direct_vs_causal": 11.9,
+   "causal_vs_lstm": 0.1,
+   "causal_raw_vs_lstm": 0.0,
+   "causal_vs_pers": -15.8,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 2.0,
+    "LightGBM-dir": 1.3,
+    "LightGBM-neigh": 1.5
+   },
+   "spatial_vs_hist_best": 2.1,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 3.008861690583213
+   },
+   "lgb_vs_res": {
+    "LightGBM": 2.8484454321559407,
+    "LightGBM-res": 2.7684542066952664
+   }
+  },
+  "sdwpf|10 min": {
+   "best": "LightGBM-spatial",
+   "best_rmse": 0.282,
+   "best_skill": 17.9,
+   "best_skill_ci": [
+    14.0,
+    21.0
+   ],
+   "best_vs_clim": 91.9,
+   "best_vs_blend": 20.8,
+   "best_vs_blend_ci": [
+    17.2,
+    23.7
+   ],
+   "hist_best": "CNN-LSTM",
+   "hist_best_rmse": 0.294,
+   "hist_skill": 14.3,
+   "hist_skill_ci": [
+    11.9,
+    16.9
+   ],
+   "hist_vs_clim": 91.5,
+   "hist_vs_blend": 17.3,
+   "hist_vs_blend_ci": [
+    15.0,
+    20.1
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 14.3,
+   "resid_vs_blend_ci": [
+    12.4,
+    16.7
+   ],
+   "blend_skill": -3.7,
+   "clim_skill": -910.7,
+   "mcs": [
+    "LSTM-spatial",
+    "LightGBM-spatial"
+   ],
+   "mcs_size": 2,
+   "mcs_size_b3": 2,
+   "mcs_size_b10": 2,
+   "n_candidates": 18,
+   "n_better": 14,
+   "n_sig_holm": 14,
+   "chronos_vs_hist_best": 6.4,
+   "chronos_vs_clim": -91.0,
+   "chronos_cov_vs_plain": 0.6,
+   "chronos_cov_vs_best": 10.4,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -91.0,
+   "leaky_direct_below_best": 33.1,
+   "leaky_direct_below_hist": 35.9,
+   "leaky_modes_below_best": -26.1,
+   "leaky_direct_vs_causal": 56.2,
+   "causal_vs_lstm": 43.5,
+   "causal_raw_vs_lstm": 0.1,
+   "causal_vs_pers": 25.5,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 9.9,
+    "LightGBM-dir": -0.0,
+    "LightGBM-neigh": 8.8
+   },
+   "spatial_vs_hist_best": 4.2,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 0.3107508613538479
+   },
+   "lgb_vs_res": {
+    "LightGBM": 0.312285766346117,
+    "LightGBM-res": 0.3047957040288293
+   }
+  },
+  "sdwpf|1 h": {
+   "best": "LightGBM-spatial",
+   "best_rmse": 1.107,
+   "best_skill": 6.2,
+   "best_skill_ci": [
+    3.4,
+    8.6
+   ],
+   "best_vs_clim": 68.0,
+   "best_vs_blend": 6.9,
+   "best_vs_blend_ci": [
+    4.8,
+    8.7
+   ],
+   "hist_best": "CNN-LSTM",
+   "hist_best_rmse": 1.139,
+   "hist_skill": 3.6,
+   "hist_skill_ci": [
+    2.3,
+    4.7
+   ],
+   "hist_vs_clim": 67.1,
+   "hist_vs_blend": 4.2,
+   "hist_vs_blend_ci": [
+    3.4,
+    5.0
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 3.9,
+   "resid_vs_blend_ci": [
+    3.2,
+    4.7
+   ],
+   "blend_skill": -0.7,
+   "clim_skill": -192.9,
+   "mcs": [
+    "ARIMA",
+    "CNN-LSTM",
+    "Chronos-2 (ctx 512)",
+    "Chronos-2+cov",
+    "DLinear",
+    "LSTM-spatial",
+    "LightGBM",
+    "LightGBM-res",
+    "LightGBM-spatial",
+    "PatchTST",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 11,
+   "mcs_size_b3": 11,
+   "mcs_size_b10": 11,
+   "n_candidates": 18,
+   "n_better": 14,
+   "n_sig_holm": 10,
+   "chronos_vs_hist_best": 0.3,
+   "chronos_vs_clim": -67.0,
+   "chronos_cov_vs_plain": 0.7,
+   "chronos_cov_vs_best": 2.4,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -66.6,
+   "leaky_direct_below_best": 68.8,
+   "leaky_direct_below_hist": 69.6,
+   "leaky_modes_below_best": 37.4,
+   "leaky_direct_vs_causal": 70.9,
+   "causal_vs_lstm": 3.2,
+   "causal_raw_vs_lstm": -0.7,
+   "causal_vs_pers": 0.6,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 3.3,
+    "LightGBM-dir": 1.9,
+    "LightGBM-neigh": 2.4
+   },
+   "spatial_vs_hist_best": 2.8,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 1.133561263063129
+   },
+   "lgb_vs_res": {
+    "LightGBM": 1.1455502851190016,
+    "LightGBM-res": 1.1424458049899144
+   }
+  },
+  "sdwpf|6 h": {
+   "best": "LightGBM-spatial",
+   "best_rmse": 2.61,
+   "best_skill": 11.3,
+   "best_skill_ci": [
+    4.6,
+    17.6
+   ],
+   "best_vs_clim": 24.1,
+   "best_vs_blend": 5.1,
+   "best_vs_blend_ci": [
+    1.0,
+    8.4
+   ],
+   "hist_best": "ARIMA",
+   "hist_best_rmse": 2.643,
+   "hist_skill": 10.3,
+   "hist_skill_ci": [
+    6.9,
+    13.1
+   ],
+   "hist_vs_clim": 23.2,
+   "hist_vs_blend": 3.9,
+   "hist_vs_blend_ci": [
+    0.8,
+    7.1
+   ],
+   "resid_best": "DLinear-res",
+   "resid_vs_blend": 1.2,
+   "resid_vs_blend_ci": [
+    -0.7,
+    3.0
+   ],
+   "blend_skill": 6.6,
+   "clim_skill": -16.8,
+   "mcs": [
+    "ARIMA",
+    "Blend",
+    "CNN-LSTM",
+    "Chronos-2 (ctx 512)",
+    "Chronos-2+cov",
+    "DLinear",
+    "DLinear-res",
+    "LSTM",
+    "LSTM-res",
+    "LSTM-spatial",
+    "LightGBM",
+    "LightGBM-res",
+    "LightGBM-spatial",
+    "VMD-LSTM-causal",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 15,
+   "mcs_size_b3": 15,
+   "mcs_size_b10": 15,
+   "n_candidates": 18,
+   "n_better": 16,
+   "n_sig_holm": 5,
+   "chronos_vs_hist_best": 4.1,
+   "chronos_vs_clim": -20.0,
+   "chronos_cov_vs_plain": 1.3,
+   "chronos_cov_vs_best": 4.0,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -16.7,
+   "leaky_direct_below_best": 61.5,
+   "leaky_direct_below_hist": 62.0,
+   "leaky_modes_below_best": 30.4,
+   "leaky_direct_vs_causal": 62.9,
+   "causal_vs_lstm": -0.2,
+   "causal_raw_vs_lstm": -0.5,
+   "causal_vs_pers": -7.9,
+   "deep_sig": [],
+   "spatial": {
+    "LightGBM-spatial": 6.2,
+    "LightGBM-dir": 6.3,
+    "LightGBM-neigh": 1.7
+   },
+   "spatial_vs_hist_best": 1.2,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 2.7151273969981617
+   },
+   "lgb_vs_res": {
+    "LightGBM": 2.783678670292002,
+    "LightGBM-res": 2.7519152780946463
+   }
+  },
+  "sdwpf|24 h": {
+   "best": "CNN-LSTM",
+   "best_rmse": 3.316,
+   "best_skill": 20.4,
+   "best_skill_ci": [
+    15.2,
+    24.9
+   ],
+   "best_vs_clim": 3.5,
+   "best_vs_blend": 0.2,
+   "best_vs_blend_ci": [
+    -2.9,
+    2.9
+   ],
+   "hist_best": "CNN-LSTM",
+   "hist_best_rmse": 3.316,
+   "hist_skill": 20.4,
+   "hist_skill_ci": [
+    15.2,
+    24.9
+   ],
+   "hist_vs_clim": 3.5,
+   "hist_vs_blend": 0.2,
+   "hist_vs_blend_ci": [
+    -2.9,
+    2.9
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 0.1,
+   "resid_vs_blend_ci": [
+    -0.3,
+    0.4
+   ],
+   "blend_skill": 20.2,
+   "clim_skill": 17.5,
+   "mcs": [
+    "ARIMA",
+    "Blend",
+    "CNN-LSTM",
+    "Climatology",
+    "DLinear",
+    "DLinear-res",
+    "LSTM",
+    "LSTM-res",
+    "LSTM-spatial",
+    "LightGBM",
+    "LightGBM-res",
+    "LightGBM-spatial",
+    "VMD-LSTM-causal",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 14,
+   "mcs_size_b3": 14,
+   "mcs_size_b10": 14,
+   "n_candidates": 18,
+   "n_better": 17,
+   "n_sig_holm": 17,
+   "chronos_vs_hist_best": 13.6,
+   "chronos_vs_clim": 9.6,
+   "chronos_cov_vs_plain": 1.2,
+   "chronos_cov_vs_best": 12.2,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": 11.0,
+   "leaky_direct_below_best": 3.3,
+   "leaky_direct_below_hist": 3.3,
+   "leaky_modes_below_best": 4.3,
+   "leaky_direct_vs_causal": 3.5,
+   "causal_vs_lstm": -0.2,
+   "causal_raw_vs_lstm": 0.2,
+   "causal_vs_pers": -20.3,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": 0.6,
+    "LightGBM-dir": -5.8,
+    "LightGBM-neigh": 0.2
+   },
+   "spatial_vs_hist_best": -0.0,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 3.71901377309288
+   },
+   "lgb_vs_res": {
+    "LightGBM": 3.400966927841222,
+    "LightGBM-res": 3.321889659015114
+   }
+  },
+  "ndbc44025|10 min": {
+   "best": "LSTM",
+   "best_rmse": 0.465,
+   "best_skill": 0.2,
+   "best_skill_ci": [
+    -0.4,
+    0.7
+   ],
+   "best_vs_clim": 86.3,
+   "best_vs_blend": 0.9,
+   "best_vs_blend_ci": [
+    0.3,
+    1.5
+   ],
+   "hist_best": "LSTM",
+   "hist_best_rmse": 0.465,
+   "hist_skill": 0.2,
+   "hist_skill_ci": [
+    -0.4,
+    0.7
+   ],
+   "hist_vs_clim": 86.3,
+   "hist_vs_blend": 0.9,
+   "hist_vs_blend_ci": [
+    0.3,
+    1.5
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 0.4,
+   "resid_vs_blend_ci": [
+    0.3,
+    0.5
+   ],
+   "blend_skill": -0.7,
+   "clim_skill": -627.7,
+   "mcs": [
+    "ARIMA",
+    "Blend",
+    "CNN-LSTM",
+    "Chronos-2 (ctx 512)",
+    "Chronos-2+cov",
+    "DLinear",
+    "LSTM",
+    "LSTM-res",
+    "LightGBM-res",
+    "PatchTST",
+    "Persistence",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 12,
+   "mcs_size_b3": 12,
+   "mcs_size_b10": 12,
+   "n_candidates": 16,
+   "n_better": 1,
+   "n_sig_holm": 0,
+   "chronos_vs_hist_best": 1.5,
+   "chronos_vs_clim": -86.1,
+   "chronos_cov_vs_plain": 0.1,
+   "chronos_cov_vs_best": 1.4,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -86.2,
+   "leaky_direct_below_best": 21.3,
+   "leaky_direct_below_hist": 21.3,
+   "leaky_modes_below_best": -4.7,
+   "leaky_direct_vs_causal": 34.2,
+   "causal_vs_lstm": 19.7,
+   "causal_raw_vs_lstm": 1.8,
+   "causal_vs_pers": 19.4,
+   "deep_sig": [],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 0.471461286801619
+   },
+   "lgb_vs_res": {
+    "LightGBM": 0.5834534925144138,
+    "LightGBM-res": 0.467447670282307
+   }
+  },
+  "ndbc44025|1 h": {
+   "best": "Chronos-2+cov",
+   "best_rmse": 1.007,
+   "best_skill": 8.5,
+   "best_skill_ci": [
+    7.7,
+    9.3
+   ],
+   "best_vs_clim": 70.3,
+   "best_vs_blend": 7.9,
+   "best_vs_blend_ci": [
+    6.9,
+    9.0
+   ],
+   "hist_best": "LSTM-res",
+   "hist_best_rmse": 1.09,
+   "hist_skill": 0.9,
+   "hist_skill_ci": [
+    0.3,
+    1.5
+   ],
+   "hist_vs_clim": 67.9,
+   "hist_vs_blend": 0.3,
+   "hist_vs_blend_ci": [
+    0.2,
+    0.5
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 0.3,
+   "resid_vs_blend_ci": [
+    0.2,
+    0.5
+   ],
+   "blend_skill": 0.6,
+   "clim_skill": -208.3,
+   "mcs": [
+    "Chronos-2+cov"
+   ],
+   "mcs_size": 1,
+   "mcs_size_b3": 1,
+   "mcs_size_b10": 1,
+   "n_candidates": 16,
+   "n_better": 9,
+   "n_sig_holm": 2,
+   "chronos_vs_hist_best": 1.2,
+   "chronos_vs_clim": -67.5,
+   "chronos_cov_vs_plain": 8.7,
+   "chronos_cov_vs_best": 0.0,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -67.5,
+   "leaky_direct_below_best": 54.8,
+   "leaky_direct_below_hist": 58.3,
+   "leaky_modes_below_best": 22.3,
+   "leaky_direct_vs_causal": 59.4,
+   "causal_vs_lstm": 2.8,
+   "causal_raw_vs_lstm": 0.4,
+   "causal_vs_pers": 1.8,
+   "deep_sig": [],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 1.0070093252370842
+   },
+   "lgb_vs_res": {
+    "LightGBM": 1.2842120081456856,
+    "LightGBM-res": 1.09169946581337
+   }
+  },
+  "ndbc44025|6 h": {
+   "best": "AIFS-MOS+blend",
+   "best_rmse": 1.446,
+   "best_skill": 45.3,
+   "best_skill_ci": [
+    42.2,
+    48.1
+   ],
+   "best_vs_clim": 57.4,
+   "best_vs_blend": 41.1,
+   "best_vs_blend_ci": [
+    37.8,
+    44.5
+   ],
+   "hist_best": "LSTM-res",
+   "hist_best_rmse": 2.427,
+   "hist_skill": 8.2,
+   "hist_skill_ci": [
+    5.9,
+    10.2
+   ],
+   "hist_vs_clim": 28.4,
+   "hist_vs_blend": 1.1,
+   "hist_vs_blend_ci": [
+    0.5,
+    1.8
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 1.1,
+   "resid_vs_blend_ci": [
+    0.5,
+    1.8
+   ],
+   "blend_skill": 7.2,
+   "clim_skill": -28.3,
+   "mcs": [
+    "AIFS-MOS+blend"
+   ],
+   "mcs_size": 1,
+   "mcs_size_b3": 1,
+   "mcs_size_b10": 1,
+   "n_candidates": 21,
+   "n_better": 18,
+   "n_sig_holm": 16,
+   "chronos_vs_hist_best": 7.7,
+   "chronos_vs_clim": -22.9,
+   "chronos_cov_vs_plain": 37.9,
+   "chronos_cov_vs_best": 12.4,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -24.3,
+   "leaky_direct_below_best": 11.6,
+   "leaky_direct_below_hist": 47.4,
+   "leaky_modes_below_best": -24.2,
+   "leaky_direct_vs_causal": 48.6,
+   "causal_vs_lstm": -0.9,
+   "causal_raw_vs_lstm": -1.0,
+   "causal_vs_pers": -6.0,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": 1.6288499872672435,
+    "AIFS-MOS": 1.487827565227207,
+    "AIFS-MOS+blend": 1.445952466722762,
+    "LightGBM+IFS": 1.658807773886643,
+    "LightGBM+AIFS": 1.6770431529378655,
+    "IFS-raw": 1.6738399033475415,
+    "AIFS-raw": 1.4629937157052164,
+    "Chronos-2+cov": 1.6247374992801409
+   },
+   "lgb_vs_res": {
+    "LightGBM": 2.672608625510017,
+    "LightGBM-res": 2.458869900262705
+   }
+  },
+  "ndbc44025|24 h": {
+   "best": "AIFS-MOS+blend",
+   "best_rmse": 1.641,
+   "best_skill": 61.0,
+   "best_skill_ci": [
+    58.0,
+    63.6
+   ],
+   "best_vs_clim": 51.5,
+   "best_vs_blend": 50.3,
+   "best_vs_blend_ci": [
+    46.0,
+    54.7
+   ],
+   "hist_best": "LSTM-res",
+   "hist_best_rmse": 3.293,
+   "hist_skill": 21.8,
+   "hist_skill_ci": [
+    17.9,
+    25.2
+   ],
+   "hist_vs_clim": 2.7,
+   "hist_vs_blend": 0.2,
+   "hist_vs_blend_ci": [
+    -0.0,
+    0.4
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 0.2,
+   "resid_vs_blend_ci": [
+    -0.0,
+    0.4
+   ],
+   "blend_skill": 21.6,
+   "clim_skill": 19.6,
+   "mcs": [
+    "AIFS-MOS",
+    "AIFS-MOS+blend"
+   ],
+   "mcs_size": 2,
+   "mcs_size_b3": 2,
+   "mcs_size_b10": 2,
+   "n_candidates": 21,
+   "n_better": 20,
+   "n_sig_holm": 20,
+   "chronos_vs_hist_best": 22.8,
+   "chronos_vs_clim": 19.5,
+   "chronos_cov_vs_plain": 53.3,
+   "chronos_cov_vs_best": 15.2,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": 11.7,
+   "leaky_direct_below_best": -64.4,
+   "leaky_direct_below_hist": 18.1,
+   "leaky_modes_below_best": -75.2,
+   "leaky_direct_vs_causal": 23.7,
+   "causal_vs_lstm": -0.2,
+   "causal_raw_vs_lstm": -0.1,
+   "causal_vs_pers": -16.0,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": 1.875342064032676,
+    "AIFS-MOS": 1.658755840520246,
+    "AIFS-MOS+blend": 1.6406511839759073,
+    "LightGBM+IFS": 2.24270172576141,
+    "LightGBM+AIFS": 1.907372316765084,
+    "IFS-raw": 1.9520385578091533,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 1.889605115858259
+   },
+   "lgb_vs_res": {
+    "LightGBM": 3.83005695549758,
+    "LightGBM-res": 3.3127709700724104
+   }
+  },
+  "nrelm2|10 min": {
+   "best": "ARIMA",
+   "best_rmse": 1.187,
+   "best_skill": 1.9,
+   "best_skill_ci": [
+    1.6,
+    2.2
+   ],
+   "best_vs_clim": 69.5,
+   "best_vs_blend": 1.6,
+   "best_vs_blend_ci": [
+    1.4,
+    1.8
+   ],
+   "hist_best": "ARIMA",
+   "hist_best_rmse": 1.187,
+   "hist_skill": 1.9,
+   "hist_skill_ci": [
+    1.6,
+    2.2
+   ],
+   "hist_vs_clim": 69.5,
+   "hist_vs_blend": 1.6,
+   "hist_vs_blend_ci": [
+    1.4,
+    1.8
+   ],
+   "resid_best": "LightGBM-res",
+   "resid_vs_blend": 1.1,
+   "resid_vs_blend_ci": [
+    0.8,
+    1.4
+   ],
+   "blend_skill": 0.3,
+   "clim_skill": -221.8,
+   "mcs": [
+    "ARIMA",
+    "CNN-LSTM",
+    "DLinear",
+    "LSTM",
+    "LightGBM",
+    "LightGBM-res",
+    "PatchTST",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 8,
+   "mcs_size_b3": 8,
+   "mcs_size_b10": 8,
+   "n_candidates": 16,
+   "n_better": 11,
+   "n_sig_holm": 9,
+   "chronos_vs_hist_best": 2.4,
+   "chronos_vs_clim": -68.8,
+   "chronos_cov_vs_plain": 0.3,
+   "chronos_cov_vs_best": 2.0,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -69.3,
+   "leaky_direct_below_best": 49.7,
+   "leaky_direct_below_hist": 49.7,
+   "leaky_modes_below_best": 27.1,
+   "leaky_direct_vs_causal": 53.8,
+   "causal_vs_lstm": 8.5,
+   "causal_raw_vs_lstm": 0.4,
+   "causal_vs_pers": 6.7,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 1.2114065139232448
+   },
+   "lgb_vs_res": {
+    "LightGBM": 1.1960942132078345,
+    "LightGBM-res": 1.192855139247202
+   }
+  },
+  "nrelm2|1 h": {
+   "best": "VMD-LSTM-causal-raw",
+   "best_rmse": 2.483,
+   "best_skill": 8.4,
+   "best_skill_ci": [
+    7.5,
+    9.4
+   ],
+   "best_vs_clim": 36.3,
+   "best_vs_blend": 3.2,
+   "best_vs_blend_ci": [
+    2.6,
+    3.8
+   ],
+   "hist_best": "VMD-LSTM-causal-raw",
+   "hist_best_rmse": 2.483,
+   "hist_skill": 8.4,
+   "hist_skill_ci": [
+    7.5,
+    9.4
+   ],
+   "hist_vs_clim": 36.3,
+   "hist_vs_blend": 3.2,
+   "hist_vs_blend_ci": [
+    2.6,
+    3.8
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 1.8,
+   "resid_vs_blend_ci": [
+    1.3,
+    2.4
+   ],
+   "blend_skill": 5.4,
+   "clim_skill": -43.7,
+   "mcs": [
+    "ARIMA",
+    "CNN-LSTM",
+    "DLinear",
+    "LightGBM",
+    "VMD-LSTM-causal",
+    "VMD-LSTM-causal-raw"
+   ],
+   "mcs_size": 6,
+   "mcs_size_b3": 6,
+   "mcs_size_b10": 4,
+   "n_candidates": 16,
+   "n_better": 14,
+   "n_sig_holm": 14,
+   "chronos_vs_hist_best": 3.3,
+   "chronos_vs_clim": -34.1,
+   "chronos_cov_vs_plain": 1.0,
+   "chronos_cov_vs_best": 2.3,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -35.4,
+   "leaky_direct_below_best": 64.6,
+   "leaky_direct_below_hist": 64.6,
+   "leaky_modes_below_best": 48.2,
+   "leaky_direct_vs_causal": 64.9,
+   "causal_vs_lstm": -0.1,
+   "causal_raw_vs_lstm": -0.8,
+   "causal_vs_pers": -7.8,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": NaN,
+    "AIFS-MOS": NaN,
+    "AIFS-MOS+blend": NaN,
+    "LightGBM+IFS": NaN,
+    "LightGBM+AIFS": NaN,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 2.5390283522969197
+   },
+   "lgb_vs_res": {
+    "LightGBM": 2.503457668840055,
+    "LightGBM-res": 2.518958345141902
+   }
+  },
+  "nrelm2|6 h": {
+   "best": "LightGBM+AIFS",
+   "best_rmse": 3.233,
+   "best_skill": 22.6,
+   "best_skill_ci": [
+    20.6,
+    24.6
+   ],
+   "best_vs_clim": 17.0,
+   "best_vs_blend": 8.6,
+   "best_vs_blend_ci": [
+    6.3,
+    11.0
+   ],
+   "hist_best": "VMD-LSTM-causal",
+   "hist_best_rmse": 3.456,
+   "hist_skill": 17.3,
+   "hist_skill_ci": [
+    15.6,
+    19.1
+   ],
+   "hist_vs_clim": 11.3,
+   "hist_vs_blend": 2.3,
+   "hist_vs_blend_ci": [
+    1.3,
+    3.4
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 1.6,
+   "resid_vs_blend_ci": [
+    1.1,
+    2.1
+   ],
+   "blend_skill": 15.3,
+   "clim_skill": 6.8,
+   "mcs": [
+    "AIFS-MOS+blend",
+    "LightGBM+AIFS",
+    "LightGBM+IFS"
+   ],
+   "mcs_size": 3,
+   "mcs_size_b3": 3,
+   "mcs_size_b10": 3,
+   "n_candidates": 21,
+   "n_better": 20,
+   "n_sig_holm": 20,
+   "chronos_vs_hist_best": 5.6,
+   "chronos_vs_clim": -6.3,
+   "chronos_cov_vs_plain": 3.5,
+   "chronos_cov_vs_best": 8.9,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": -7.9,
+   "leaky_direct_below_best": 40.6,
+   "leaky_direct_below_hist": 44.4,
+   "leaky_modes_below_best": 20.0,
+   "leaky_direct_vs_causal": 44.4,
+   "causal_vs_lstm": -1.1,
+   "causal_raw_vs_lstm": -1.0,
+   "causal_vs_pers": -17.3,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": 3.569276893279756,
+    "AIFS-MOS": 3.40762906469469,
+    "AIFS-MOS+blend": 3.273349607123094,
+    "LightGBM+IFS": 3.298843173844347,
+    "LightGBM+AIFS": 3.2326253103997544,
+    "IFS-raw": 4.538861385925728,
+    "AIFS-raw": 4.819241483481685,
+    "Chronos-2+cov": 3.521785354412886
+   },
+   "lgb_vs_res": {
+    "LightGBM": 3.50496606528849,
+    "LightGBM-res": 3.5165193133516413
+   }
+  },
+  "nrelm2|24 h": {
+   "best": "LightGBM+AIFS",
+   "best_rmse": 3.442,
+   "best_skill": 31.3,
+   "best_skill_ci": [
+    28.0,
+    34.4
+   ],
+   "best_vs_clim": 11.6,
+   "best_vs_blend": 10.6,
+   "best_vs_blend_ci": [
+    7.7,
+    13.4
+   ],
+   "hist_best": "VMD-LSTM-causal-raw",
+   "hist_best_rmse": 3.817,
+   "hist_skill": 23.8,
+   "hist_skill_ci": [
+    20.8,
+    26.6
+   ],
+   "hist_vs_clim": 2.0,
+   "hist_vs_blend": 0.9,
+   "hist_vs_blend_ci": [
+    -0.6,
+    2.4
+   ],
+   "resid_best": "LSTM-res",
+   "resid_vs_blend": 0.1,
+   "resid_vs_blend_ci": [
+    -0.0,
+    0.3
+   ],
+   "blend_skill": 23.2,
+   "clim_skill": 22.2,
+   "mcs": [
+    "AIFS-MOS",
+    "AIFS-MOS+blend",
+    "LightGBM+AIFS",
+    "LightGBM+IFS"
+   ],
+   "mcs_size": 4,
+   "mcs_size_b3": 4,
+   "mcs_size_b10": 4,
+   "n_candidates": 21,
+   "n_better": 20,
+   "n_sig_holm": 20,
+   "chronos_vs_hist_best": 14.0,
+   "chronos_vs_clim": 11.7,
+   "chronos_cov_vs_plain": 11.4,
+   "chronos_cov_vs_best": 12.0,
+   "chronos512_better_144": true,
+   "patchtst_vs_clim": 5.4,
+   "leaky_direct_below_best": -10.2,
+   "leaky_direct_below_hist": 0.6,
+   "leaky_modes_below_best": -9.7,
+   "leaky_direct_vs_causal": 0.6,
+   "causal_vs_lstm": -0.2,
+   "causal_raw_vs_lstm": -0.2,
+   "causal_vs_pers": -23.8,
+   "deep_sig": [
+    "LSTM",
+    "CNN-LSTM",
+    "DLinear",
+    "PatchTST"
+   ],
+   "spatial": {
+    "LightGBM-spatial": NaN,
+    "LightGBM-dir": NaN,
+    "LightGBM-neigh": NaN
+   },
+   "spatial_vs_hist_best": NaN,
+   "nwp": {
+    "IFS-MOS": 3.623167601372089,
+    "AIFS-MOS": 3.4458198929913504,
+    "AIFS-MOS+blend": 3.4650789737237475,
+    "LightGBM+IFS": 3.564560823401492,
+    "LightGBM+AIFS": 3.441810882551348,
+    "IFS-raw": NaN,
+    "AIFS-raw": NaN,
+    "Chronos-2+cov": 3.8551149587010234
+   },
+   "lgb_vs_res": {
+    "LightGBM": 3.8748796733088233,
+    "LightGBM-res": 3.85072541477697
+   }
+  }
+ },
+ "max_seed_sd": 0.081,
+ "best_counts": {
+  "LightGBM-spatial": 4,
+  "LSTM-spatial": 3,
+  "CNN-LSTM": 1,
+  "LSTM": 1,
+  "Chronos-2+cov": 1,
+  "AIFS-MOS+blend": 2,
+  "ARIMA": 1,
+  "VMD-LSTM-causal-raw": 1,
+  "LightGBM+AIFS": 2
+ },
+ "chronos_512_better_cells": 16
+}

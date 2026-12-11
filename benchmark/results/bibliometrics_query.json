@@ -1,0 +1,14 @@
+{
+ "source": "OpenAlex API (https://api.openalex.org)",
+ "retrieved": "2026-11-24",
+ "field": "title_and_abstract.search",
+ "types": "article|review",
+ "years": "2010-2026",
+ "queries": {
+  "All wind forecasting": "(\"wind speed\" OR \"wind power\") AND (forecasting OR prediction OR forecast)",
+  "Deep learning": "(\"wind speed\" OR \"wind power\") AND (forecasting OR prediction OR forecast) AND (LSTM OR \"deep learning\" OR transformer OR \"neural network\")",
+  "Decomposition hybrids": "(\"wind speed\" OR \"wind power\") AND (forecasting OR prediction OR forecast) AND (VMD OR EMD OR CEEMDAN OR \"mode decomposition\" OR wavelet)",
+  "Probabilistic": "(\"wind speed\" OR \"wind power\") AND (forecasting OR prediction OR forecast) AND (probabilistic OR quantile OR \"prediction interval\" OR \"uncertainty quantification\")",
+  "Foundation models and LLMs": "(\"wind speed\" OR \"wind power\") AND (forecasting OR prediction OR forecast) AND (\"foundation model\" OR \"large language model\" OR \"pre-trained model\")"
+ }
+}

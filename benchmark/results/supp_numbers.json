@@ -1,0 +1,20 @@
+{
+ "max_seed_sd_leakfree": 0.081,
+ "n_mae_best_differs": 7,
+ "mae_diff_cells": [
+  "sdwpf 1",
+  "sdwpf 6",
+  "sdwpf 36",
+  "sdwpf 144",
+  "ndbc44025 1",
+  "nrelm2 36",
+  "nrelm2 144"
+ ],
+ "mae_winners_in_those_cells": [
+  "Chronos-2+cov",
+  "DLinear-res",
+  "LSTM-spatial",
+  "LightGBM+IFS",
+  "Persistence"
+ ]
+}

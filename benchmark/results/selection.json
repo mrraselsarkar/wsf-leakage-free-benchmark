@@ -1,0 +1,29 @@
+{
+ "rule": "per horizon, lower validation MSE (standardised) averaged over seeds and datasets",
+ "datasets": [
+  "kelmarsh",
+  "ndbc44025",
+  "nrelm2",
+  "sdwpf"
+ ],
+ "choice": {
+  "10 min": "PatchTST-last",
+  "1 h": "PatchTST-last",
+  "6 h": "PatchTST-last",
+  "24 h": "PatchTST-last"
+ },
+ "val_mse": {
+  "PatchTST-mean": [
+   0.05807,
+   0.29171,
+   0.96408,
+   1.68465
+  ],
+  "PatchTST-last": [
+   0.05644,
+   0.29137,
+   0.964,
+   1.67608
+  ]
+ }
+}

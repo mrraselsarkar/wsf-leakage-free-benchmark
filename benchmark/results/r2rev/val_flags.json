@@ -1,0 +1,14 @@
+{
+ "ARIMA": "clean (parameters and order from the training period only)",
+ "LightGBM": "optimistic (early stopping on the validation period)",
+ "LightGBM-res": "optimistic (early stopping on validation; blend and climatology features fitted on training plus validation)",
+ "LightGBM-spatial": "optimistic (early stopping on the validation period)",
+ "LightGBM+IFS": "optimistic (early stopping on the validation period)",
+ "LightGBM+AIFS": "optimistic (early stopping on the validation period)",
+ "IFS-MOS": "clean (least squares on training origins; climatology fallback where NWP is missing)",
+ "AIFS-MOS": "clean (least squares on training origins; climatology fallback where NWP is missing)",
+ "IFS-MOS+blend": "slightly optimistic (blend coefficient fitted on training plus validation)",
+ "AIFS-MOS+blend": "slightly optimistic (blend coefficient fitted on training plus validation)",
+ "Chronos-2 (ctx 512)": "clean (zero-shot)",
+ "Chronos-2+cov": "clean (zero-shot)"
+}

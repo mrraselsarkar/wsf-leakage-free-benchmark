@@ -1,0 +1,53 @@
+{
+ "model_id": "amazon/chronos-2",
+ "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+ "kelmarsh__ctx144": {
+  "n_test": 49399,
+  "sec": 32.2
+ },
+ "kelmarsh__ctx512": {
+  "n_test": 49399,
+  "sec": 81.5
+ },
+ "kelmarsh__cov": {
+  "n_test": 49399,
+  "sec": 537.1
+ },
+ "sdwpf__ctx144": {
+  "n_test": 20919,
+  "sec": 13.3
+ },
+ "sdwpf__ctx512": {
+  "n_test": 20919,
+  "sec": 33.7
+ },
+ "sdwpf__cov": {
+  "n_test": 20919,
+  "sec": 258.8
+ },
+ "ndbc44025__ctx144": {
+  "n_test": 52016,
+  "sec": 33.4
+ },
+ "ndbc44025__ctx512": {
+  "n_test": 52016,
+  "sec": 84.4
+ },
+ "ndbc44025__cov": {
+  "n_test": 52016,
+  "sec": 142.9
+ },
+ "nrelm2__ctx144": {
+  "n_test": 52416,
+  "sec": 33.6
+ },
+ "nrelm2__ctx512": {
+  "n_test": 52416,
+  "sec": 85.4
+ },
+ "nrelm2__cov": {
+  "n_test": 52416,
+  "sec": 143.9
+ },
+ "cov_rerun_note": "Chronos-2+cov times restored to the first run on an idle GPU; the causal-fill rerun times are in results/r2rev/chronos_cov_rerun_runtimes.csv"
+}

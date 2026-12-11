@@ -1,0 +1,683 @@
+{
+ "date": "2026-11-26",
+ "models": [
+  {
+   "name": "Chronos",
+   "bib_key": "ansari2024chronos",
+   "fields": {
+    "developer": {
+     "value": "Amazon (AWS AI Labs / Amazon Supply Chain Optimization Technologies) with collaborators",
+     "source_url": "https://arxiv.org/abs/2403.07815",
+     "quote": "Authors: Abdul Fatir Ansari, Lorenzo Stella, Caner Turkmen, ... Yuyang Wang (code at github.com/amazon-science/chronos-forecasting)"
+    },
+    "year_venue": {
+     "value": "2024 (arXiv 12 Mar 2024); TMLR 2024",
+     "source_url": "https://huggingface.co/amazon/chronos-bolt-base",
+     "quote": "Chronos: Learning the Language of Time Series (arXiv:2403.07815, published in Transactions on Machine Learning Research, 2024)"
+    },
+    "architecture": {
+     "value": "Encoder-decoder Transformer (T5) on scaled and quantised (tokenised) values, trained with cross-entropy",
+     "source_url": "https://arxiv.org/abs/2403.07815",
+     "quote": "scaling and quantization into a fixed vocabulary ... T5 family"
+    },
+    "parameters": {
+     "value": "20M (Mini), 46M (Small), 200M (Base), 710M (Large); tiny 8M also released",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "Mini (20M), Small (46M), Base (200M) and Large (710M) (Sec. 5.2); tiny 8M from github README"
+    },
+    "pretraining_data": {
+     "value": "~890K univariate series, ~84B observations from 28 public datasets (real) + 10M TSMixup augmentations + 1M synthetic Gaussian-process (KernelSynth) series; sampled 9:1",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "about 890K univariate time series with approximately 84B observations (tokens) in total (Sec. 5.1)"
+    },
+    "pretraining_wind_energy": {
+     "value": "Yes: Wind Farms (Daily, Hourly), Solar (5 Min., Hourly), Spanish Energy and Weather are pretraining-only; Electricity, London Smart Meters in training and Benchmark I",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "Appendix B Table 3 (pretraining-only vs zero-shot datasets); Table 7: Benchmark I, comprising 15 datasets also included in the training data"
+    },
+    "context_length": {
+     "value": "512 (prediction length 64)",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "The context length of the sequences was set to 512, the default for T5 models (Sec. 5.2)"
+    },
+    "covariates": {
+     "value": "none (univariate only)",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "we have focused on univariate forecasting of uniformly-spaced time series (Sec. 6.1; covariates listed as future work)"
+    },
+    "multivariate": {
+     "value": "no",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "Sec. 6.1: univariate focus; multivariate forecasting is future work"
+    },
+    "probabilistic": {
+     "value": "samples (autoregressive sampling from categorical distribution; quantiles derived from samples)",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "Chronos models are probabilistic by design (Sec. 3.3)"
+    },
+    "open_weights_licence": {
+     "value": "yes, Apache-2.0",
+     "source_url": "https://github.com/amazon-science/chronos-forecasting",
+     "quote": "This project is licensed under the Apache-2.0 License."
+    },
+    "wind_evidence": {
+     "value": "No wind-specific results; Wind Farms only used in pretraining. Benchmark II zero-shot energy sets: Australian Electricity, ERCOT Load, ETT",
+     "source_url": "https://arxiv.org/html/2403.07815v3",
+     "quote": "Appendix B Table 3: Wind Farms (Daily/Hourly) pretraining-only; not in Benchmark I or II results tables"
+    }
+   },
+   "notes": "Venue TMLR taken from the Chronos-Bolt model card and the user brief; arXiv listing itself shows no journal reference. 'Quote' fields from long HTML pages are section/table references plus short excerpts."
+  },
+  {
+   "name": "Chronos-Bolt",
+   "bib_key": null,
+   "fields": {
+    "developer": {
+     "value": "Amazon",
+     "source_url": "https://github.com/amazon-science/chronos-forecasting",
+     "quote": "26 Nov 2024: Chronos-Bolt models released on HuggingFace"
+    },
+    "year_venue": {
+     "value": "2024 (26 Nov 2024); no paper, model card/README only",
+     "source_url": "https://github.com/amazon-science/chronos-forecasting",
+     "quote": "26 Nov 2024: Chronos-Bolt models released on HuggingFace"
+    },
+    "architecture": {
+     "value": "T5 encoder-decoder on patches of the context, direct multi-step quantile decoding",
+     "source_url": "https://huggingface.co/amazon/chronos-bolt-base",
+     "quote": "is based on the T5 encoder-decoder architecture ... chunks the historical time series context into patches"
+    },
+    "parameters": {
+     "value": "9M (tiny), 21M (mini), 48M (small), 205M (base)",
+     "source_url": "https://github.com/amazon-science/chronos-forecasting",
+     "quote": "chronos-bolt-tiny 9M, mini 21M, small 48M, base 205M (README model list)"
+    },
+    "pretraining_data": {
+     "value": "nearly 100 billion time series observations (kind not broken down on card)",
+     "source_url": "https://huggingface.co/amazon/chronos-bolt-base",
+     "quote": "has been trained on nearly 100 billion time series observations"
+    },
+    "pretraining_wind_energy": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Model card gives no dataset breakdown"
+    },
+    "context_length": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Model card states no maximum; only a benchmark context of 512 is mentioned. AWS blog page could not be read."
+    },
+    "covariates": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Not stated on card or README"
+    },
+    "multivariate": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Not stated on card or README (univariate API in examples)"
+    },
+    "probabilistic": {
+     "value": "quantiles (direct)",
+     "source_url": "https://huggingface.co/amazon/chronos-bolt-base",
+     "quote": "Chronos-Bolt models generate quantile forecasts."
+    },
+    "open_weights_licence": {
+     "value": "yes, Apache-2.0",
+     "source_url": "https://huggingface.co/amazon/chronos-bolt-base",
+     "quote": "This project is licensed under the Apache-2.0 License."
+    },
+    "wind_evidence": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "No wind result in card or README"
+    }
+   },
+   "notes": "No citable primary paper or technical report found; no author list on the card, so no BibTeX entry ansari2024chronosbolt was written. Cite ansari2024chronos and the model card/README URL. README claim: up to 250x faster and 20x more memory-efficient than same-size Chronos."
+  },
+  {
+   "name": "Chronos-2",
+   "bib_key": "ansari2025chronos2",
+   "fields": {
+    "developer": {
+     "value": "Amazon (AWS)",
+     "source_url": "https://arxiv.org/pdf/2510.15821",
+     "quote": "Authors: Abdul Fatir Ansari, Oleksandr Shchur, Jaris Kuken, ... Michael Bohlke-Schneider; code github.com/amazon-science/chronos-forecasting"
+    },
+    "year_venue": {
+     "value": "2025 (arXiv 2510.15821, released 20 Oct 2025); preprint",
+     "source_url": "https://github.com/amazon-science/chronos-forecasting",
+     "quote": "20 Oct 2025: Chronos-2 released."
+    },
+    "architecture": {
+     "value": "Encoder-only Transformer (T5-encoder-inspired) on patches with group attention for in-context learning across series/covariates",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "Chronos-2 is an encoder-only transformer; We introduce a group attention layer into the transformer stack (Sec. 3.2)"
+    },
+    "parameters": {
+     "value": "120M (base); 28M (small)",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "We evaluated the base Chronos-2 model with 120M parameters"
+    },
+    "pretraining_data": {
+     "value": "Real univariate (Chronos + GIFT-Eval pretrain subsets) plus extensive synthetic univariate/multivariate data; multivariate and covariate tasks rely entirely on synthetic data; total size not stated",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "For multivariate and covariate-informed tasks, we relied entirely on synthetic data. (Sec. 4.2)"
+    },
+    "pretraining_wind_energy": {
+     "value": "Yes: Wind Farms (337 series), Electricity, Solar, London Smart Meters, Buildings 900K",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "Appendix A Table 6, 'Real univariate datasets used for pretraining Chronos-2' (energy domain rows)"
+    },
+    "context_length": {
+     "value": "2048 in pretraining, extended to 8192 (model card: max context 8192, max prediction 1024)",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "pretrained with a maximum context length of 2048 ... the context length is extended to 8192 (Sec. 3.3)"
+    },
+    "covariates": {
+     "value": "past and known-future (real and categorical)",
+     "source_url": "https://huggingface.co/amazon/chronos-2",
+     "quote": "Supports past-only real or categorical covariates and known-future real or categorical covariates."
+    },
+    "multivariate": {
+     "value": "yes",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "leverages in-context learning (ICL) to support multivariate forecasting and arbitrary covariates"
+    },
+    "probabilistic": {
+     "value": "quantiles (21 levels, 0.01 to 0.99)",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "Chronos-2 predicts a set of 21 quantiles. (Sec. 3.2, Quantile Head)"
+    },
+    "open_weights_licence": {
+     "value": "yes, Apache-2.0",
+     "source_url": "https://huggingface.co/amazon/chronos-2",
+     "quote": "License: apache-2.0"
+    },
+    "wind_evidence": {
+     "value": "No wind evaluation: Wind Farms only in pretraining; fev-bench energy tasks (ENTSO-e, EPF, GFC, Solar with Weather) contain no wind task",
+     "source_url": "https://arxiv.org/html/2510.15821v1",
+     "quote": "Table 6 (pretraining) and Table 10 (fev-bench energy tasks)"
+    }
+   },
+   "notes": "Compare with the repo README: chronos-2 120M, chronos-2-small 28M."
+  },
+  {
+   "name": "TimesFM",
+   "bib_key": "das2024timesfm",
+   "fields": {
+    "developer": {
+     "value": "Google Research",
+     "source_url": "https://github.com/google-research/timesfm",
+     "quote": "google-research/timesfm; paper authors Das, Kong, Sen, Zhou (PMLR v235)"
+    },
+    "year_venue": {
+     "value": "2023 (arXiv Oct 2023); ICML 2024, PMLR 235:10148-10167",
+     "source_url": "https://proceedings.mlr.press/v235/das24c.html",
+     "quote": "Proceedings of the 41st International Conference on Machine Learning (ICML 2024), PMLR vol. 235, pp. 10148-10167"
+    },
+    "architecture": {
+     "value": "Decoder-only Transformer on input patches; output patches longer than input patches",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "a decoder style attention model with input patching"
+    },
+    "parameters": {
+     "value": "200M (also 70M and 17M variants trained)",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "the largest model has 200M parameters"
+    },
+    "pretraining_data": {
+     "value": "O(100B) time points; real (Google Trends, Wiki Pageviews, M4, Electricity, Traffic, Weather, LibCity) + 3M synthetic series; 80% real / 20% synthetic",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "comprising O(100B) timepoints (conclusion)"
+    },
+    "pretraining_wind_energy": {
+     "value": "Electricity (and Weather) named; no wind or solar dataset named",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "pretraining mix lists M4, Electricity, Traffic, Weather, LibCity, Google Trends, Wiki Pageviews"
+    },
+    "context_length": {
+     "value": "512 (v1.0 paper)",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "a maximum context length of 512 whenever the length of the time-series allows that"
+    },
+    "covariates": {
+     "value": "none in v1.0",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "Currently the model is not pretrained with covariates."
+    },
+    "multivariate": {
+     "value": "no (univariate input)",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "focus on the univariate time-series input"
+    },
+    "probabilistic": {
+     "value": "point only in paper",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "we focus on point forecasting"
+    },
+    "open_weights_licence": {
+     "value": "yes; Apache-2.0 for code and weights up to v2.5",
+     "source_url": "https://github.com/google-research/timesfm",
+     "quote": "model weights up to version 2.5 remain Apache-2.0"
+    },
+    "wind_evidence": {
+     "value": "No wind result. Evaluated on Monash, Darts, ETT (Informer)",
+     "source_url": "https://arxiv.org/html/2310.10688v4",
+     "quote": "Evaluation: Monash (18 datasets), Darts (8), ETTh1/h2/m1/m2"
+    }
+   },
+   "notes": "Later versions per README (https://github.com/google-research/timesfm): 2.0 ~500M params, 2048 context; 2.5 (15 Sep 2025) 200M params, 16k context, optional 30M quantile head (continuous quantiles up to 1k horizon), covariates re-added via XReg (29 Oct 2025); 3.0 (Aug 2026) 330M, past/future dynamic covariates, 9 quantiles, 15,360 global context, weights restricted to non-commercial, non-production use. Sources for 2.0 values are implied by README, not a primary paper."
+  },
+  {
+   "name": "Moirai",
+   "bib_key": "woo2024moirai",
+   "fields": {
+    "developer": {
+     "value": "Salesforce AI Research (with Singapore Management University)",
+     "source_url": "https://arxiv.org/html/2402.02592v2",
+     "quote": "Gerald Woo, Chenghao Liu, Akshat Kumar, Caiming Xiong, Silvio Savarese, Doyen Sahoo"
+    },
+    "year_venue": {
+     "value": "2024 (arXiv Feb 2024); ICML 2024, PMLR 235:53140-53164",
+     "source_url": "https://proceedings.mlr.press/v235/woo24a.html",
+     "quote": "Proceedings of the 41st ICML, PMLR vol. 235, pp. 53140-53164, 2024"
+    },
+    "architecture": {
+     "value": "Masked-encoder Transformer on multi-patch-size patches with any-variate attention; mixture-distribution output",
+     "source_url": "https://proceedings.mlr.press/v235/woo24a.html",
+     "quote": "Moirai, a masked encoder-based Transformer trained on LOTSA"
+    },
+    "parameters": {
+     "value": "14M (small), 91M (base), 311M (large)",
+     "source_url": "https://huggingface.co/Salesforce/moirai-1.0-R-large",
+     "quote": "Moirai-1.0-R-Small 14M, Base 91M, Large 311M"
+    },
+    "pretraining_data": {
+     "value": "LOTSA: >27B observations, nine domains, real data (archive)",
+     "source_url": "https://proceedings.mlr.press/v235/woo24a.html",
+     "quote": "LOTSA, a new archive of over 27 billion observations across nine domains"
+    },
+    "pretraining_wind_energy": {
+     "value": "Yes: Energy domain (~59% of observations, 30 datasets) incl. Wind Farms, Wind Power, Solar Power, BuildingsBench, ProEnFo; Electricity and Solar held out for OOD evaluation",
+     "source_url": "https://arxiv.org/html/2402.02592v2",
+     "quote": "LOTSA data section / Table (Energy domain); Wind Farms and Wind Power included in full (paraphrase of fetched text)"
+    },
+    "context_length": {
+     "value": "pretraining window <=512 steps; inference context tuned over {1000..5000} in paper; user-set in package (examples 200)",
+     "source_url": "https://arxiv.org/html/2402.02592v2",
+     "quote": "Pre-training and evaluation sections (paraphrase); HF card: context length 'any positive integer'"
+    },
+    "covariates": {
+     "value": "past dynamic covariates supported in uni2ts API (past_feat_dynamic_real_dim, feat_dynamic_real_dim); paper text on use not verified",
+     "source_url": "https://github.com/SalesforceAIResearch/uni2ts",
+     "quote": "examples accept feat_dynamic_real_dim and past_feat_dynamic_real_dim arguments"
+    },
+    "multivariate": {
+     "value": "yes (any-variate attention, up to 128 variates in training)",
+     "source_url": "https://arxiv.org/html/2402.02592v2",
+     "quote": "handling multivariate series with any number of variates (abstract)"
+    },
+    "probabilistic": {
+     "value": "distribution (mixture of Student's t, neg. binomial, log-normal, low-variance normal)",
+     "source_url": "https://arxiv.org/html/2402.02592v2",
+     "quote": "predicts the parameters of a mixture distribution trained by negative log-likelihood"
+    },
+    "open_weights_licence": {
+     "value": "yes; weights CC BY-NC 4.0 (research use only); code Apache-2.0",
+     "source_url": "https://huggingface.co/Salesforce/moirai-1.0-R-large",
+     "quote": "License: cc-by-nc-4.0"
+    },
+    "wind_evidence": {
+     "value": "No wind-specific evaluation; wind data in pretraining only. Evaluation: Monash, Electricity, Solar, ETT, Weather",
+     "source_url": "https://arxiv.org/html/2402.02592v2",
+     "quote": "Wind Farms and Wind Power included in LOTSA with no held-out split"
+    }
+   },
+   "notes": "Later versions (uni2ts README): Moirai 1.1-R (Jun 2024), Moirai-MoE (Oct 2024), Moirai 2.0-R-small (Aug 2025). Some Moirai cells are paraphrases of fetched text, not verbatim; covariate use in the paper is unverified."
+  },
+  {
+   "name": "Lag-Llama",
+   "bib_key": "rasul2023lagllama",
+   "fields": {
+    "developer": {
+     "value": "Morgan Stanley, ServiceNow Research, Universite de Montreal, Mila",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "Kashif Rasul, Arjun Ashok, and co-authors from Morgan Stanley, ServiceNow Research, Universite de Montreal and Mila (affiliations as listed)"
+    },
+    "year_venue": {
+     "value": "2023 (arXiv 12 Oct 2023), v3 Feb 2024; arXiv preprint (no peer-reviewed venue stated)",
+     "source_url": "https://arxiv.org/abs/2310.08278",
+     "quote": "arXiv:2310.08278 [cs.LG], submitted 2023-10-12"
+    },
+    "architecture": {
+     "value": "Decoder-only Transformer (LLaMA-style, RMSNorm, RoPE) on lag features plus date-time features",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "decoder-only transformer based on LLaMA; tokens are lag features"
+    },
+    "parameters": {
+     "value": "2.45M",
+     "source_url": "https://huggingface.co/time-series-foundation-models/Lag-Llama",
+     "quote": "2.45M params"
+    },
+    "pretraining_data": {
+     "value": "~7,965 univariate series, ~352M windows, 27 datasets, six domains; real data",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "Pretraining corpus section (paraphrase)"
+    },
+    "pretraining_wind_energy": {
+     "value": "Yes: Wind Farms (339 farms, minute), Solar, Electricity Hourly, Australian Electricity Demand, London Smart Meters, ETT",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "Pretraining dataset list (paraphrase)"
+    },
+    "context_length": {
+     "value": "32 (trained); user may extend, e.g. 32-1024 for fine-tuning",
+     "source_url": "https://huggingface.co/time-series-foundation-models/Lag-Llama",
+     "quote": "starting from 32 which it was trained on"
+    },
+    "covariates": {
+     "value": "none beyond lag and date-time features (no exogenous covariates)",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "Covariates = lag features, date-time features, summary statistics (paraphrase)"
+    },
+    "multivariate": {
+     "value": "no (univariate; multivariate is future work)",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "model is univariate (paraphrase)"
+    },
+    "probabilistic": {
+     "value": "distribution (Student's t head; samples)",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "distribution head outputs Student's t parameters (paraphrase)"
+    },
+    "open_weights_licence": {
+     "value": "yes, Apache-2.0",
+     "source_url": "https://huggingface.co/time-series-foundation-models/Lag-Llama",
+     "quote": "License: apache-2.0"
+    },
+    "wind_evidence": {
+     "value": "No: Wind Farms used only for pretraining; unseen test sets are Pedestrian Counts, ETT-M2, Weather, Beijing PM2.5, Requests, Exchange Rate, Platform Delay",
+     "source_url": "https://arxiv.org/html/2310.08278v3",
+     "quote": "Wind Farms is used only for pretraining (paraphrase)"
+    }
+   },
+   "notes": "Last 17k characters of the HTML paper were not read. Many quotes are paraphrases returned by the fetch tool; check against the PDF before quoting verbatim."
+  },
+  {
+   "name": "MOMENT",
+   "bib_key": "goswami2024moment",
+   "fields": {
+    "developer": {
+     "value": "Auton Lab, Carnegie Mellon University (with University of Pennsylvania)",
+     "source_url": "https://proceedings.mlr.press/v235/goswami24a.html",
+     "quote": "Mononito Goswami, Konrad Szafer, Arjun Choudhry, Yifu Cai, Shuo Li, Artur Dubrawski"
+    },
+    "year_venue": {
+     "value": "2024 (arXiv Feb 2024); ICML 2024, PMLR 235:16115-16152",
+     "source_url": "https://proceedings.mlr.press/v235/goswami24a.html",
+     "quote": "Proceedings of the 41st ICML (PMLR Vol. 235, pp. 16115-16152, 2024)"
+    },
+    "architecture": {
+     "value": "Encoder-only T5-style Transformer, masked-patch reconstruction pretraining (30% patches masked), patch length 8",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "We mask 30% of the patches uniformly at random"
+    },
+    "parameters": {
+     "value": "~40M (Small), ~125M (Base), ~385M (Large)",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "model-size table (paraphrase); HF card lists Large as 0.3B params"
+    },
+    "pretraining_data": {
+     "value": "Time-series Pile (real, public: Informer datasets, Monash, UCR/UEA, TSB-UAD); no total count of series or points given in paper",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "Monash archive over 100K series across 58 datasets (per-source figures only)"
+    },
+    "pretraining_wind_energy": {
+     "value": "Energy/weather yes (Informer: Electricity, Weather, ETT); wind not mentioned",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "Informer set includes Electricity, Weather and ETT (paraphrase)"
+    },
+    "context_length": {
+     "value": "512 (64 patches of length 8)",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "Context length fixed at 512 time steps (paraphrase)"
+    },
+    "covariates": {
+     "value": "none (not addressed)",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "Exogenous variables not addressed (paraphrase)"
+    },
+    "multivariate": {
+     "value": "channel-independent (each channel processed independently)",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "independently operating on each channel along the batch dimension"
+    },
+    "probabilistic": {
+     "value": "point only (reconstruction/forecast head; MSE, MAE)",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "forecasting head flattens patch embeddings and projects to horizon H (paraphrase)"
+    },
+    "open_weights_licence": {
+     "value": "yes, MIT",
+     "source_url": "https://huggingface.co/AutonLab/MOMENT-1-large",
+     "quote": "License: mit"
+    },
+    "wind_evidence": {
+     "value": "No wind evaluation",
+     "source_url": "https://arxiv.org/html/2402.03885v3",
+     "quote": "paper does not mention wind data (fetched section 3.1 and results)"
+    }
+   },
+   "notes": "Last 42k chars of the HTML not read. Pile size: the paper reports no total; 'over 5' vs '4' repositories inconsistency noted."
+  },
+  {
+   "name": "TimeGPT-1",
+   "bib_key": "garza2023timegpt",
+   "fields": {
+    "developer": {
+     "value": "Nixtla",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "Azul Garza, Cristian Challu, Max Mergenthaler-Canseco, Nixtla"
+    },
+    "year_venue": {
+     "value": "2023 (arXiv 5 Oct 2023); arXiv preprint",
+     "source_url": "https://arxiv.org/abs/2310.03589",
+     "quote": "TimeGPT-1, submitted 2023-10-05 (no journal reference)"
+    },
+    "architecture": {
+     "value": "Transformer encoder-decoder, not an LLM",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "not based on an existing large language model (LLM)"
+    },
+    "parameters": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Not stated in paper"
+    },
+    "pretraining_data": {
+     "value": "over 100 billion data points, public time series across many domains",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "over 100 billion data points"
+    },
+    "pretraining_wind_energy": {
+     "value": "Energy and weather domains named; wind not named; electricity not listed among training domains",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "Domains: finance, economics, demographics, healthcare, weather, IoT sensor data, energy, web traffic, sales, transport, banking (paraphrase)"
+    },
+    "context_length": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Not specified in paper; Nixtla docs not readable via fetch"
+    },
+    "covariates": {
+     "value": "exogenous covariates supported (formulation includes them; detail on past vs future not verified)",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "additional exogenous variables (Fig. 3)"
+    },
+    "multivariate": {
+     "value": null,
+     "source_url": null,
+     "quote": null,
+     "reason": "Paper shows single and multiple series but does not describe multivariate targets"
+    },
+    "probabilistic": {
+     "value": "prediction intervals via conformal prediction",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "prediction intervals from conformal prediction (paraphrase)"
+    },
+    "open_weights_licence": {
+     "value": "no, proprietary API only",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "Python SDK and REST endpoint, currently available in private beta (paraphrase)"
+    },
+    "wind_evidence": {
+     "value": "No wind-specific result; zero-shot test set (>300k series) includes electricity and demand but is not broken out",
+     "source_url": "https://arxiv.org/html/2310.03589v3",
+     "quote": "evaluation section (paraphrase)"
+    }
+   },
+   "notes": "Paper may have been updated after v3; the 'private beta' wording is from the paper itself and is probably dated."
+  },
+  {
+   "name": "Time-LLM",
+   "bib_key": "jin2024timellm",
+   "fields": {
+    "developer": {
+     "value": "Monash University, Ant Group, IBM Research, Griffith University and others (Jin, Wang, Ma, ..., Pan, Wen)",
+     "source_url": "https://arxiv.org/abs/2310.01728",
+     "quote": "Ming Jin; Shiyu Wang; Lintao Ma; ... Shirui Pan; Qingsong Wen (arXiv API author list; affiliations not verified)"
+    },
+    "year_venue": {
+     "value": "2023 (arXiv 3 Oct 2023); ICLR 2024",
+     "source_url": "https://iclr.cc/virtual/2024/poster/18518",
+     "quote": "Time-LLM: Time Series Forecasting by Reprogramming Large Language Models (ICLR 2024 poster page, per search result)"
+    },
+    "architecture": {
+     "value": "Not a pretrained forecaster: frozen LLM (Llama-7B default; GPT-2 in ablations) with a trainable patch-reprogramming layer (text prototypes) and Prompt-as-Prefix, plus linear output projection",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "Prompt-as-Prefix (PaP), which enriches the input context and directs the transformation of reprogrammed input patches"
+    },
+    "parameters": {
+     "value": "Llama-7B frozen; fewer than 6.6M trainable parameters (~0.2%)",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "fewer than 6.6 million trainable parameters"
+    },
+    "pretraining_data": {
+     "value": "None on time series; relies on LLM pretraining and trains only input/output layers per benchmark dataset",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "Paper does not pretrain on time series (paraphrase)"
+    },
+    "pretraining_wind_energy": {
+     "value": "n/a (no time-series pretraining)",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "Datasets: ETT, Weather, ECL, Traffic, ILI, M4 (paraphrase)"
+    },
+    "context_length": {
+     "value": "512 for most long-term tasks (96 for ILI)",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "Input length is 512 for most long-term tasks (paraphrase)"
+    },
+    "covariates": {
+     "value": "none (text prompt carries dataset context and statistics, not covariates)",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "No external covariates described (paraphrase)"
+    },
+    "multivariate": {
+     "value": "channel-independent (multivariate split into univariate channels)",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "channels processed independently (paraphrase)"
+    },
+    "probabilistic": {
+     "value": "point only",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "flattening output patch representations and linear projection (paraphrase)"
+    },
+    "open_weights_licence": {
+     "value": "code open (github.com/KimMeen/Time-LLM); code licence not verified; no pretrained forecaster weights (LLM backbone licence applies)",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "Code is at github.com/KimMeen/Time-LLM"
+    },
+    "wind_evidence": {
+     "value": "No wind dataset in the paper",
+     "source_url": "https://arxiv.org/html/2310.01728v2",
+     "quote": "Long-term: ETT x4, Weather, Electricity, Traffic, ILI; short-term: M4, M3-Quarterly"
+    }
+   },
+   "notes": "OpenReview blocked; venue ICLR 2024 from the ICLR poster page listed in search results (page itself not fetched successfully). Last 17k chars of paper not read. Developer affiliations not verified."
+  },
+  {
+   "name": "WindFM",
+   "bib_key": "windfm2025",
+   "fields": {
+    "developer": {
+     "value": "North China Electric Power University and Tsinghua University",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "Hang Fan, Yu Shi (equal contribution), Zongliang Fu, Shuo Chen, Wei Wei, Wei Xu, Jian Li; affiliations as listed"
+    },
+    "year_venue": {
+     "value": "2025 (arXiv 2509.06311, 8 Sep 2025); preprint",
+     "source_url": "https://arxiv.org/abs/2509.06311",
+     "quote": "arXiv:2509.06311 submitted September 8, 2025"
+    },
+    "architecture": {
+     "value": "Discretize-and-generate: Transformer autoencoder with Binary Spherical Quantization tokenizer + decoder-only Transformer",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "a lightweight and generative Foundation Model designed specifically for probabilistic wind power forecasting"
+    },
+    "parameters": {
+     "value": "8.1M (paper and README); Hugging Face page lists 4.1M for the model file",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "With only 8.1M parameters, this compact architecture learns generalizable representations."
+    },
+    "pretraining_data": {
+     "value": "NREL WIND Toolkit: ~150B time steps, 126,499 sites (2007-2012); real (simulation/reanalysis-based) data; synthetic or real not stated",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "roughly 150 billion time steps from more than 126,000 sites"
+    },
+    "pretraining_wind_energy": {
+     "value": "Yes: wind-only (WIND Toolkit; variables wind power, speed, direction, air density, temperature, pressure)",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "WIND Toolkit from NREL (paraphrase)"
+    },
+    "context_length": {
+     "value": "max 512 steps in paper; README example max_context=1024",
+     "source_url": "https://github.com/shiyu-coder/WindFM",
+     "quote": "max_context=1024 in WindFMPredictor (example); paper: maximum of 512 time steps (paraphrase)"
+    },
+    "covariates": {
+     "value": "joint multivariate input of six variables; no separate covariate interface described",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "six-variable observation vector quantized into a single token (paraphrase)"
+    },
+    "multivariate": {
+     "value": "yes (six variables per step)",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "six-variable observation vector (paraphrase)"
+    },
+    "probabilistic": {
+     "value": "samples (100 autoregressive samples; CRPS, AQL)",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "draws 100 samples to form an empirical distribution (paraphrase)"
+    },
+    "open_weights_licence": {
+     "value": "yes, MIT",
+     "source_url": "https://github.com/shiyu-coder/WindFM",
+     "quote": "This project is licensed under the MIT License."
+    },
+    "wind_evidence": {
+     "value": "Yes (wind power): 7 hold-out WIND Toolkit sites (2013) and an Inner Mongolia wind farm dataset (15 min, Oct 2019-Oct 2020); compared with Chronos, TimesFM, Moirai, MOMENT, TimeMOE and site-specific models",
+     "source_url": "https://arxiv.org/html/2509.06311v1",
+     "quote": "Evaluation datasets section (paraphrase)"
+    }
+   },
+   "notes": "Evaluation targets wind power (plus speed as input), not speed forecasting. Later wind FMs seen in search results (unverified): Tyan-WP arXiv 2606.08630, UniWind arXiv 2607.01670."
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "date": "2026-11-26",
+ "models": [
+  {
+   "name": "Pangu-Weather",
+   "bib_key": "bi2023accurate",
+   "fields": {
+    "developer": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "year": {
+     "value": "2023 (Nature; arXiv 2211.02556)",
+     "source_url": "https://doi.org/10.1038/s41586-023-06185-3",
+     "quote": null
+    },
+    "method_family": {
+     "value": "3D Earth-specific Transformer with hierarchical temporal aggregation",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2211.02556",
+     "quote": "3D transformer design and a hierarchical temporal aggregation method (paraphrase of abstract)"
+    },
+    "resolution_deg": {
+     "value": "0.25",
+     "source_url": "https://arxiv.org/abs/2211.02556",
+     "quote": "0.25°×0.25°"
+    },
+    "time_step_h": {
+     "value": "1, 3, 6 and 24 (four separate models, chained)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2211.02556",
+     "quote": "We train four individual models for 1-hour, 3-hour, 6-hour, and 24-hour prediction."
+    },
+    "max_lead_time": {
+     "value": "7 days",
+     "source_url": "https://arxiv.org/abs/2211.02556",
+     "quote": "from one hour to one week"
+    },
+    "deterministic_or_ensemble": {
+     "value": "Deterministic; ensemble demonstrated by perturbing initial state with 99 Perlin noise vectors and averaging",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2211.02556",
+     "quote": "randomly generate S=99 Perlin noise vectors"
+    },
+    "training_data": {
+     "value": "ERA5 1979-2017 (39 years); validation 2019; test 2018, 2020, 2021",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2211.02556",
+     "quote": "the 1979–2017 (39 years of) data for training"
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "no (ERA5 only)",
+     "source_url": "https://github.com/198808xc/Pangu-Weather",
+     "quote": "all models were trained on ERA5 (repo statement, paraphrase)"
+    },
+    "verification_target": {
+     "value": "ERA5 reanalysis (plus IBTrACS for cyclone tracks; IFS from TIGGE as baseline)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2211.02556",
+     "quote": "ERA5 reanalysis as ground truth; IBTrACS for tropical cyclone tracking (paraphrase)"
+    },
+    "wind_10m_uv": {
+     "value": "yes",
+     "source_url": "https://github.com/198808xc/Pangu-Weather",
+     "quote": "mean sea-level pressure (MSLP), 10 m U and V wind components (U10, V10), and 2 m temperature (T2M)"
+    },
+    "wind_100m_uv": {
+     "value": "no",
+     "source_url": "https://github.com/198808xc/Pangu-Weather",
+     "quote": "Surface (4): MSLP, U10, V10, T2M; upper-air U and V on 13 pressure levels 1000-50 hPa (no 100 m variable listed)"
+    },
+    "operational_status": {
+     "value": "research model; ECMWF ran experimental graphical products until it stopped them with the AIFS v2 implementation (12 May 2026)",
+     "source_url": "https://www.ecmwf.int/node/37199",
+     "quote": "ECMWF has stopped producing graphical products from third-party experimental machine-learning models"
+    },
+    "open_weights_code_licence": {
+     "value": "weights and inference code open; weights CC BY-NC-SA 4.0 (non-commercial)",
+     "source_url": "https://github.com/198808xc/Pangu-Weather",
+     "quote": "The trained parameters of Pangu-Weather were made available under the terms of the BY-NC-SA 4.0 license."
+    },
+    "key_skill_claim": {
+     "value": "first AI method to beat state-of-the-art NWP (IFS) on all factors for 1 h to 1 week",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2211.02556",
+     "quote": "for the first time, an AI-based method outperforms state-of-the-art numerical weather prediction"
+    }
+   },
+   "notes": "Developer (Huawei Cloud) and the year in the Nature version were not confirmed from fetched primary text (Nature page needs authentication). Skill and training quotes are from the arXiv preprint, not the Nature text. The paper quotes in some cells are partial paraphrases where noted."
+  },
+  {
+   "name": "GraphCast",
+   "bib_key": "lam2023graphcast",
+   "fields": {
+    "developer": {
+     "value": "Google DeepMind",
+     "source_url": "https://github.com/google-deepmind/graphcast",
+     "quote": "google-deepmind/graphcast (official repository owner)"
+    },
+    "year": {
+     "value": "2023 (Science, vol. 382; arXiv 2212.12794)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": null
+    },
+    "method_family": {
+     "value": "graph neural network (encoder-processor-decoder, autoregressive)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "graph neural network based (paraphrase; not verbatim)"
+    },
+    "resolution_deg": {
+     "value": "0.25",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "represented by a 0.25° latitude/longitude grid"
+    },
+    "time_step_h": {
+     "value": "6",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "predicts the next state of the weather six hours ahead"
+    },
+    "max_lead_time": {
+     "value": "10 days",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "over 10 days at 0.25° resolution globally"
+    },
+    "deterministic_or_ensemble": {
+     "value": "deterministic",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "compared with the most accurate operational deterministic systems"
+    },
+    "training_data": {
+     "value": "ERA5 1979-2017",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "39 years (1979–2017) of historical data from ECMWF’s ERA5"
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "no in main paper (ERA5 only); the repository now lists an HRES-fine-tuned WeatherNext 2 checkpoint, not GraphCast itself",
+     "source_url": "https://github.com/google-deepmind/graphcast",
+     "quote": "WeatherNext2_<2025 is fine-tuned on ECMWF HRES data (page text, paraphrase)"
+    },
+    "verification_target": {
+     "value": "ERA5 reanalysis (HRES compared against HRES-fc0)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "We use ERA5 as the ground truth for evaluating GraphCast"
+    },
+    "wind_10m_uv": {
+     "value": "yes",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "10 metre u wind component (10u)"
+    },
+    "wind_100m_uv": {
+     "value": "no",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "No 100 m wind variable appears in the surface variable table (table inspected)"
+    },
+    "operational_status": {
+     "value": "research/experimental; ECMWF ran experimental GraphCast charts until 12 May 2026",
+     "source_url": "https://www.ecmwf.int/node/37199",
+     "quote": "ECMWF has stopped producing graphical products from third-party experimental machine-learning models"
+    },
+    "open_weights_code_licence": {
+     "value": "code Apache-2.0; other materials (incl. weights by implication) CC BY 4.0 per current README; earlier README versions may have used a non-commercial weights licence (unverified)",
+     "source_url": "https://raw.githubusercontent.com/google-deepmind/graphcast/main/README.md",
+     "quote": "The Colab notebooks and the associated code are licensed under the Apache License, Version 2.0"
+    },
+    "key_skill_claim": {
+     "value": "outperforms HRES on 90% of 1380 targets",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2212.12794",
+     "quote": "significantly outperforms the most accurate operational deterministic systems on 90% of 1380 verification targets"
+    }
+   },
+   "notes": "Science year not fetched from Science page. The README states 'All other materials are licensed under the Creative Commons Attribution 4.0' but does not name weights explicitly."
+  },
+  {
+   "name": "FuXi",
+   "bib_key": "chen2023fuxi",
+   "fields": {
+    "developer": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "year": {
+     "value": "2023 (npj Clim. Atmos. Sci.; arXiv 2306.12873)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": null
+    },
+    "method_family": {
+     "value": "cascaded Swin Transformer V2 based models (0-5, 5-10, 10-15 day)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "a cascade of models optimized for three sequential forecast time periods"
+    },
+    "resolution_deg": {
+     "value": "0.25",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "a spatial resolution of 0.25°"
+    },
+    "time_step_h": {
+     "value": "6",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "The time step considered in this model is 6 hours."
+    },
+    "max_lead_time": {
+     "value": "15 days",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "provides 15-day global forecasts at a temporal resolution of 6 hours"
+    },
+    "deterministic_or_ensemble": {
+     "value": "deterministic; 50-member ensemble built by perturbing the model (Section 3.4)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "we generated a 50-member ensemble forecast using the FuXi model"
+    },
+    "training_data": {
+     "value": "ERA5 1979-2015 train, 2016-2017 validation, 2018 test",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "FuXi is developed using 39 years of the ECMWF ERA5 reanalysis dataset."
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "no (ERA5 only in main paper)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": null
+    },
+    "verification_target": {
+     "value": "ERA5 reanalysis (HRES evaluated against analysis)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": null
+    },
+    "wind_10m_uv": {
+     "value": "yes",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "10-meter u wind component"
+    },
+    "wind_100m_uv": {
+     "value": "no",
+     "source_url": "https://github.com/tpys/FuXi",
+     "quote": "Five surface variables: T2M, U10, V10, MSL, TP"
+    },
+    "operational_status": {
+     "value": "research model",
+     "source_url": "https://github.com/tpys/FuXi",
+     "quote": null
+    },
+    "open_weights_code_licence": {
+     "value": "ONNX weights and inference scripts released; no licence stated",
+     "source_url": "https://github.com/tpys/FuXi",
+     "quote": null
+    },
+    "key_skill_claim": {
+     "value": "skillful Z500 lead time extends beyond HRES (9.25 to 10.5 days)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2306.12873",
+     "quote": "surpasses the skillful forecast lead time achieved by ECMWF HRES"
+    }
+   },
+   "notes": "Developer (Fudan University and partners) not confirmed from fetched text. Paper itself notes an inconsistency (50-member vs 49 perturbations). Verification target and no-operational-finetune are inferred from the paper text read by summary, no verbatim quote captured. No licence on GitHub page."
+  },
+  {
+   "name": "GenCast",
+   "bib_key": "price2025gencast",
+   "fields": {
+    "developer": {
+     "value": "Google DeepMind",
+     "source_url": "https://github.com/google-deepmind/graphcast",
+     "quote": "Diffusion-based ensemble forecasting for medium-range weather. Published as GenCast."
+    },
+    "year": {
+     "value": "2025 (Nature vol. 637; online Dec 2024)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": null
+    },
+    "method_family": {
+     "value": "conditional diffusion model ensemble (probabilistic)",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2312.15796",
+     "quote": "a conditional diffusion model"
+    },
+    "resolution_deg": {
+     "value": "0.25",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "at 12-h steps and 0.25° latitude–longitude resolution"
+    },
+    "time_step_h": {
+     "value": "12",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "with 12 h between successive steps"
+    },
+    "max_lead_time": {
+     "value": "15 days",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "stochastic 15-day global forecasts"
+    },
+    "deterministic_or_ensemble": {
+     "value": "ensemble; 50 members sampled from the diffusion model",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2312.15796",
+     "quote": "we used 50-member GenCast ensembles to perform all evaluation"
+    },
+    "training_data": {
+     "value": "ERA5 1979-2018 (test 2019)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "GenCast is trained on 40 years of best-estimate analysis from 1979 to 2018"
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "no in main paper; fine-tuning on operational data stated as possible improvement",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "can be further improved by fine-tuning using operational data"
+    },
+    "verification_target": {
+     "value": "ERA5 for ML models; ENS verified against HRES-fc0",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "we evaluate ML models that were trained and initialized using ERA5, against ERA5"
+    },
+    "wind_10m_uv": {
+     "value": "yes",
+     "source_url": "https://ar5iv.labs.arxiv.org/html/2312.15796",
+     "quote": "10 metre u wind component"
+    },
+    "wind_100m_uv": {
+     "value": "no (10 m wind used as proxy for wind power)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "We also use 10 m wind speeds; most turbines are closer to 100 m above the ground."
+    },
+    "operational_status": {
+     "value": "research/experimental (WeatherNext Gen); prior-generation model",
+     "source_url": "https://raw.githubusercontent.com/google-deepmind/graphcast/main/README.md",
+     "quote": "The WeatherNext models are part of an experimental research project."
+    },
+    "open_weights_code_licence": {
+     "value": "code open (Apache-2.0 repo); weights downloadable; weight licence not confirmed",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "which also provides download links for both ERA5 and operational versions of the model weights"
+    },
+    "key_skill_claim": {
+     "value": "better than ECMWF ENS on 97.2% of 1,320 targets",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/",
+     "quote": "It has greater skill than ENS on 97.2% of 1,320 targets we evaluated"
+    }
+   },
+   "notes": "arXiv v2 abstract says 97.4%; the Nature version says 97.2%. The 10 m wind and diffusion quotes come from the arXiv version (Table B1), not the Nature text. Weight licence for GenCast not found in fetched sources."
+  },
+  {
+   "name": "NeuralGCM",
+   "bib_key": "kochkov2024neuralgcm",
+   "fields": {
+    "developer": {
+     "value": "Google (Google Research / DeepMind)",
+     "source_url": "https://github.com/neuralgcm/neuralgcm",
+     "quote": "Checkpoints are 'distributed by Google' (checkpoint docs)"
+    },
+    "year": {
+     "value": "2024 (Nature vol. 632, 22 July 2024)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": null
+    },
+    "method_family": {
+     "value": "hybrid: differentiable dynamical core (Dinosaur) + learned physics (neural network)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "two open-source projects: Dinosaur (the dynamical core) and NeuralGCM"
+    },
+    "resolution_deg": {
+     "value": "0.7, 1.4, 2.8",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "horizontal resolutions with grid spacing of 2.8°, 1.4° and 0.7°"
+    },
+    "time_step_h": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "max_lead_time": {
+     "value": "15 days (ensemble vs ENS); deterministic compared to ML models for 1-10 days",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "with the European Centre for Medium-Range Weather Forecasts ensemble prediction for one- to fifteen-day forecasts"
+    },
+    "deterministic_or_ensemble": {
+     "value": "both: deterministic models and stochastic ensembles (noise injected in learned encoder and physics)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "the learned encoder and the learned physics module"
+    },
+    "training_data": {
+     "value": "ERA5 (roughly 40 years); exact range for NeuralGCM not stated in fetched text",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "roughly 40 years of historical data"
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "no (ERA5 only)",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "we used the publicly available ERA5 dataset"
+    },
+    "verification_target": {
+     "value": "ERA5 for ML models; ECMWF operational analysis for ENS/HRES",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "ERA5 as the ground truth"
+    },
+    "wind_10m_uv": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "wind_100m_uv": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "operational_status": {
+     "value": "research model",
+     "source_url": "https://github.com/neuralgcm/neuralgcm",
+     "quote": null
+    },
+    "open_weights_code_licence": {
+     "value": "code Apache-2.0; checkpoints CC BY-SA 4.0",
+     "source_url": "https://neuralgcm.readthedocs.io/en/latest/checkpoints.html",
+     "quote": "All checkpoints are distributed by Google under the Creative Commons Attribution-ShareAlike 4.0 International license."
+    },
+    "key_skill_claim": {
+     "value": "competitive with ML models for 1-10 days and with ECMWF ENS for 1-15 days",
+     "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11357988/",
+     "quote": "NeuralGCM is competitive with machine-learning models for one- to ten-day forecasts"
+    }
+   },
+   "notes": "10 m and 100 m wind output not documented in any fetched source (docs list only precipitation/evaporation extras); time step of the dynamical core not stated in fetched text (learned physics held for ~30 min of simulation time per summary, not recorded as time step). Training years: some experiments use data before 2000 or up to 2017."
+  },
+  {
+   "name": "Aurora",
+   "bib_key": "bodnar2025aurora",
+   "fields": {
+    "developer": {
+     "value": "Microsoft",
+     "source_url": "https://github.com/microsoft/aurora",
+     "quote": "Copyright (c) Microsoft Corporation."
+    },
+    "year": {
+     "value": "2025 (Nature vol. 641, May 2025; arXiv 2405.13063)",
+     "source_url": "https://www.repository.cam.ac.uk/items/f0e6bfa3-a070-49c4-8a96-15bd015bea17",
+     "quote": null
+    },
+    "method_family": {
+     "value": "1.3-billion-parameter foundation model, pretrained on diverse data and fine-tuned for weather (also air quality, waves, cyclones)",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "a 1.3 billion parameter foundation model for the Earth system"
+    },
+    "resolution_deg": {
+     "value": "0.1 (HRES analysis fine-tune); 0.25 also reported",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "10-day global weather forecasts at 0.1° resolution"
+    },
+    "time_step_h": {
+     "value": "6",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "the next time-step (6-hour lead time) mean absolute error (MAE)"
+    },
+    "max_lead_time": {
+     "value": "10 days",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "10-day global weather forecasts at 0.1° resolution"
+    },
+    "deterministic_or_ensemble": {
+     "value": "deterministic (ensemble listed as future extension; Aurora 1.5 Ensemble exists in docs)",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "a single, deterministic run of Aurora"
+    },
+    "training_data": {
+     "value": "pretraining mixture incl. ERA5, HRES, IFS ensembles, GFS, GEFS, CMIP6, MERRA-2, CAMS",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "ERA5 reanalysis, HRES operational forecasts, IFS ensemble forecasts, GFS operational forecasts"
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "yes (IFS HRES analysis / HRES T0; 0.25 deg fine-tuned on 2016-2021)",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "Aurora is fine-tuned on HRES-T0 “analysis” data for years 2016-2021."
+    },
+    "verification_target": {
+     "value": "IFS HRES analysis (0.1 deg) and ERA5; also WeatherReal-ISD station observations (10 m wind)",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "WeatherReal-ISD dataset, which includes over 13,000 weather observing stations globally"
+    },
+    "wind_10m_uv": {
+     "value": "yes",
+     "source_url": "https://microsoft.github.io/aurora/models.html",
+     "quote": "Aurora 0.25° Pretrained: 10u, 10v listed as variables (table row)"
+    },
+    "wind_100m_uv": {
+     "value": "no in the main-paper models; yes only in later Aurora 1.5 checkpoints",
+     "source_url": "https://microsoft.github.io/aurora/models.html",
+     "quote": "Only the Aurora 1.5 models list 100u and 100v (summary of table)"
+    },
+    "operational_status": {
+     "value": "research model (open weights); ECMWF stopped its experimental Aurora graphical products on 12 May 2026",
+     "source_url": "https://www.ecmwf.int/node/37199",
+     "quote": "ECMWF has stopped producing graphical products from third-party experimental machine-learning models"
+    },
+    "open_weights_code_licence": {
+     "value": "yes; MIT (code and Hugging Face weights)",
+     "source_url": "https://huggingface.co/microsoft/aurora",
+     "quote": "License: mit"
+    },
+    "key_skill_claim": {
+     "value": "outperforms IFS HRES on over 92% of targets at 0.1 deg",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": "outperforms IFS HRES on over 92% of targets"
+    },
+    "station_wind_claim": {
+     "value": "beats IFS HRES for 10 m wind speed at all lead times up to 10 days against stations",
+     "source_url": "https://arxiv.org/html/2405.13063v3",
+     "quote": null
+    }
+   },
+   "notes": "Year from search listing (Nature May 2025), quote not captured. Station-based 10 m wind verification is of direct relevance to the review."
+  },
+  {
+   "name": "ECMWF AIFS Single",
+   "bib_key": "lang2024aifs",
+   "fields": {
+    "developer": {
+     "value": "ECMWF",
+     "source_url": "https://arxiv.org/abs/2406.01465",
+     "quote": "Simon Lang, Mihai Alexe, Matthew Chantry, ... Florence Rabier (ECMWF authors)"
+    },
+    "year": {
+     "value": "2024 (arXiv 2406.01465); operational 25 Feb 2025; v2 12 May 2026",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "AIFS Single v1 was successfully implemented on 25 February 2025 06 UTC run."
+    },
+    "method_family": {
+     "value": "graph neural network encoder/decoder with sliding-window transformer processor",
+     "source_url": "https://arxiv.org/abs/2406.01465",
+     "quote": "AIFS is based on a graph neural network (GNN) encoder and decoder, and a sliding window transformer processor"
+    },
+    "resolution_deg": {
+     "value": "N320 grid, about 31 km (0.25 deg dissemination)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v2",
+     "quote": "Horizontal grid resolution ~31 km and dissemination at 0.25°"
+    },
+    "time_step_h": {
+     "value": "6",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v2",
+     "quote": "6-hourly"
+    },
+    "max_lead_time": {
+     "value": "15 days operational (Lang et al. 2024 evaluation up to 10 days, not verified from paper text)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "AIFS Single v1 provides medium-range forecasts up to 15 days ahead."
+    },
+    "deterministic_or_ensemble": {
+     "value": "deterministic",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "the newest version of the AIFS deterministic model"
+    },
+    "training_data": {
+     "value": "ERA5 1979-2022 pretraining (v1); v2 adds two further years of training data",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "Pre-training on the ERA5 dataset for the years 1979 to 2022."
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "yes (IFS operational analyses 2016-2022 in v1; 2018-2024 in v2)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "Pre-training is then followed by rollout on operational real-time IFS analyses for the years 2016 to 2022."
+    },
+    "verification_target": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "wind_10m_uv": {
+     "value": "yes (prognostic)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "10 m horizontal wind components (u,v)"
+    },
+    "wind_100m_uv": {
+     "value": "yes in operational v1 and v2 (diagnostic output); not in the original Lang 2024 prototype (unverified)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation+of+AIFS+Single+v1",
+     "quote": "100 metre U and V components are now available as a diagnostic output of AIFS."
+    },
+    "operational_status": {
+     "value": "operational at ECMWF since 25 Feb 2025; v2 since 12 May 2026",
+     "source_url": "https://www.ecmwf.int/node/37199",
+     "quote": "upgraded from AIFS Single v1.1 to AIFS Single v2 on 12 May 2026."
+    },
+    "open_weights_code_licence": {
+     "value": "yes; weights CC BY 4.0, notebooks/scripts Apache-2.0 (Hugging Face aifs-single-1.0)",
+     "source_url": "https://huggingface.co/ecmwf/aifs-single-1.0",
+     "quote": "These model weights are published under a Creative Commons Attribution 4.0 International (CC BY 4.0)."
+    },
+    "key_skill_claim": {
+     "value": "ECMWF reports strong operational performance (no single headline figure captured)",
+     "source_url": "https://www.ecmwf.int/en/newsletter/183/news/operational-release-aifs-single-10",
+     "quote": "already showing strong performance while running operationally"
+    }
+   },
+   "notes": "Verification target of Lang et al. 2024 (analysis vs ERA5) not verified from paper text. Headline skill figure for AIFS Single not captured. The ECMWF 'aifs-single' documentation URL returned 404; Confluence implementation pages used instead."
+  },
+  {
+   "name": "ECMWF AIFS ENS",
+   "bib_key": "ecmwf2025aifsens",
+   "fields": {
+    "developer": {
+     "value": "ECMWF",
+     "source_url": "https://arxiv.org/abs/2412.15832",
+     "quote": "AIFS-CRPS is a machine-learning weather model derived from ECMWF's Artificial Intelligence Forecasting System (summary)"
+    },
+    "year": {
+     "value": "2025 (operational 1 July 2025; v2 12 May 2026); method paper arXiv 2412.15832 (Dec 2024)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "AIFS ENS was implemented: 06 UTC run on 1 July 2025"
+    },
+    "method_family": {
+     "value": "probabilistic ML model (same GNN/transformer architecture as AIFS Single) trained with a CRPS-based loss",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "The model is trained via a probabilistic training approach based on the Continuous Ranked Probability Score (CRPS)"
+    },
+    "resolution_deg": {
+     "value": "N320, about 31 km (approx. 0.25)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "down to N320 (approximately 0.25°)"
+    },
+    "time_step_h": {
+     "value": "6",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "15-day forecasts at 6-hour steps"
+    },
+    "max_lead_time": {
+     "value": "15 days",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "15-day forecasts at 6-hour steps"
+    },
+    "deterministic_or_ensemble": {
+     "value": "ensemble: 50 perturbed members + control; members start from perturbed IFS-ENS initial conditions and use model noise",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "each initialised from the perturbed initial conditions of an IFS-ENS member"
+    },
+    "training_data": {
+     "value": "ERA5 1979-2017 pretraining (v1); v2 ERA5 1979-2022",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "Initial training on ERA5 reanalysis data (1979-2017) for single 6-hour steps"
+    },
+    "finetuned_on_operational_analyses": {
+     "value": "yes (operational analyses 2016-2023 in v1; 2018-2024 in v2)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "Fine-tuning on operational analyses (2016-2023)"
+    },
+    "verification_target": {
+     "value": null,
+     "source_url": null,
+     "quote": null
+    },
+    "wind_10m_uv": {
+     "value": "yes (prognostic)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "10 metre U wind component (10u)"
+    },
+    "wind_100m_uv": {
+     "value": "yes (diagnostic)",
+     "source_url": "https://confluence.ecmwf.int/display/FCST/Implementation%2Bof%2BAIFS%2BENS%2Bv1",
+     "quote": "100 metre U wind component (100u)"
+    },
+    "operational_status": {
+     "value": "operational at ECMWF since 1 July 2025; v2 since 12 May 2026",
+     "source_url": "https://confluence.ecmwf.int/spaces/FCST/pages/620418893/Implementation+of+AIFS+ENS+v2",
+     "quote": "AIFS ENS v2 was successfully implemented on 12 May 2026, 06 UTC run."
+    },
+    "open_weights_code_licence": {
+     "value": "yes; weights CC BY 4.0 (aifs-ens-1.0 card)",
+     "source_url": "https://huggingface.co/ecmwf/aifs-ens-1.0",
+     "quote": "These model weights are published under a Creative Commons Attribution 4.0 International (CC BY 4.0)."
+    },
+    "key_skill_claim": {
+     "value": "outperforms physics-based ensemble, gains up to 20% for e.g. surface temperature",
+     "source_url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ensemble-ai-forecasts-become-operational",
+     "quote": "outperforms state-of-the-art physics-based models for many measures, including surface temperature, with gains of up to 20%"
+    }
+   },
+   "notes": "Ensemble size 51 confirmed by ECMWF news (a collection of 51 different forecasts). Verification target not verified. The v1 page says pretraining ERA5 1979-2017; v2 page says 1979-2022."
+  }
+ ]
+}
