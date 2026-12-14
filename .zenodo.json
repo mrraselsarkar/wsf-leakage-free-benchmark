@@ -1,0 +1,49 @@
+{
+  "title": "Wind speed forecasting across time horizons: a leakage-free benchmark (code and research data)",
+  "upload_type": "software",
+  "description": "Code, result files and literature-coding files for the paper \"Wind Speed Forecasting Across Time Horizons: A Critical Review and a Leakage-Free Benchmark\". The benchmark compares reference, statistical, tree-based, deep learning, decomposition, zero-shot foundation and NWP-based forecasters on four open 10-minute wind speed datasets from 10 minutes to 24 hours under one leakage-free protocol. Measurement data are downloaded by the scripts; archived NWP inputs (CC BY 4.0, Open-Meteo) are included.",
+  "creators": [
+    {
+      "name": "Sarkar, Md Rasel",
+      "affiliation": "University of New South Wales, Canberra, Australia",
+      "orcid": "0000-0003-0516-8593"
+    },
+    {
+      "name": "Anavatti, Sreenatha",
+      "affiliation": "University of New South Wales, Canberra, Australia",
+      "orcid": "0000-0002-4754-8191"
+    },
+    {
+      "name": "Nahar, Mst Jesmin",
+      "affiliation": "Begum Rokeya University, Rangpur, Bangladesh"
+    },
+    {
+      "name": "Ferdaus, Md Meftahul",
+      "affiliation": "University of New Orleans, New Orleans, LA, USA",
+      "orcid": "0000-0002-8833-2274"
+    },
+    {
+      "name": "Shezan, Sk. A.",
+      "affiliation": "Northern Border University, Arar, Saudi Arabia"
+    },
+    {
+      "name": "Hamlaoui, Oumayma",
+      "affiliation": "American University of the Middle East, Egaila, Kuwait"
+    },
+    {
+      "name": "Tozan, Hakan",
+      "affiliation": "American University of the Middle East, Egaila, Kuwait"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "wind speed forecasting",
+    "forecast horizon",
+    "persistence",
+    "data leakage",
+    "benchmark",
+    "numerical weather prediction",
+    "time-series foundation models"
+  ]
+}
