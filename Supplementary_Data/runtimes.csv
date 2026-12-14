@@ -1,0 +1,87 @@
+dataset,dataset_name,model,model_name,sec,kind,epochs,params
+kelmarsh,Kelmarsh turbine,reference,"Persistence, climatology, blend",0.1,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,ARIMA,ARIMA,10.3,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,LightGBM,LightGBM,1.3,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,LightGBM-Q,LightGBM quantiles (76 models),32.0,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,LightGBM-spatial,LightGBM-spatial,2.7,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,NWP models,NWP models (MOS and LightGBM with NWP),0.0,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,LightGBM-res,LightGBM-res,1.9,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,LightGBM-spatial (3 variants),LightGBM-spatial and its two ablations,6.9,CPU (4 threads),,
+kelmarsh,Kelmarsh turbine,CNN-LSTM,CNN-LSTM,23.5,"GPU, per seed",26.0,25476.0
+kelmarsh,Kelmarsh turbine,DLinear,DLinear,5.26,"GPU, per seed",19.4,1160.0
+kelmarsh,Kelmarsh turbine,DLinear-res,DLinear-res,5.6,"GPU, per seed",18.4,1160.0
+kelmarsh,Kelmarsh turbine,LSTM,LSTM,19.800000000000004,"GPU, per seed",29.8,17412.0
+kelmarsh,Kelmarsh turbine,LSTM-res,LSTM-res,9.900000000000002,"GPU, per seed",12.4,17668.0
+kelmarsh,Kelmarsh turbine,LSTM-spatial,LSTM-spatial,18.279999999999998,"GPU, per seed",23.0,19204.0
+kelmarsh,Kelmarsh turbine,PatchTST-last,PatchTST (last-value anchor),30.120000000000005,"GPU, per seed",20.2,106948.0
+kelmarsh,Kelmarsh turbine,PatchTST-mean,PatchTST (mean anchor),33.56,"GPU, per seed",26.0,106948.0
+kelmarsh,Kelmarsh turbine,VMD-LSTM-causal,VMD-LSTM (window),26.939999999999998,"GPU, per seed",33.4,18436.0
+kelmarsh,Kelmarsh turbine,VMD-LSTM-causal-raw,"VMD-LSTM (window, raw)",25.860000000000003,"GPU, per seed",31.6,18692.0
+kelmarsh,Kelmarsh turbine,VMD-LSTM-leaky,"VMD-LSTM (whole series, modes)$^\ddagger$",46.22,"GPU, per seed",57.4,19476.0
+kelmarsh,Kelmarsh turbine,VMD-LSTM-leaky-direct,"VMD-LSTM (whole series, direct)$^\ddagger$",33.64,"GPU, per seed",43.4,18436.0
+sdwpf,SDWPF farm,reference,"Persistence, climatology, blend",0.0,CPU (4 threads),,
+sdwpf,SDWPF farm,ARIMA,ARIMA,10.3,CPU (4 threads),,
+sdwpf,SDWPF farm,LightGBM,LightGBM,1.0,CPU (4 threads),,
+sdwpf,SDWPF farm,LightGBM-Q,LightGBM quantiles (76 models),27.8,CPU (4 threads),,
+sdwpf,SDWPF farm,LightGBM-spatial,LightGBM-spatial,3.0,CPU (4 threads),,
+sdwpf,SDWPF farm,NWP models,NWP models (MOS and LightGBM with NWP),0.0,CPU (4 threads),,
+sdwpf,SDWPF farm,LightGBM-res,LightGBM-res,1.3,CPU (4 threads),,
+sdwpf,SDWPF farm,LightGBM-spatial (3 variants),LightGBM-spatial and its two ablations,7.5,CPU (4 threads),,
+sdwpf,SDWPF farm,CNN-LSTM,CNN-LSTM,14.3,"GPU, per seed",31.2,25476.0
+sdwpf,SDWPF farm,DLinear,DLinear,9.64,"GPU, per seed",67.4,1160.0
+sdwpf,SDWPF farm,DLinear-res,DLinear-res,5.14,"GPU, per seed",35.6,1160.0
+sdwpf,SDWPF farm,LSTM,LSTM,17.08,"GPU, per seed",46.0,17412.0
+sdwpf,SDWPF farm,LSTM-res,LSTM-res,10.54,"GPU, per seed",25.2,17668.0
+sdwpf,SDWPF farm,LSTM-spatial,LSTM-spatial,20.56,"GPU, per seed",52.4,19460.0
+sdwpf,SDWPF farm,PatchTST-last,PatchTST (last-value anchor),31.52,"GPU, per seed",35.8,106948.0
+sdwpf,SDWPF farm,PatchTST-mean,PatchTST (mean anchor),51.9,"GPU, per seed",62.8,106948.0
+sdwpf,SDWPF farm,VMD-LSTM-causal,VMD-LSTM (window),25.24,"GPU, per seed",56.8,18436.0
+sdwpf,SDWPF farm,VMD-LSTM-causal-raw,"VMD-LSTM (window, raw)",30.6,"GPU, per seed",68.2,18692.0
+sdwpf,SDWPF farm,VMD-LSTM-leaky,"VMD-LSTM (whole series, modes)$^\ddagger$",32.18,"GPU, per seed",73.8,19476.0
+sdwpf,SDWPF farm,VMD-LSTM-leaky-direct,"VMD-LSTM (whole series, direct)$^\ddagger$",37.36,"GPU, per seed",88.0,18436.0
+ndbc44025,NDBC 44025 buoy,reference,"Persistence, climatology, blend",0.1,CPU (4 threads),,
+ndbc44025,NDBC 44025 buoy,ARIMA,ARIMA,7.7,CPU (4 threads),,
+ndbc44025,NDBC 44025 buoy,LightGBM,LightGBM,1.4,CPU (4 threads),,
+ndbc44025,NDBC 44025 buoy,LightGBM-Q,LightGBM quantiles (76 models),36.1,CPU (4 threads),,
+ndbc44025,NDBC 44025 buoy,NWP models,NWP models (MOS and LightGBM with NWP),1.9,CPU (4 threads),,
+ndbc44025,NDBC 44025 buoy,LightGBM-res,LightGBM-res,1.4,CPU (4 threads),,
+ndbc44025,NDBC 44025 buoy,CNN-LSTM,CNN-LSTM,12.879999999999999,"GPU, per seed",25.6,25476.0
+ndbc44025,NDBC 44025 buoy,DLinear,DLinear,2.2,"GPU, per seed",22.8,1160.0
+ndbc44025,NDBC 44025 buoy,DLinear-res,DLinear-res,1.8800000000000001,"GPU, per seed",20.8,1160.0
+ndbc44025,NDBC 44025 buoy,LSTM,LSTM,13.1,"GPU, per seed",32.2,17412.0
+ndbc44025,NDBC 44025 buoy,LSTM-res,LSTM-res,6.120000000000001,"GPU, per seed",12.8,17668.0
+ndbc44025,NDBC 44025 buoy,PatchTST-last,PatchTST (last-value anchor),24.679999999999996,"GPU, per seed",33.4,106948.0
+ndbc44025,NDBC 44025 buoy,PatchTST-mean,PatchTST (mean anchor),28.04,"GPU, per seed",43.4,106948.0
+ndbc44025,NDBC 44025 buoy,VMD-LSTM-causal,VMD-LSTM (window),20.22,"GPU, per seed",44.8,18436.0
+ndbc44025,NDBC 44025 buoy,VMD-LSTM-causal-raw,"VMD-LSTM (window, raw)",20.34,"GPU, per seed",44.4,18692.0
+ndbc44025,NDBC 44025 buoy,VMD-LSTM-leaky,"VMD-LSTM (whole series, modes)$^\ddagger$",35.88,"GPU, per seed",69.6,19476.0
+ndbc44025,NDBC 44025 buoy,VMD-LSTM-leaky-direct,"VMD-LSTM (whole series, direct)$^\ddagger$",27.060000000000002,"GPU, per seed",60.8,18436.0
+nrelm2,NREL M2 mast,reference,"Persistence, climatology, blend",0.1,CPU (4 threads),,
+nrelm2,NREL M2 mast,ARIMA,ARIMA,16.6,CPU (4 threads),,
+nrelm2,NREL M2 mast,LightGBM,LightGBM,1.3,CPU (4 threads),,
+nrelm2,NREL M2 mast,LightGBM-Q,LightGBM quantiles (76 models),31.6,CPU (4 threads),,
+nrelm2,NREL M2 mast,NWP models,NWP models (MOS and LightGBM with NWP),1.7,CPU (4 threads),,
+nrelm2,NREL M2 mast,LightGBM-res,LightGBM-res,1.7,CPU (4 threads),,
+nrelm2,NREL M2 mast,CNN-LSTM,CNN-LSTM,14.52,"GPU, per seed",18.0,25476.0
+nrelm2,NREL M2 mast,DLinear,DLinear,4.7,"GPU, per seed",23.4,1160.0
+nrelm2,NREL M2 mast,DLinear-res,DLinear-res,1.9599999999999997,"GPU, per seed",17.4,1160.0
+nrelm2,NREL M2 mast,LSTM,LSTM,14.2,"GPU, per seed",20.4,17412.0
+nrelm2,NREL M2 mast,LSTM-res,LSTM-res,6.4,"GPU, per seed",21.2,17668.0
+nrelm2,NREL M2 mast,PatchTST-last,PatchTST (last-value anchor),24.839999999999996,"GPU, per seed",26.2,106948.0
+nrelm2,NREL M2 mast,PatchTST-mean,PatchTST (mean anchor),32.8,"GPU, per seed",28.8,106948.0
+nrelm2,NREL M2 mast,VMD-LSTM-causal,VMD-LSTM (window),22.88,"GPU, per seed",38.2,18436.0
+nrelm2,NREL M2 mast,VMD-LSTM-causal-raw,"VMD-LSTM (window, raw)",10.820000000000002,"GPU, per seed",31.4,18692.0
+nrelm2,NREL M2 mast,VMD-LSTM-leaky,"VMD-LSTM (whole series, modes)$^\ddagger$",47.7,"GPU, per seed",70.4,19476.0
+nrelm2,NREL M2 mast,VMD-LSTM-leaky-direct,"VMD-LSTM (whole series, direct)$^\ddagger$",25.939999999999998,"GPU, per seed",41.8,18436.0
+kelmarsh,Kelmarsh turbine,Chronos-2 (ctx144),Chronos-2 (144-step context),32.2,"GPU, inference",,
+kelmarsh,Kelmarsh turbine,Chronos-2 (ctx512),Chronos-2 (zero-shot),81.5,"GPU, inference",,
+kelmarsh,Kelmarsh turbine,Chronos-2 (cov),Chronos-2 with covariates,537.1,"GPU, inference",,
+sdwpf,SDWPF farm,Chronos-2 (ctx144),Chronos-2 (144-step context),13.3,"GPU, inference",,
+sdwpf,SDWPF farm,Chronos-2 (ctx512),Chronos-2 (zero-shot),33.7,"GPU, inference",,
+sdwpf,SDWPF farm,Chronos-2 (cov),Chronos-2 with covariates,258.8,"GPU, inference",,
+ndbc44025,NDBC 44025 buoy,Chronos-2 (ctx144),Chronos-2 (144-step context),33.4,"GPU, inference",,
+ndbc44025,NDBC 44025 buoy,Chronos-2 (ctx512),Chronos-2 (zero-shot),84.4,"GPU, inference",,
+ndbc44025,NDBC 44025 buoy,Chronos-2 (cov),Chronos-2 with covariates,142.9,"GPU, inference",,
+nrelm2,NREL M2 mast,Chronos-2 (ctx144),Chronos-2 (144-step context),33.6,"GPU, inference",,
+nrelm2,NREL M2 mast,Chronos-2 (ctx512),Chronos-2 (zero-shot),85.4,"GPU, inference",,
+nrelm2,NREL M2 mast,Chronos-2 (cov),Chronos-2 with covariates,143.9,"GPU, inference",,

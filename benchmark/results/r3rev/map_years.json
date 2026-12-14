@@ -1,0 +1,180 @@
+{
+ "definition": "primary studies with an abstract; persistence = flag:persistence; lead time = horizon:time",
+ "note_2026": "the search ran on 11 December 2026, so 2026 is a partial year",
+ "pooled_2010_2026": {
+  "persistence": {
+   "k": 94,
+   "n": 2429,
+   "pct": 3.9,
+   "ci95_wilson_pct": [
+    3.2,
+    4.7
+   ]
+  },
+  "lead_time": {
+   "k": 512,
+   "n": 2429,
+   "pct": 21.1,
+   "ci95_wilson_pct": [
+    19.5,
+    22.7
+   ]
+  }
+ },
+ "2010_2022": {
+  "persistence": {
+   "k": 60,
+   "n": 1503,
+   "pct": 4.0,
+   "ci95_wilson_pct": [
+    3.1,
+    5.1
+   ]
+  },
+  "lead_time": {
+   "k": 306,
+   "n": 1503,
+   "pct": 20.4,
+   "ci95_wilson_pct": [
+    18.4,
+    22.5
+   ]
+  }
+ },
+ "2023_2026": {
+  "persistence": {
+   "k": 34,
+   "n": 926,
+   "pct": 3.7,
+   "ci95_wilson_pct": [
+    2.6,
+    5.1
+   ]
+  },
+  "lead_time": {
+   "k": 206,
+   "n": 926,
+   "pct": 22.2,
+   "ci95_wilson_pct": [
+    19.7,
+    25.0
+   ]
+  }
+ },
+ "2023": {
+  "persistence": {
+   "k": 3,
+   "n": 213,
+   "pct": 1.4,
+   "ci95_wilson_pct": [
+    0.5,
+    4.1
+   ]
+  },
+  "lead_time": {
+   "k": 34,
+   "n": 213,
+   "pct": 16.0,
+   "ci95_wilson_pct": [
+    11.7,
+    21.5
+   ]
+  }
+ },
+ "2024": {
+  "persistence": {
+   "k": 4,
+   "n": 239,
+   "pct": 1.7,
+   "ci95_wilson_pct": [
+    0.7,
+    4.2
+   ]
+  },
+  "lead_time": {
+   "k": 35,
+   "n": 239,
+   "pct": 14.6,
+   "ci95_wilson_pct": [
+    10.7,
+    19.7
+   ]
+  }
+ },
+ "2025": {
+  "persistence": {
+   "k": 5,
+   "n": 255,
+   "pct": 2.0,
+   "ci95_wilson_pct": [
+    0.8,
+    4.5
+   ]
+  },
+  "lead_time": {
+   "k": 64,
+   "n": 255,
+   "pct": 25.1,
+   "ci95_wilson_pct": [
+    20.2,
+    30.8
+   ]
+  }
+ },
+ "2026": {
+  "persistence": {
+   "k": 22,
+   "n": 219,
+   "pct": 10.0,
+   "ci95_wilson_pct": [
+    6.7,
+    14.7
+   ]
+  },
+  "lead_time": {
+   "k": 73,
+   "n": 219,
+   "pct": 33.3,
+   "ci95_wilson_pct": [
+    27.4,
+    39.8
+   ]
+  }
+ },
+ "years_present": [
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "check_pooled": {
+  "expected": "94 of 2429 (3.9%), 512 of 2429 (21.1%)",
+  "reproduced": true
+ },
+ "n_2026_flagged_records": 22,
+ "judgment_counts": {
+  "genuine": 18,
+  "false_or_not_a_baseline": 3,
+  "unverifiable": 1,
+  "total": 22
+ },
+ "genuine_share_2026": {
+  "k": 18,
+  "n": 219,
+  "pct": 8.2
+ },
+ "n_2026_abstract_not_in_openalex": 1
+}

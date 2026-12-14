@@ -1,7 +1,11 @@
 __pycache__/
 *.pyc
-benchmark/data/raw/
-benchmark/data/processed/
+benchmark/data/raw/*
+!benchmark/data/raw/nwp/
+benchmark/data/raw/nwp/*
+!benchmark/data/raw/nwp/*.json
+benchmark/data/processed/*
+!benchmark/data/processed/nwp_*.csv
 benchmark/results/preds/
 figures/*
 !figures/.gitkeep

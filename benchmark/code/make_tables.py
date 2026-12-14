@@ -597,6 +597,7 @@ def tidy(df, labels=None):
     return df
 
 
+fx12 = pd.read_csv(RES / "r3rev" / "events_fixed12.csv")   # written by r3rev_fixed_events.py (run before this script)
 C_ID = [("dataset", "Dataset identifier in the code", ""), ("dataset_name", "Dataset name used in the paper", ""),
         ("model", "Model identifier in the code", ""), ("model_name", "Model name used in the paper", ""),
         ("group", "Model group of Table C.1: the first six hold the 23 leakage-free forecasters; Variants are "
@@ -650,6 +651,16 @@ SHEETS = {
         ("POD", "Probability of detection, mean over seeds", "fraction"),
         ("FAR", "False alarm ratio, mean over seeds; empty when no event was forecast", "fraction"),
         ("CSI", "Critical success index, mean over seeds", "fraction")]),
+    "application_scores_fixed12": (tidy(fx12), "Strong-wind detection at the buoy with a fixed threshold of 12 m/s (Section 7.4, "
+        "robustness check; computed by r3rev_fixed_events.py from the saved forecasts, same seeds and masks as application_scores)",
+        C_ID[:-1] + [
+        ("threshold", "Fixed strong-wind threshold", "m/s"),
+        ("event_rate", "Share of test origins with an observed event (wind speed at the target time of 12 m/s or more)", "fraction"),
+        ("forecast_rate", "Share of test origins with a forecast event, mean over seeds", "fraction"),
+        ("POD", "Probability of detection, mean over seeds", "fraction"),
+        ("FAR", "False alarm ratio, mean over seeds; empty when no event was forecast", "fraction"),
+        ("CSI", "Critical success index, mean over seeds", "fraction"),
+        ("n_origins", "Test origins scored", ""), ("n_events", "Test origins with an observed event", "")]),
     "probabilistic_scores": (tidy(p, labels=lambda k: plain(PROB_LAB.get(k, k)).replace("$\\gamma=", "gamma=").replace("$", "")),
                              "Scores of the 80% intervals and of the quantiles (Tables S11 and S12)", C_ID + [
         ("PICP80", "Coverage of the 80% interval", "fraction"),
@@ -686,12 +697,65 @@ for name, (df, desc, cols) in SHEETS.items():
     readme += [f"## {name}.csv", "", f"{desc}. {len(df):,} rows.", "", "| Column | Description | Unit |", "|---|---|---|"]
     readme += [f"| {c} | {t} | {u} |" for c, t, u in cols] + [""]
 (DATA / "README.md").write_text("\n".join(readme), encoding="utf-8")
-with pd.ExcelWriter(DATA / "Supplementary_Data.xlsx", engine="openpyxl") as xw:
-    pd.DataFrame([{"sheet": k, "description": v[1], "rows": len(v[0])} for k, v in SHEETS.items()]).to_excel(
-        xw, sheet_name="contents", index=False)
-    pd.DataFrame(dict_rows).to_excel(xw, sheet_name="column_dictionary", index=False)
-    for name, (df, _, cols) in SHEETS.items():
-        df[[c for c, _, _ in cols]].to_excel(xw, sheet_name=name[:31], index=False)
+def write_xlsx_plain(path, sheets):
+    """Fallback when openpyxl is not installed: a plain workbook (no styles) from zipfile and XML.
+    sheets = [(name, DataFrame)]; NaN and None become empty cells; numbers and booleans keep their type."""
+    import re, zipfile
+    from xml.sax.saxutils import escape
+    bad = re.compile("[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+    def col(i):
+        s = ""
+        i += 1
+        while i:
+            i, r = divmod(i - 1, 26)
+            s = chr(65 + r) + s
+        return s
+
+    def cell(r, c, v):
+        ref = f"{col(c)}{r}"
+        if v is None or (isinstance(v, float) and np.isnan(v)) or v is pd.NA:
+            return ""
+        if isinstance(v, (bool, np.bool_)):
+            return f'<c r="{ref}" t="b"><v>{int(v)}</v></c>'
+        if isinstance(v, (int, float, np.integer, np.floating)):
+            return f'<c r="{ref}"><v>{repr(float(v)) if isinstance(v, (float, np.floating)) else int(v)}</v></c>'
+        return f'<c r="{ref}" t="inlineStr"><is><t xml:space="preserve">{escape(bad.sub("", str(v)))}</t></is></c>'
+
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr("[Content_Types].xml", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'
+                   + "".join(f'<Override PartName="/xl/worksheets/sheet{i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>' for i in range(len(sheets))) + "</Types>")
+        z.writestr("_rels/.rels", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>')
+        z.writestr("xl/workbook.xml", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>'
+                   + "".join(f'<sheet name="{escape(n)}" sheetId="{i + 1}" r:id="rId{i + 1}"/>' for i, (n, _) in enumerate(sheets)) + "</sheets></workbook>")
+        z.writestr("xl/_rels/workbook.xml.rels", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+                   + "".join(f'<Relationship Id="rId{i + 1}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet{i + 1}.xml"/>' for i in range(len(sheets))) + "</Relationships>")
+        for i, (n, df) in enumerate(sheets):
+            rows = ["".join(cell(1, c, h) for c, h in enumerate(df.columns))]
+            for r, vals in enumerate(df.itertuples(index=False, name=None), start=2):
+                rows.append("".join(cell(r, c, v) for c, v in enumerate(vals)))
+            body = "".join(f'<row r="{k + 1}">{x}</row>' for k, x in enumerate(rows))
+            z.writestr(f"xl/worksheets/sheet{i + 1}.xml", '<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData>' + body + "</sheetData></worksheet>")
+
+
+book = [("contents", pd.DataFrame([{"sheet": k, "description": v[1], "rows": len(v[0])} for k, v in SHEETS.items()])),
+        ("column_dictionary", pd.DataFrame(dict_rows))]
+book += [(name[:31], df[[c for c, _, _ in cols]]) for name, (df, _, cols) in SHEETS.items()]
+try:
+    import openpyxl  # noqa: F401
+    from openpyxl.styles import Alignment, Border, Font, Side
+    with pd.ExcelWriter(DATA / "Supplementary_Data.xlsx", engine="openpyxl") as xw:
+        for sheet_name, sheet_df in book:
+            sheet_df.to_excel(xw, sheet_name=sheet_name, index=False)
+        # header style of pandas 2 (bold, thin border, centered); pandas 3 no longer applies it
+        thin = Side(style="thin")
+        for ws in xw.book.worksheets:
+            for cell in ws[1]:
+                cell.font = Font(bold=True)
+                cell.border = Border(left=thin, right=thin, top=thin, bottom=thin)
+                cell.alignment = Alignment(horizontal="center", vertical="top")
+except ImportError:
+    write_xlsx_plain(DATA / "Supplementary_Data.xlsx", book)
 print("tables written:", sorted(x.name for x in TAB.glob("*.tex")))
 print("data files:", sorted(x.name for x in DATA.iterdir()))
 print("supp numbers:", json.load(open(RES / "supp_numbers.json")))

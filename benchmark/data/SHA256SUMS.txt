@@ -1,0 +1,26 @@
+# SHA-256 checksums of the input files used for the paper (benchmark/data/).
+# 'shipped' files are in this repository; 'rebuild' files are written by prepare_data.py
+# (and make_vmd.py for vmd_*.npz) from the original sources and can be checked against these values.
+# Check with: sha256sum -c after removing the comment lines and the status column.
+
+a29722adc5bcb2363dac36b3d606691f53ff56cf7be8b77ca3d4514f56122311  benchmark/data/processed/kelmarsh.csv  rebuild
+23a1a012cc6b1cdf83d7c6f17c88cb7dd433026eff51d7670933b7e3f3d3e7d5  benchmark/data/processed/kelmarsh_aux.csv  rebuild
+ab8008ed5ea04d02fe3e0bf50fdf8c1209744ff815e9633147c70bad470b32ce  benchmark/data/processed/ndbc44025.csv  rebuild
+c9800070ecd363a004de0f459d477f5218ac2adda37ce9640274330b3ba50c73  benchmark/data/processed/ndbc44025_climsrc.csv  rebuild
+2f3ea5f71986f13bd3a557dc2af13d51c81f799e662c4259b2e522616d79cdad  benchmark/data/processed/nrelm2.csv  rebuild
+8c4fb62dc75c307a4fccc263ef62558d94d7afb9a41e114553aef0fdade99425  benchmark/data/processed/nwp_ndbc44025.csv  shipped
+4ee2d36c3fdc1c5320c4aa9f8540af3de27f737fa21cd5582013000dc35fe4e1  benchmark/data/processed/nwp_nrelm2.csv  shipped
+65e0965eaa6ee31b814d169c1f2d6170392c6d2e25b7e5b869536dfe4cdf0f9c  benchmark/data/processed/sdwpf.csv  rebuild
+e42dd525018587f49a41f8e598a333ceaddb7c7a990f872fd4e31fcb72fa9ba0  benchmark/data/processed/sdwpf_aux.csv  rebuild
+b8c4a6ff8db88d12f1bd847f502acd889cbc410a3d16866d46d588de075caf0b  benchmark/data/processed/sdwpf_climsrc.csv  rebuild
+ea36fea7d9ab957f21f215eb157395eb373ca0d6de582fb88d6fbb5e8460a1da  benchmark/data/processed/summary.json  rebuild
+39e9f6924722e253a0cc57445e00ef3d5b644ace7c39cfea5de5a5eae7053ccf  benchmark/data/processed/vmd_kelmarsh.npz  rebuild
+cf0a905144e933685091a68693c935a6f5a65a3f0ce6c9d93259f5ed54520e3d  benchmark/data/processed/vmd_ndbc44025.npz  rebuild
+e2efbc1cd9be1b57e16f5aee1b98d86f5e05207589341ba96b9829c6e66c3061  benchmark/data/processed/vmd_nrelm2.npz  rebuild
+d94153c1d44e448ec101ecdf37739893b0d8a2ea80a7871815f7aea2cadb8485  benchmark/data/processed/vmd_sdwpf.npz  rebuild
+0aedf5a6afda36604797f68344bdb42a5b5e3cfd40d8d48c2113cea8f987d2dd  benchmark/data/raw/nwp/ndbc44025_ecmwf_aifs025.json  shipped
+fae1b13bd5d2bfc9bb55f94c0095f9c41e8234febc3bf7ec80e5b50e5f4f8a50  benchmark/data/raw/nwp/ndbc44025_ecmwf_aifs025_single.json  shipped
+912a4dee2952ebd9e93fdde49cc77fdaceff550f3d176f083070459346366d6e  benchmark/data/raw/nwp/ndbc44025_ecmwf_ifs025.json  shipped
+33db05ccc3fd8b0b5a283e164f5b7d71f183816310cd3f6b2cab41da2038e6e2  benchmark/data/raw/nwp/nrelm2_ecmwf_aifs025.json  shipped
+5ddb1ce83dbed3aade560205da875891cd5fdf6a6d05e8563d825f3db27b5146  benchmark/data/raw/nwp/nrelm2_ecmwf_aifs025_single.json  shipped
+3b03f217930a022bcdf0dbf99fc6db3cf24fe3119f5c0a360c511a9dbc5abcb4  benchmark/data/raw/nwp/nrelm2_ecmwf_ifs025.json  shipped
