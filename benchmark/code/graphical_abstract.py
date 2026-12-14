@@ -85,4 +85,8 @@ fig.savefig(stem.with_suffix(".png"), dpi=300, bbox_inches="tight", pad_inches=0
 fig.savefig(stem.with_suffix(".tif"), dpi=600, bbox_inches="tight", pad_inches=0.06,
             pil_kwargs={"compression": "tiff_lzw"})
 from PIL import Image
-print("png size (w x h):", Image.open(stem.with_suffix(".png")).size)
+# the journal asks for RGB images: drop the (fully opaque) alpha channel of the PNG and TIFF
+for ext, dpi, kw in ((".png", 300, {}), (".tif", 600, {"compression": "tiff_lzw"})):
+    im = Image.open(stem.with_suffix(ext)).convert("RGB")
+    im.save(stem.with_suffix(ext), dpi=(dpi, dpi), **kw)
+print("png size (w x h):", Image.open(stem.with_suffix(".png")).size, Image.open(stem.with_suffix(".png")).mode)

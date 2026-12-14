@@ -21,7 +21,7 @@ zero-shot foundation and NWP-based models. It uses four open 10-minute wind spee
 
 ## Data
 
-| Dataset | Application | Training / test | Source | Licence |
+| Dataset | Application | Training and validation / test | Source | Licence |
 |---|---|---|---|---|
 | Kelmarsh turbine 1 (+ turbines 2-6, direction) | Turbine operation | 2019 / 2020 | Zenodo, doi:10.5281/zenodo.5841834 | CC BY 4.0 |
 | SDWPF farm mean (+ six turbine clusters, direction) | Farm dispatch, ramps | Jan-Jul 2021 / Aug-Dec 2021 | figshare, doi:10.6084/m9.figshare.24798654 | CC BY 4.0 |
@@ -47,8 +47,9 @@ ECMWF IFS and AIFS, CC BY 4.0.
 ## Protocol
 
 - Forecast origins every 10 minutes; input = the last 24 hours (144 steps); targets at +1, +6, +36 and +144 steps.
-- Training 1 January to 31 October of the first year, validation 1 November to 31 December, test = the
-  second year (`SPLITS` in `benchmark/code/common.py`). A training origin is kept only if its 24-hour target
+- Kelmarsh, buoy and mast: training from the start of the first year (the buoy record starts in April 2024) to
+  31 October, validation 1 November to 31 December, test = the second year. SDWPF covers 2021 alone: training
+  January to June, validation July, test August to December (`SPLITS` in `benchmark/code/common.py`). A training origin is kept only if its 24-hour target
   lies before the validation period, and likewise for validation against test.
 - Gaps of up to 30 minutes are forward-filled in the inputs (causal); targets are scored only where a value
   was measured. Flat lines of 6 hours or more are removed as sensor faults. Scaling statistics come from the
