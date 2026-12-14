@@ -4,7 +4,7 @@ Results of the benchmark in "Wind Speed Forecasting Across Time Horizons: A Crit
 
 ## point_forecasts.csv
 
-Point-forecast scores over the whole test period (Tables S5 to S7 and S15). 413 rows.
+Point-forecast scores over the whole test period (Tables C.1 to C.3 and C.9). 413 rows.
 
 | Column | Description | Unit |
 |---|---|---|
@@ -99,7 +99,7 @@ RMSE by the observed wind speed at the target time (Table C.11); regimes with fe
 
 ## application_scores.csv
 
-Application scores (Tables S9 and S10). 413 rows.
+Application scores (Tables C.5 and C.6). 413 rows.
 
 | Column | Description | Unit |
 |---|---|---|
@@ -141,7 +141,7 @@ Strong-wind detection at the buoy with a fixed threshold of 12 m/s (Section 7.4,
 
 ## probabilistic_scores.csv
 
-Scores of the 80% intervals and of the quantiles (Tables S11 and S12). 160 rows.
+Scores of the 80% intervals and of the quantiles (Tables C.7 and C.8). 160 rows.
 
 | Column | Description | Unit |
 |---|---|---|

@@ -1,4 +1,4 @@
-"""R1.2 (item D): recall of the map's search estimated on the 148 works cited in the review.
+"""R1.2 (item D): recall of the map's search estimated on the works cited in the review (148 at round 1, 154 at the final check).
 CPU only (bookkeeping and a Wilson interval; no array work).
 Inputs : benchmark/results/r1rev/cited_works_raw.json (r1rev_cited_works.py), cited_crossref.json (r1rev_cited_crossref.py)
 Judgement of eligibility is by the author-analyst from the bibliography title, venue and Crossref abstract (where one is
@@ -28,7 +28,7 @@ WIND_POWER = ("hanifi2020critical tawn2022vst tuncar2024review manzano2025windre
               "theuer2020minutescale dowell2016veryshortterm pinson2012veryshortterm ziel2016forecasting zhao2018correlationconstrained "
               "chen2014wind windfm2025 sweeney2020future hong2020energyforecasting ferdaus2026foundation ferdaus2026multimodal "
               "valueoriented messner2020evaluation zhang2014review zater2026tsfm kath2021conformal bessa2017uncertainty "
-              "kaljevic2026covariate kaas2026peak giebel2011state zhou2024sdwpf effenberger2022collection").split()
+              "kaljevic2026covariate kaas2026peak giebel2011state zhou2024sdwpf effenberger2022collection huang2026tyanwp").split()
 ORG = "gwec2026 ecmwf2025aifsens plumley2022kelmarsh ndbc44025 jager1996m2 iea2023recommended openmeteo2023 iec2017powercurve".split()
 
 

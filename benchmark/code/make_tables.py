@@ -605,7 +605,7 @@ C_ID = [("dataset", "Dataset identifier in the code", ""), ("dataset_name", "Dat
                   "forecasts; Other marks models used for intervals alone", ""),
         ("horizon", "Lead time", ""), ("h", "Lead time in 10-minute steps", "steps")]
 SHEETS = {
-    "point_forecasts": (tidy(m), "Point-forecast scores over the whole test period (Tables S5 to S7 and S15)", C_ID + [
+    "point_forecasts": (tidy(m), "Point-forecast scores over the whole test period (Tables C.1 to C.3 and C.9)", C_ID + [
         ("MAE", "Mean absolute error, mean over seeds", "m/s"), ("RMSE", "Root mean square error, mean over seeds", "m/s"),
         ("RMSE_sd", "Standard deviation of the RMSE over seeds (0 for single runs)", "m/s"),
         ("bias", "Mean error, forecast minus observation", "m/s"),
@@ -642,7 +642,7 @@ SHEETS = {
                                   ("RMSE_persistence", "RMSE of persistence in the regime", "m/s"),
                                   ("bias", "Mean error in the regime", "m/s"),
                                   ("skill_persistence", "1 - RMSE / RMSE_persistence", "fraction")]),
-    "application_scores": (tidy(app), "Application scores (Tables S9 and S10)", C_ID[:-1] + [
+    "application_scores": (tidy(app), "Application scores (Tables C.5 and C.6)", C_ID[:-1] + [
         ("power_nrmse_pct", "RMSE of power through the empirical power curve, mean over seeds (turbine and mast)", "% of 2,050 kW"),
         ("bias", "Mean error of wind speed (turbine and mast)", "m/s"),
         ("threshold", "Ramp threshold for this lead time on the farm, or strong-wind threshold at the buoy", "m/s"),
@@ -662,7 +662,7 @@ SHEETS = {
         ("CSI", "Critical success index, mean over seeds", "fraction"),
         ("n_origins", "Test origins scored", ""), ("n_events", "Test origins with an observed event", "")]),
     "probabilistic_scores": (tidy(p, labels=lambda k: plain(PROB_LAB.get(k, k)).replace("$\\gamma=", "gamma=").replace("$", "")),
-                             "Scores of the 80% intervals and of the quantiles (Tables S11 and S12)", C_ID + [
+                             "Scores of the 80% intervals and of the quantiles (Tables C.7 and C.8)", C_ID + [
         ("PICP80", "Coverage of the 80% interval", "fraction"),
         ("PINAW80", "Mean width of the 80% interval divided by the range of the test observations", "fraction"),
         ("Winkler80", "Winkler interval score of the 80% interval", "m/s"),

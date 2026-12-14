@@ -955,19 +955,19 @@
   "horizon_agreement": 269,
   "horizon_kappa": 0.978
  },
- "references_cited": 148,
+ "references_cited": 154,
  "references_in_map": 40,
  "references_in_map_keys": [
   "soman2010review",
   "jung2014current",
   "tascikaraoglu2014review",
   "wang2021review",
+  "longterm2025climate",
   "chen2019multifactor",
   "khodayar2019stgnn",
   "cassola2012wind",
   "unified2023multi",
   "azad2014long",
-  "longterm2025climate",
   "zhang2016gaussian",
   "cai2020gaussian",
   "zhou2011fine",
@@ -1000,9 +1000,9 @@
   "lagomarsino-oneto2023physics"
  ],
  "references_screened_not_in_map": [],
- "references_other_methods": 108,
+ "references_other_methods": 114,
  "references_other_methods_split": {
-  "citation_searching": 99,
+  "citation_searching": 105,
   "organizations_websites": 9
  },
  "references_organizations_keys": [

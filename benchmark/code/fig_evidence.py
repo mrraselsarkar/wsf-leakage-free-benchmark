@@ -111,9 +111,14 @@ aud = {p["key"]: p for p in json.load(open(ROOT / "bib_sources" / "audit.json", 
 assert set(r[0] for r in ROWS) <= set(aud)
 
 
+# The index record of xinxin2023short lists the given name first ("Xinxin, Wang"); the family name is Wang,
+# as in the bib entry and Table A.4.
+SURNAME = {"xinxin2023short": "Wang"}
+
+
 def row_label(key):
     c = aud[key]["citation"]
-    return f"{c['authors'][0].split(',')[0]} {c['year']}"
+    return f"{SURNAME.get(key, c['authors'][0].split(',')[0])} {c['year']}"
 
 
 LEAK = "#555555"            # leaky (invalid) designs: dark gray, never red
